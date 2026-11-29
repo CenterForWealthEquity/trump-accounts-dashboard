@@ -1,0 +1,270 @@
+{
+  "reviewedAt": "2026-10-25",
+  "locationSource": "https://services1.arcgis.com/Ua5sjt3LWTPigjyD/arcgis/rest/services/Postsecondary_School_Locations_Current/FeatureServer/0",
+  "catalogSource": "https://catalog.data.gov/dataset/postsecondary-school-locations-current",
+  "contactSource": "https://nces.ed.gov/collegenavigator/",
+  "locationPeriod": "NCES 2025-2026",
+  "entries": 2116,
+  "jurisdictions": 51,
+  "selection": "Names identifying universities, community colleges, state colleges or technical colleges; College Navigator type must be public or private nonprofit, with a usable published office phone and institutional website. Exact UNITID joins only.",
+  "contactMethod": "General office phone and website parsed from the official College Navigator record for the same institution ID. No email patterns or employee counts inferred. Directory fields checked; phone response and inbox delivery not tested.",
+  "limitation": "Not a staff-size or impact ranking, not every postsecondary employer, and not confirmation of interest or partnership. Campus units may share an operator or HR team.",
+  "excludedCandidateCount": 331,
+  "states": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "entries": 51
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "entries": 4
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "entries": 39
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "entries": 35
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "entries": 128
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "entries": 30
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "entries": 23
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "entries": 6
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "entries": 10
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "entries": 135
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "entries": 65
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "entries": 14
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "entries": 6
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "entries": 62
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "entries": 62
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "entries": 35
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "entries": 46
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "entries": 38
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "entries": 45
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "entries": 19
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "entries": 29
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "entries": 41
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "entries": 63
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "entries": 48
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "entries": 30
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "entries": 52
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "entries": 16
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "entries": 23
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "entries": 7
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "entries": 17
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "entries": 36
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "entries": 21
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "entries": 91
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "entries": 95
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "entries": 14
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "entries": 90
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "entries": 39
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "entries": 37
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "entries": 103
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "entries": 9
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "entries": 43
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "entries": 15
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "entries": 48
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "entries": 98
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "entries": 18
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "entries": 4
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "entries": 57
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "entries": 44
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "entries": 25
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "entries": 46
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "entries": 4
+    }
+  ]
+}

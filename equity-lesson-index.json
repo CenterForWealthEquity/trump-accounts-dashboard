@@ -1,0 +1,398 @@
+{
+  "version": 3,
+  "revision": "funding-stories-detailed",
+  "lessons": [
+    {
+      "id": "shared-help",
+      "shortTitle": "Everyone has a part",
+      "title": "Four supporters. One child\u2019s future.",
+      "description": "A detailed, step-by-step journey through every contribution and the investment growth.",
+      "balance": 37320.95705530862,
+      "deposited": 20700,
+      "growth": 16620.957055308623,
+      "sources": [
+        {
+          "id": "government",
+          "label": "Government",
+          "color": "#26677d",
+          "once": 1000,
+          "annual": 0,
+          "years": 0,
+          "total": 1000,
+          "headline": "$1,000 at start",
+          "schedule": "No yearly payments"
+        },
+        {
+          "id": "family",
+          "label": "Family",
+          "color": "#3e7146",
+          "once": 0,
+          "annual": 300,
+          "years": 18,
+          "total": 5400,
+          "headline": "$25 / month",
+          "schedule": "$300/year for 18 years"
+        },
+        {
+          "id": "employer",
+          "label": "Employer",
+          "color": "#665990",
+          "once": 0,
+          "annual": 600,
+          "years": 18,
+          "total": 10800,
+          "headline": "$600 / year",
+          "schedule": "For all 18 years"
+        },
+        {
+          "id": "charity",
+          "label": "Charity",
+          "color": "#875f1b",
+          "once": 500,
+          "annual": 300,
+          "years": 10,
+          "total": 3500,
+          "headline": "$500 at start",
+          "schedule": "+ $300/year for 10 years"
+        }
+      ],
+      "assumptions": "One child with a working account. All listed contributions arrive. Government $1,000 once; family $300/year for 18 years; employer $600/year for 18 years; charity $500 once + $300/year for 10 years. Recurring deposits arrive at year end. 6% assumed annual return before a 0.25% annual asset fee. No tax calculation.",
+      "scenario": {
+        "config": {
+          "population": 1,
+          "startAge": 0,
+          "targetAge": 18,
+          "target": 25000,
+          "realDollars": false,
+          "enrollment": 100,
+          "goalShare": 100,
+          "budget": 180000000,
+          "returnRate": 6,
+          "fee": 0.25,
+          "inflation": 2.5,
+          "publicSeed": 1000,
+          "publicAnnual": 0,
+          "publicBoost": 0,
+          "philanthropySeed": 500,
+          "philanthropyAnnual": 300,
+          "philanthropyYears": 10,
+          "employerAnnual": 600,
+          "employerCoverage": 100,
+          "employerPersistence": 100,
+          "householdMonthly": 25,
+          "householdParticipation": 100,
+          "householdPersistence": 100,
+          "adminSetup": 0,
+          "adminAnnual": 0,
+          "incomeShares": [
+            0,
+            0,
+            100,
+            0,
+            0
+          ]
+        },
+        "selected": "blended"
+      },
+      "duration": 119.333,
+      "file": "./equity-lesson-shared-help-story-detailed.mp4",
+      "poster": "./equity-lesson-shared-help-story-detailed.jpg",
+      "captions": "./equity-lesson-shared-help-story-detailed.vtt",
+      "transcript": [
+        "Four supporters build one child\u2019s account. Follow each gift, each yearly deposit, and the investment change across eighteen years.",
+        "Government starts the account with one thousand dollars. Charity adds five hundred. The child begins with one thousand five hundred dollars invested.",
+        "The family sets aside twenty five dollars each month. Twelve small steps become three hundred dollars, deposited at the end of every year.",
+        "The employer contributes six hundred dollars at each year end. Repeated for eighteen years, that source adds ten thousand eight hundred dollars.",
+        "Charity adds three hundred dollars a year through year ten. Then those deposits stop, while the money already contributed stays invested.",
+        "For the first ten years, family, employer, and charity add twelve hundred dollars each year. Including the starting gifts, contributions reach thirteen thousand five hundred.",
+        "For the final eight years, family and employer continue with nine hundred dollars yearly. Those years add seventy two hundred dollars more.",
+        "The totals are one thousand from government, five thousand four hundred from family, ten thousand eight hundred from the employer, and three thousand five hundred from charity.",
+        "The twenty thousand seven hundred dollars is invested over time. With the stated return and fee assumptions, investment growth adds about 16,621 dollars.",
+        "Together, the example reaches about 37,321 dollars at age eighteen. That is above the twenty five thousand dollar goal, but investment returns are never guaranteed."
+      ],
+      "chapters": [
+        {
+          "title": "Meet the team",
+          "start": 0,
+          "end": 10.8,
+          "description": "One child \u00b7 18 years \u00b7 every dollar explained"
+        },
+        {
+          "title": "Starting gifts",
+          "start": 10.8,
+          "end": 22.433,
+          "description": "Government $1,000 + charity $500 at the start"
+        },
+        {
+          "title": "Family each month",
+          "start": 22.433,
+          "end": 33.367,
+          "description": "$25 each month becomes a $300 year-end deposit"
+        },
+        {
+          "title": "Employer each year",
+          "start": 33.367,
+          "end": 44.2,
+          "description": "18 yearly deposits \u00b7 $10,800 contributed in all"
+        },
+        {
+          "title": "Charity timeline",
+          "start": 44.2,
+          "end": 54.8,
+          "description": "$500 at the start + $300/year for 10 years"
+        },
+        {
+          "title": "Years 1\u201310",
+          "start": 54.8,
+          "end": 68.267,
+          "description": "Family $300 + employer $600 + charity $300 = $1,200/year"
+        },
+        {
+          "title": "Years 11\u201318",
+          "start": 68.267,
+          "end": 78.833,
+          "description": "Family $300 + employer $600 = $900/year \u00b7 charity has stopped"
+        },
+        {
+          "title": "Contribution totals",
+          "start": 78.833,
+          "end": 91.033,
+          "description": "Government $1,000 \u00b7 family $5,400 \u00b7 employer $10,800 \u00b7 charity $3,500"
+        },
+        {
+          "title": "Deposits and growth",
+          "start": 91.033,
+          "end": 104.667,
+          "description": "$20,700 deposited \u00b7 about $16,621 in assumed growth after fees"
+        },
+        {
+          "title": "The age-18 result",
+          "start": 104.667,
+          "end": 119.333,
+          "description": "Contributions + assumed investment growth \u00b7 returns are not guaranteed"
+        }
+      ]
+    },
+    {
+      "id": "small-steps",
+      "shortTitle": "Small steps add up",
+      "title": "A gift. A habit. A head start.",
+      "description": "See what $1,000 once and $25 a month could become.",
+      "balance": 11770.892262194338,
+      "deposited": 6400,
+      "growth": 5370.892262194338,
+      "sources": [
+        {
+          "id": "government",
+          "label": "Government",
+          "color": "#26677d",
+          "once": 1000,
+          "annual": 0,
+          "years": 0,
+          "total": 1000,
+          "headline": "$1,000 at start",
+          "schedule": "No yearly payments"
+        },
+        {
+          "id": "family",
+          "label": "Family",
+          "color": "#3e7146",
+          "once": 0,
+          "annual": 300,
+          "years": 18,
+          "total": 5400,
+          "headline": "$25 / month",
+          "schedule": "$300/year for 18 years"
+        },
+        {
+          "id": "employer",
+          "label": "Employer",
+          "color": "#665990",
+          "once": 0,
+          "annual": 0,
+          "years": 0,
+          "total": 0,
+          "headline": "$0",
+          "schedule": "Not contributing"
+        },
+        {
+          "id": "charity",
+          "label": "Charity",
+          "color": "#875f1b",
+          "once": 0,
+          "annual": 0,
+          "years": 0,
+          "total": 0,
+          "headline": "$0",
+          "schedule": "Not contributing"
+        }
+      ],
+      "assumptions": "One child with a working account. Government $1,000 at the start; family $25/month set aside and deposited as $300 at each year end, for 18 years. Employer and charity contribute $0. 6% assumed annual return before a 0.25% annual asset fee. No tax calculation.",
+      "scenario": {
+        "config": {
+          "population": 1,
+          "startAge": 0,
+          "targetAge": 18,
+          "target": 25000,
+          "realDollars": false,
+          "enrollment": 100,
+          "goalShare": 100,
+          "budget": 180000000,
+          "returnRate": 6,
+          "fee": 0.25,
+          "inflation": 2.5,
+          "publicSeed": 1000,
+          "publicAnnual": 0,
+          "publicBoost": 0,
+          "philanthropySeed": 500,
+          "philanthropyAnnual": 300,
+          "philanthropyYears": 10,
+          "employerAnnual": 600,
+          "employerCoverage": 100,
+          "employerPersistence": 100,
+          "householdMonthly": 25,
+          "householdParticipation": 100,
+          "householdPersistence": 100,
+          "adminSetup": 0,
+          "adminAnnual": 0,
+          "incomeShares": [
+            0,
+            0,
+            100,
+            0,
+            0
+          ]
+        },
+        "selected": "household"
+      },
+      "duration": 61.5,
+      "file": "./equity-lesson-small-steps-story-hd.mp4",
+      "poster": "./equity-lesson-small-steps-story-hd.jpg",
+      "captions": "./equity-lesson-small-steps-story-hd.vtt",
+      "transcript": [
+        "Government puts in one thousand dollars at the start, and nothing each year. The employer and charity contribute zero in this example. The family adds regular savings.",
+        "The family sets aside twenty five dollars each month. Twelve small amounts make three hundred dollars, deposited at the end of each year.",
+        "After eighteen years, government has paid one thousand dollars, and family contributions total five thousand four hundred. Together they put in six thousand four hundred. Watch the deposits and investment value grow separately.",
+        "At six percent assumed yearly growth, before a yearly fee of one quarter of one percent, the balance reaches about 11,771 dollars. That is still below twenty five thousand. Extra support would be needed. Returns are not guaranteed."
+      ],
+      "chapters": [
+        {
+          "title": "Who pays?",
+          "start": 0,
+          "end": 13.133,
+          "description": "Government $1,000 once. Employer $0. Charity $0."
+        },
+        {
+          "title": "$25 each month",
+          "start": 13.133,
+          "end": 23.833,
+          "description": "$25 set aside each month \u2192 $300 deposited at year end"
+        },
+        {
+          "title": "Follow 18 years",
+          "start": 23.833,
+          "end": 41.067,
+          "description": "Government $1,000 + family $5,400 = $6,400 contributed"
+        },
+        {
+          "title": "Compare with the goal",
+          "start": 41.067,
+          "end": 61.5,
+          "description": "About $11,771 versus a $25,000 goal"
+        }
+      ]
+    },
+    {
+      "id": "ups-and-downs",
+      "shortTitle": "Ups, downs & real risk",
+      "title": "Up 10%. Down 10%. Back to $100?",
+      "description": "A moving money example makes investment risk easier to see.",
+      "balance": 99,
+      "deposited": 100,
+      "growth": -1,
+      "sources": [
+        {
+          "id": "government",
+          "label": "Government",
+          "color": "#26677d",
+          "once": 0,
+          "annual": 0,
+          "years": 0,
+          "total": 0,
+          "headline": "$0",
+          "schedule": "No yearly payments"
+        },
+        {
+          "id": "family",
+          "label": "Family",
+          "color": "#3e7146",
+          "once": 100,
+          "annual": 0,
+          "years": 0,
+          "total": 100,
+          "headline": "$100 at start",
+          "schedule": "No yearly payments"
+        },
+        {
+          "id": "employer",
+          "label": "Employer",
+          "color": "#665990",
+          "once": 0,
+          "annual": 0,
+          "years": 0,
+          "total": 0,
+          "headline": "$0",
+          "schedule": "Not contributing"
+        },
+        {
+          "id": "charity",
+          "label": "Charity",
+          "color": "#875f1b",
+          "once": 0,
+          "annual": 0,
+          "years": 0,
+          "total": 0,
+          "headline": "$0",
+          "schedule": "Not contributing"
+        }
+      ],
+      "assumptions": "A separate family investment of $100 once. Government, employer and charity contribute $0. A 10% gain followed by a 10% loss, before fees and tax. This demonstrates arithmetic, not a simulated market forecast.",
+      "duration": 51.2,
+      "file": "./equity-lesson-ups-and-downs-story-hd.mp4",
+      "poster": "./equity-lesson-ups-and-downs-story-hd.jpg",
+      "captions": "./equity-lesson-ups-and-downs-story-hd.vtt",
+      "transcript": [
+        "For this separate example, a family invests one hundred dollars once. Government, employer and charity contribute zero. Now watch how investment changes affect the same money.",
+        "A ten percent gain on one hundred dollars adds ten dollars. The new value is one hundred and ten.",
+        "Now a ten percent loss is taken from one hundred and ten. That removes eleven dollars, leaving ninety nine. The same percentage acts on a different amount.",
+        "You finish one dollar below the starting amount, before fees and tax. The planner uses a constant rate to compare plans. Real investments move up and down. Try lower growth as well as higher growth."
+      ],
+      "chapters": [
+        {
+          "title": "The starting money",
+          "start": 0,
+          "end": 14.4,
+          "description": "Family $100 once. Other sources $0."
+        },
+        {
+          "title": "A 10% gain",
+          "start": 14.4,
+          "end": 22.567,
+          "description": "$100 + $10 = $110"
+        },
+        {
+          "title": "A 10% loss",
+          "start": 22.567,
+          "end": 35.067,
+          "description": "$110 \u2212 $11 = $99"
+        },
+        {
+          "title": "What this teaches",
+          "start": 35.067,
+          "end": 51.2,
+          "description": "A chosen growth rate is an assumption, not a promise."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "reviewedAt": "2026-10-24",
+  "sitesChecked": 63,
+  "iconsFound": 47,
+  "records": [
+    {
+      "host": "corporate.target.com",
+      "website": "https://corporate.target.com/",
+      "iconUrl": "https://corporate.target.com/assets/images/apple-touch-icon-152x152.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "corporate.walmart.com",
+      "website": "https://corporate.walmart.com/",
+      "iconUrl": "https://corporate.walmart.com/content/dam/corporate/site-images/WMT-Spark-New-SparkYellow-RGB.svg",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.costco.com",
+      "website": "https://www.costco.com/",
+      "iconUrl": "https://www.costco.com/nextGBrowseAssets/favicon.ico",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.jpmorganchase.com",
+      "website": "https://www.jpmorganchase.com/",
+      "iconUrl": "https://www.jpmorganchase.com/etc.clientlibs/cws/clientlibs/clientlib-base/resources/jpmc/images/jpmc-favicon-152.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.thekrogerco.com",
+      "website": "https://www.thekrogerco.com/",
+      "status": "No icon link found; standard favicon or initials remain available."
+    },
+    {
+      "host": "www.wellsfargo.com",
+      "website": "https://www.wellsfargo.com/",
+      "iconUrl": "https://www17.wellsfargomedia.com/assets/images/icons/apple-touch-icon_180x180.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "about.bankofamerica.com",
+      "website": "https://about.bankofamerica.com/en",
+      "status": "No icon link found; standard favicon or initials remain available."
+    },
+    {
+      "host": "corporate.pseg.com",
+      "website": "https://corporate.pseg.com/",
+      "iconUrl": "https://corporate.pseg.com/Content/GlobalContent/images/favicon.ico",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.bannerhealth.com",
+      "status": "Website metadata unavailable; standard favicon or initials remain available."
+    },
+    {
+      "host": "www.tysonfoods.com",
+      "website": "https://www.tysonfoods.com/",
+      "iconUrl": "https://www.tysonfoods.com/themes/custom/tyson/favicons/apple-touch-icon.png?v=1Sg0eVG1qy",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.thehartford.com",
+      "website": "https://www.thehartford.com/",
+      "iconUrl": "https://www.thehartford.com/favicon.svg",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.gci.com",
+      "website": "https://www.gci.com/",
+      "iconUrl": "https://www.gci.com/favicon_red.ico",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.regions.com",
+      "website": "https://www.regions.com/personal-banking",
+      "status": "No icon link found; standard favicon or initials remain available."
+    },
+    {
+      "host": "www.uchealth.org",
+      "website": "https://www.uchealth.org/",
+      "iconUrl": "https://www.uchealth.org/wp-content/themes/uchealth/img/favicons/apple-touch-icon-180x180-precomposed.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "about.kaiserpermanente.org",
+      "website": "https://about.kaiserpermanente.org/",
+      "status": "No icon link found; standard favicon or initials remain available."
+    },
+    {
+      "host": "christianacare.org",
+      "website": "https://christianacare.org/us/en",
+      "iconUrl": "https://christianacare.org/etc.clientlibs/ccorg/clientlibs/clientlib-site/resources/apple-touch-icon-180x180.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "corporate.homedepot.com",
+      "website": "https://corporate.homedepot.com/",
+      "iconUrl": "https://corporate.homedepot.com/themes/custom/bootstrap_thd/images/logo-favicon-homedepot.ico",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.micron.com",
+      "website": "https://www.micron.com/",
+      "iconUrl": "https://www.micron.com/content/dam/micron/global/favicon/apple-icon-180x180.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.publix.com",
+      "website": "https://www.publix.com/",
+      "iconUrl": "https://images.publixcdn.com/cms/images/publix/favicons/publix196.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.lilly.com",
+      "status": "Website metadata unavailable; standard favicon or initials remain available."
+    },
+    {
+      "host": "www.principal.com",
+      "website": "https://www.principal.com/",
+      "iconUrl": "https://www.principal.com/themes/custom/principalcom/favicon.ico",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.statefarm.com",
+      "website": "https://www.statefarm.com/",
+      "iconUrl": "https://www.statefarm.com/favicon.ico",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.hawaiianelectric.com",
+      "website": "https://www.hawaiianelectric.com/",
+      "iconUrl": "https://www.hawaiianelectric.com/images/favicon.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.medstarhealth.org",
+      "website": "https://www.medstarhealth.org/",
+      "iconUrl": "https://www.medstarhealth.org/-/media/project/mho/medstar/icons/apple-touch-icon.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.entergy.com",
+      "website": "https://www.entergy.com/",
+      "iconUrl": "https://www.entergy.com/wp-content/uploads/2024/06/FavIcon-180x180.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.humana.com",
+      "website": "https://www.humana.com/",
+      "iconUrl": "https://www.humana.com/assets/icons/apple-touch-icon-152x152.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.mainehealth.org",
+      "status": "Website metadata unavailable; standard favicon or initials remain available."
+    },
+    {
+      "host": "www.hopkinsmedicine.org",
+      "status": "Website metadata unavailable; standard favicon or initials remain available."
+    },
+    {
+      "host": "www.massgeneralbrigham.org",
+      "website": "https://www.massgeneralbrigham.org/",
+      "status": "No icon link found; standard favicon or initials remain available."
+    },
+    {
+      "host": "www.gm.com",
+      "website": "https://www.gm.com/",
+      "iconUrl": "https://www.gm.com/content/dam/company/img/us/en/gmcom/v4_webready/favicons/icon-180.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.mayoclinic.org",
+      "website": "https://www.mayoclinic.org/",
+      "iconUrl": "https://www.mayoclinic.org/assets/images/apple-touch-icon.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.bv.com",
+      "website": "https://www.bv.com/en-US",
+      "iconUrl": "https://www.bv.com/images/favicon.ico",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.bjc.org",
+      "website": "https://www.bjc.org/",
+      "iconUrl": "https://www.bjc.org/themes/custom/platform/assets/theme/favicon-bjc.ico",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.billingsclinic.com",
+      "website": "https://www.billingsclinic.com/",
+      "iconUrl": "https://www.billingsclinic.com/imgs/apple-touch-icon.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.prudential.com",
+      "website": "https://www.prudential.com/",
+      "iconUrl": "https://www.prudential.com/etc.clientlibs/pru/clientlibs/clientlib-site/resources/images/favicon.ico",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.dartmouth-hitchcock.org",
+      "website": "https://www.dartmouth-hitchcock.org/",
+      "iconUrl": "https://www.dartmouth-hitchcock.org/themes/custom/d_hh/icon.svg",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.mgmresorts.com",
+      "website": "https://www.mgmresorts.com/en.html",
+      "status": "No icon link found; standard favicon or initials remain available."
+    },
+    {
+      "host": "www.up.com",
+      "website": "https://www.up.com/",
+      "iconUrl": "https://www.up.com/etc.clientlibs/upcom/clientlibs/clientlib-site/resources/favicon/apple-icon-180x180.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "ingalls.huntingtoningalls.com",
+      "website": "https://www.hii.com/ingalls-shipbuilding",
+      "iconUrl": "https://www.hii.com/favicon.svg",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.sandia.gov",
+      "website": "https://www.sandia.gov/",
+      "iconUrl": "https://www.sandia.gov/app/themes/thunderberg/favicon.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.northwell.edu",
+      "website": "https://www.northwell.edu/",
+      "iconUrl": "https://www.northwell.edu/themes/custom/northwell_health_base/favicon.ico",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.columbia.com",
+      "status": "Website metadata unavailable; standard favicon or initials remain available."
+    },
+    {
+      "host": "www.nationwide.com",
+      "website": "https://www.nationwide.com/",
+      "iconUrl": "https://www.nationwide.com/favicon.ico",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "corporate.comcast.com",
+      "website": "https://corporate.comcast.com/",
+      "iconUrl": "https://corporate.comcast.com/resources/corporate/assets/img/favicon.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.cvshealth.com",
+      "website": "https://www.cvshealth.com/",
+      "status": "No icon link found; standard favicon or initials remain available."
+    },
+    {
+      "host": "www.oneok.com",
+      "website": "https://www.oneok.com/",
+      "iconUrl": "https://www.oneok.com/apple-touch-icon.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.duke-energy.com",
+      "website": "https://www.duke-energy.com/home",
+      "iconUrl": "https://www.duke-energy.com/dist/jsspublic/icon.svg",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.bobcat.com",
+      "website": "https://www.bobcat.com/na/en",
+      "iconUrl": "https://www.bobcat.com/favicons/web/favicon-196x196.ico",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.michelinman.com",
+      "website": "https://www.michelinman.com/",
+      "iconUrl": "https://www.michelinman.com/public/themes/michelin-commercial/assets/images/favicons/apple-touch-icon.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.heb.com",
+      "website": "https://www.heb.com/",
+      "status": "No icon link found; standard favicon or initials remain available."
+    },
+    {
+      "host": "intermountainhealthcare.org",
+      "website": "https://intermountainhealthcare.org/",
+      "iconUrl": "https://intermountainhealthcare.org/sc10/ih-apple-touch-icon.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.capitalone.com",
+      "website": "https://www.capitalone.com/",
+      "iconUrl": "https://www.capitalone.com/assets/shell/apple-touch-icon.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.nationallife.com",
+      "website": "https://www.nationallife.com/",
+      "iconUrl": "https://www.nationallife.com/-/media/Images/NationalLife/common/favicon-16x16.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.aboutamazon.com",
+      "website": "https://www.aboutamazon.com/",
+      "iconUrl": "https://www.aboutamazon.com/_next/static/media/apple-touch-icon.706b1b87.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.fedex.com",
+      "website": "https://www.fedex.com/global/choose-location.html",
+      "iconUrl": "https://www.fedex.com/etc.clientlibs/designs/fedex-common/images/resources/fx-favicon.ico",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.avera.org",
+      "website": "https://www.avera.org/",
+      "iconUrl": "https://www.avera.org/apple-touch-icon.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "wvumedicine.org",
+      "website": "https://wvumedicine.org/",
+      "iconUrl": "https://wvumedicine.org/wp-content/uploads/svg_favicon/svg-favicon.svg?date=2025-08-28T15:21:33+00:00?svg-favicon=2025-08-28T15:21:33+00:00",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.northwesternmutual.com",
+      "website": "https://www.northwesternmutual.com/",
+      "iconUrl": "https://www.northwesternmutual.com/template/assets/4.9.6/images/favicon/apple-touch-icon.png",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.ochsner.org",
+      "website": "https://www.ochsner.org/",
+      "iconUrl": "https://www.ochsner.org/assets/img/core/favicon.ico",
+      "reviewedAt": "2026-10-24"
+    },
+    {
+      "host": "www.rwjbh.org",
+      "status": "Website metadata unavailable; standard favicon or initials remain available."
+    },
+    {
+      "host": "www.verizon.com",
+      "website": "https://www.verizon.com/",
+      "status": "No icon link found; standard favicon or initials remain available."
+    },
+    {
+      "host": "www.marriott.com",
+      "status": "Website metadata unavailable; standard favicon or initials remain available."
+    },
+    {
+      "host": "www.bcbswy.com",
+      "website": "https://www.bcbswy.com/",
+      "iconUrl": "https://e52zknbx2is.exactdn.com/wp-content/uploads/cropped-process-blue-square-logo-website-white-background.png?strip=all&#038;resize=180%2C180",
+      "reviewedAt": "2026-10-24"
+    }
+  ]
+}

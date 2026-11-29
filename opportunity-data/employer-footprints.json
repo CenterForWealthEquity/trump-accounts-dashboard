@@ -1,0 +1,1286 @@
+{
+  "reviewedAt": "2026-10-25",
+  "method": "Official retailer state directories; only states with reviewed presence evidence are attached. Home Depot’s published state index was reviewed separately because its server blocks automated fetches.",
+  "records": [
+    {
+      "id": "walmart",
+      "reviewedAt": "2026-10-25",
+      "locations": {
+        "AL": {
+          "city": "Alabama store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Alabama. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/alabama",
+          "sourceTitle": "Walmart / Sam’s Club — official Alabama location directory"
+        },
+        "CA": {
+          "city": "California store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in California. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/california",
+          "sourceTitle": "Walmart / Sam’s Club — official California location directory"
+        },
+        "AZ": {
+          "city": "Arizona store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Arizona. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/arizona",
+          "sourceTitle": "Walmart / Sam’s Club — official Arizona location directory"
+        },
+        "CO": {
+          "city": "Colorado store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Colorado. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/colorado",
+          "sourceTitle": "Walmart / Sam’s Club — official Colorado location directory"
+        },
+        "AK": {
+          "city": "Alaska store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Alaska. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/alaska",
+          "sourceTitle": "Walmart / Sam’s Club — official Alaska location directory"
+        },
+        "CT": {
+          "city": "Connecticut store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Connecticut. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/connecticut",
+          "sourceTitle": "Walmart / Sam’s Club — official Connecticut location directory"
+        },
+        "AR": {
+          "city": "Arkansas store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Arkansas. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/arkansas",
+          "sourceTitle": "Walmart / Sam’s Club — official Arkansas location directory"
+        },
+        "DE": {
+          "city": "Delaware store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Delaware. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/delaware",
+          "sourceTitle": "Walmart / Sam’s Club — official Delaware location directory"
+        },
+        "DC": {
+          "city": "District of Columbia store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in District of Columbia. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/district-of-columbia",
+          "sourceTitle": "Walmart / Sam’s Club — official District of Columbia location directory"
+        },
+        "FL": {
+          "city": "Florida store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Florida. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/florida",
+          "sourceTitle": "Walmart / Sam’s Club — official Florida location directory"
+        },
+        "HI": {
+          "city": "Hawaii store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Hawaii. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/hawaii",
+          "sourceTitle": "Walmart / Sam’s Club — official Hawaii location directory"
+        },
+        "GA": {
+          "city": "Georgia store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Georgia. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/georgia",
+          "sourceTitle": "Walmart / Sam’s Club — official Georgia location directory"
+        },
+        "ID": {
+          "city": "Idaho store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Idaho. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/idaho",
+          "sourceTitle": "Walmart / Sam’s Club — official Idaho location directory"
+        },
+        "IL": {
+          "city": "Illinois store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Illinois. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/illinois",
+          "sourceTitle": "Walmart / Sam’s Club — official Illinois location directory"
+        },
+        "IN": {
+          "city": "Indiana store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Indiana. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/indiana",
+          "sourceTitle": "Walmart / Sam’s Club — official Indiana location directory"
+        },
+        "IA": {
+          "city": "Iowa store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Iowa. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/iowa",
+          "sourceTitle": "Walmart / Sam’s Club — official Iowa location directory"
+        },
+        "KS": {
+          "city": "Kansas store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Kansas. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/kansas",
+          "sourceTitle": "Walmart / Sam’s Club — official Kansas location directory"
+        },
+        "KY": {
+          "city": "Kentucky store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Kentucky. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/kentucky",
+          "sourceTitle": "Walmart / Sam’s Club — official Kentucky location directory"
+        },
+        "LA": {
+          "city": "Louisiana store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Louisiana. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/louisiana",
+          "sourceTitle": "Walmart / Sam’s Club — official Louisiana location directory"
+        },
+        "ME": {
+          "city": "Maine store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Maine. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/maine",
+          "sourceTitle": "Walmart / Sam’s Club — official Maine location directory"
+        },
+        "MD": {
+          "city": "Maryland store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Maryland. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/maryland",
+          "sourceTitle": "Walmart / Sam’s Club — official Maryland location directory"
+        },
+        "MA": {
+          "city": "Massachusetts store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Massachusetts. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/massachusetts",
+          "sourceTitle": "Walmart / Sam’s Club — official Massachusetts location directory"
+        },
+        "MI": {
+          "city": "Michigan store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Michigan. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/michigan",
+          "sourceTitle": "Walmart / Sam’s Club — official Michigan location directory"
+        },
+        "MO": {
+          "city": "Missouri store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Missouri. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/missouri",
+          "sourceTitle": "Walmart / Sam’s Club — official Missouri location directory"
+        },
+        "MN": {
+          "city": "Minnesota store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Minnesota. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/minnesota",
+          "sourceTitle": "Walmart / Sam’s Club — official Minnesota location directory"
+        },
+        "MS": {
+          "city": "Mississippi store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Mississippi. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/mississippi",
+          "sourceTitle": "Walmart / Sam’s Club — official Mississippi location directory"
+        },
+        "NE": {
+          "city": "Nebraska store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Nebraska. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/nebraska",
+          "sourceTitle": "Walmart / Sam’s Club — official Nebraska location directory"
+        },
+        "NH": {
+          "city": "New Hampshire store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in New Hampshire. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/new-hampshire",
+          "sourceTitle": "Walmart / Sam’s Club — official New Hampshire location directory"
+        },
+        "MT": {
+          "city": "Montana store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Montana. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/montana",
+          "sourceTitle": "Walmart / Sam’s Club — official Montana location directory"
+        },
+        "NV": {
+          "city": "Nevada store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Nevada. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/nevada",
+          "sourceTitle": "Walmart / Sam’s Club — official Nevada location directory"
+        },
+        "NJ": {
+          "city": "New Jersey store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in New Jersey. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/new-jersey",
+          "sourceTitle": "Walmart / Sam’s Club — official New Jersey location directory"
+        },
+        "NY": {
+          "city": "New York store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in New York. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/new-york",
+          "sourceTitle": "Walmart / Sam’s Club — official New York location directory"
+        },
+        "NM": {
+          "city": "New Mexico store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in New Mexico. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/new-mexico",
+          "sourceTitle": "Walmart / Sam’s Club — official New Mexico location directory"
+        },
+        "NC": {
+          "city": "North Carolina store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in North Carolina. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/north-carolina",
+          "sourceTitle": "Walmart / Sam’s Club — official North Carolina location directory"
+        },
+        "ND": {
+          "city": "North Dakota store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in North Dakota. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/north-dakota",
+          "sourceTitle": "Walmart / Sam’s Club — official North Dakota location directory"
+        },
+        "OK": {
+          "city": "Oklahoma store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Oklahoma. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/oklahoma",
+          "sourceTitle": "Walmart / Sam’s Club — official Oklahoma location directory"
+        },
+        "OH": {
+          "city": "Ohio store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Ohio. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/ohio",
+          "sourceTitle": "Walmart / Sam’s Club — official Ohio location directory"
+        },
+        "OR": {
+          "city": "Oregon store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Oregon. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/oregon",
+          "sourceTitle": "Walmart / Sam’s Club — official Oregon location directory"
+        },
+        "PA": {
+          "city": "Pennsylvania store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Pennsylvania. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/pennsylvania",
+          "sourceTitle": "Walmart / Sam’s Club — official Pennsylvania location directory"
+        },
+        "RI": {
+          "city": "Rhode Island store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Rhode Island. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/rhode-island",
+          "sourceTitle": "Walmart / Sam’s Club — official Rhode Island location directory"
+        },
+        "TN": {
+          "city": "Tennessee store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Tennessee. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/tennessee",
+          "sourceTitle": "Walmart / Sam’s Club — official Tennessee location directory"
+        },
+        "SC": {
+          "city": "South Carolina store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in South Carolina. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/south-carolina",
+          "sourceTitle": "Walmart / Sam’s Club — official South Carolina location directory"
+        },
+        "SD": {
+          "city": "South Dakota store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in South Dakota. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/south-dakota",
+          "sourceTitle": "Walmart / Sam’s Club — official South Dakota location directory"
+        },
+        "TX": {
+          "city": "Texas store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Texas. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/texas",
+          "sourceTitle": "Walmart / Sam’s Club — official Texas location directory"
+        },
+        "VT": {
+          "city": "Vermont store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Vermont. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/vermont",
+          "sourceTitle": "Walmart / Sam’s Club — official Vermont location directory"
+        },
+        "UT": {
+          "city": "Utah store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Utah. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/utah",
+          "sourceTitle": "Walmart / Sam’s Club — official Utah location directory"
+        },
+        "VA": {
+          "city": "Virginia store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Virginia. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/virginia",
+          "sourceTitle": "Walmart / Sam’s Club — official Virginia location directory"
+        },
+        "WV": {
+          "city": "West Virginia store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in West Virginia. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/west-virginia",
+          "sourceTitle": "Walmart / Sam’s Club — official West Virginia location directory"
+        },
+        "WI": {
+          "city": "Wisconsin store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Wisconsin. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/wisconsin",
+          "sourceTitle": "Walmart / Sam’s Club — official Wisconsin location directory"
+        },
+        "WA": {
+          "city": "Washington store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Washington. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/washington",
+          "sourceTitle": "Walmart / Sam’s Club — official Washington location directory"
+        },
+        "WY": {
+          "city": "Wyoming store locations",
+          "evidence": "Walmart / Sam’s Club’s official state directory lists operating locations in Wyoming. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://corporate.walmart.com/about/location-facts/united-states/wyoming",
+          "sourceTitle": "Walmart / Sam’s Club — official Wyoming location directory"
+        }
+      }
+    },
+    {
+      "id": "target",
+      "reviewedAt": "2026-10-25",
+      "locations": {
+        "AK": {
+          "city": "Alaska store locations",
+          "evidence": "Target’s official state directory lists operating locations in Alaska. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/alaska",
+          "sourceTitle": "Target — official Alaska location directory"
+        },
+        "AL": {
+          "city": "Alabama store locations",
+          "evidence": "Target’s official state directory lists operating locations in Alabama. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/alabama",
+          "sourceTitle": "Target — official Alabama location directory"
+        },
+        "AR": {
+          "city": "Arkansas store locations",
+          "evidence": "Target’s official state directory lists operating locations in Arkansas. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/arkansas",
+          "sourceTitle": "Target — official Arkansas location directory"
+        },
+        "AZ": {
+          "city": "Arizona store locations",
+          "evidence": "Target’s official state directory lists operating locations in Arizona. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/arizona",
+          "sourceTitle": "Target — official Arizona location directory"
+        },
+        "CT": {
+          "city": "Connecticut store locations",
+          "evidence": "Target’s official state directory lists operating locations in Connecticut. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/connecticut",
+          "sourceTitle": "Target — official Connecticut location directory"
+        },
+        "DE": {
+          "city": "Delaware store locations",
+          "evidence": "Target’s official state directory lists operating locations in Delaware. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/delaware",
+          "sourceTitle": "Target — official Delaware location directory"
+        },
+        "CO": {
+          "city": "Colorado store locations",
+          "evidence": "Target’s official state directory lists operating locations in Colorado. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/colorado",
+          "sourceTitle": "Target — official Colorado location directory"
+        },
+        "GA": {
+          "city": "Georgia store locations",
+          "evidence": "Target’s official state directory lists operating locations in Georgia. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/georgia",
+          "sourceTitle": "Target — official Georgia location directory"
+        },
+        "HI": {
+          "city": "Hawaii store locations",
+          "evidence": "Target’s official state directory lists operating locations in Hawaii. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/hawaii",
+          "sourceTitle": "Target — official Hawaii location directory"
+        },
+        "FL": {
+          "city": "Florida store locations",
+          "evidence": "Target’s official state directory lists operating locations in Florida. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/florida",
+          "sourceTitle": "Target — official Florida location directory"
+        },
+        "ID": {
+          "city": "Idaho store locations",
+          "evidence": "Target’s official state directory lists operating locations in Idaho. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/idaho",
+          "sourceTitle": "Target — official Idaho location directory"
+        },
+        "CA": {
+          "city": "California store locations",
+          "evidence": "Target’s official state directory lists operating locations in California. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/california",
+          "sourceTitle": "Target — official California location directory"
+        },
+        "IL": {
+          "city": "Illinois store locations",
+          "evidence": "Target’s official state directory lists operating locations in Illinois. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/illinois",
+          "sourceTitle": "Target — official Illinois location directory"
+        },
+        "IA": {
+          "city": "Iowa store locations",
+          "evidence": "Target’s official state directory lists operating locations in Iowa. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/iowa",
+          "sourceTitle": "Target — official Iowa location directory"
+        },
+        "IN": {
+          "city": "Indiana store locations",
+          "evidence": "Target’s official state directory lists operating locations in Indiana. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/indiana",
+          "sourceTitle": "Target — official Indiana location directory"
+        },
+        "KY": {
+          "city": "Kentucky store locations",
+          "evidence": "Target’s official state directory lists operating locations in Kentucky. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/kentucky",
+          "sourceTitle": "Target — official Kentucky location directory"
+        },
+        "KS": {
+          "city": "Kansas store locations",
+          "evidence": "Target’s official state directory lists operating locations in Kansas. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/kansas",
+          "sourceTitle": "Target — official Kansas location directory"
+        },
+        "LA": {
+          "city": "Louisiana store locations",
+          "evidence": "Target’s official state directory lists operating locations in Louisiana. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/louisiana",
+          "sourceTitle": "Target — official Louisiana location directory"
+        },
+        "MD": {
+          "city": "Maryland store locations",
+          "evidence": "Target’s official state directory lists operating locations in Maryland. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/maryland",
+          "sourceTitle": "Target — official Maryland location directory"
+        },
+        "MA": {
+          "city": "Massachusetts store locations",
+          "evidence": "Target’s official state directory lists operating locations in Massachusetts. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/massachusetts",
+          "sourceTitle": "Target — official Massachusetts location directory"
+        },
+        "ME": {
+          "city": "Maine store locations",
+          "evidence": "Target’s official state directory lists operating locations in Maine. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/maine",
+          "sourceTitle": "Target — official Maine location directory"
+        },
+        "MI": {
+          "city": "Michigan store locations",
+          "evidence": "Target’s official state directory lists operating locations in Michigan. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/michigan",
+          "sourceTitle": "Target — official Michigan location directory"
+        },
+        "MS": {
+          "city": "Mississippi store locations",
+          "evidence": "Target’s official state directory lists operating locations in Mississippi. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/mississippi",
+          "sourceTitle": "Target — official Mississippi location directory"
+        },
+        "MT": {
+          "city": "Montana store locations",
+          "evidence": "Target’s official state directory lists operating locations in Montana. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/montana",
+          "sourceTitle": "Target — official Montana location directory"
+        },
+        "MN": {
+          "city": "Minnesota store locations",
+          "evidence": "Target’s official state directory lists operating locations in Minnesota. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/minnesota",
+          "sourceTitle": "Target — official Minnesota location directory"
+        },
+        "MO": {
+          "city": "Missouri store locations",
+          "evidence": "Target’s official state directory lists operating locations in Missouri. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/missouri",
+          "sourceTitle": "Target — official Missouri location directory"
+        },
+        "NV": {
+          "city": "Nevada store locations",
+          "evidence": "Target’s official state directory lists operating locations in Nevada. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/nevada",
+          "sourceTitle": "Target — official Nevada location directory"
+        },
+        "NJ": {
+          "city": "New Jersey store locations",
+          "evidence": "Target’s official state directory lists operating locations in New Jersey. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/new-jersey",
+          "sourceTitle": "Target — official New Jersey location directory"
+        },
+        "NH": {
+          "city": "New Hampshire store locations",
+          "evidence": "Target’s official state directory lists operating locations in New Hampshire. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/new-hampshire",
+          "sourceTitle": "Target — official New Hampshire location directory"
+        },
+        "NE": {
+          "city": "Nebraska store locations",
+          "evidence": "Target’s official state directory lists operating locations in Nebraska. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/nebraska",
+          "sourceTitle": "Target — official Nebraska location directory"
+        },
+        "NM": {
+          "city": "New Mexico store locations",
+          "evidence": "Target’s official state directory lists operating locations in New Mexico. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/new-mexico",
+          "sourceTitle": "Target — official New Mexico location directory"
+        },
+        "ND": {
+          "city": "North Dakota store locations",
+          "evidence": "Target’s official state directory lists operating locations in North Dakota. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/north-dakota",
+          "sourceTitle": "Target — official North Dakota location directory"
+        },
+        "NC": {
+          "city": "North Carolina store locations",
+          "evidence": "Target’s official state directory lists operating locations in North Carolina. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/north-carolina",
+          "sourceTitle": "Target — official North Carolina location directory"
+        },
+        "OR": {
+          "city": "Oregon store locations",
+          "evidence": "Target’s official state directory lists operating locations in Oregon. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/oregon",
+          "sourceTitle": "Target — official Oregon location directory"
+        },
+        "NY": {
+          "city": "New York store locations",
+          "evidence": "Target’s official state directory lists operating locations in New York. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/new-york",
+          "sourceTitle": "Target — official New York location directory"
+        },
+        "OH": {
+          "city": "Ohio store locations",
+          "evidence": "Target’s official state directory lists operating locations in Ohio. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/ohio",
+          "sourceTitle": "Target — official Ohio location directory"
+        },
+        "OK": {
+          "city": "Oklahoma store locations",
+          "evidence": "Target’s official state directory lists operating locations in Oklahoma. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/oklahoma",
+          "sourceTitle": "Target — official Oklahoma location directory"
+        },
+        "RI": {
+          "city": "Rhode Island store locations",
+          "evidence": "Target’s official state directory lists operating locations in Rhode Island. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/rhode-island",
+          "sourceTitle": "Target — official Rhode Island location directory"
+        },
+        "SC": {
+          "city": "South Carolina store locations",
+          "evidence": "Target’s official state directory lists operating locations in South Carolina. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/south-carolina",
+          "sourceTitle": "Target — official South Carolina location directory"
+        },
+        "SD": {
+          "city": "South Dakota store locations",
+          "evidence": "Target’s official state directory lists operating locations in South Dakota. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/south-dakota",
+          "sourceTitle": "Target — official South Dakota location directory"
+        },
+        "PA": {
+          "city": "Pennsylvania store locations",
+          "evidence": "Target’s official state directory lists operating locations in Pennsylvania. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/pennsylvania",
+          "sourceTitle": "Target — official Pennsylvania location directory"
+        },
+        "UT": {
+          "city": "Utah store locations",
+          "evidence": "Target’s official state directory lists operating locations in Utah. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/utah",
+          "sourceTitle": "Target — official Utah location directory"
+        },
+        "TN": {
+          "city": "Tennessee store locations",
+          "evidence": "Target’s official state directory lists operating locations in Tennessee. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/tennessee",
+          "sourceTitle": "Target — official Tennessee location directory"
+        },
+        "VT": {
+          "city": "Vermont store locations",
+          "evidence": "Target’s official state directory lists operating locations in Vermont. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/vermont",
+          "sourceTitle": "Target — official Vermont location directory"
+        },
+        "WA": {
+          "city": "Washington store locations",
+          "evidence": "Target’s official state directory lists operating locations in Washington. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/washington",
+          "sourceTitle": "Target — official Washington location directory"
+        },
+        "WV": {
+          "city": "West Virginia store locations",
+          "evidence": "Target’s official state directory lists operating locations in West Virginia. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/west-virginia",
+          "sourceTitle": "Target — official West Virginia location directory"
+        },
+        "VA": {
+          "city": "Virginia store locations",
+          "evidence": "Target’s official state directory lists operating locations in Virginia. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/virginia",
+          "sourceTitle": "Target — official Virginia location directory"
+        },
+        "WY": {
+          "city": "Wyoming store locations",
+          "evidence": "Target’s official state directory lists operating locations in Wyoming. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/wyoming",
+          "sourceTitle": "Target — official Wyoming location directory"
+        },
+        "TX": {
+          "city": "Texas store locations",
+          "evidence": "Target’s official state directory lists operating locations in Texas. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/texas",
+          "sourceTitle": "Target — official Texas location directory"
+        },
+        "WI": {
+          "city": "Wisconsin store locations",
+          "evidence": "Target’s official state directory lists operating locations in Wisconsin. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.target.com/store-locator/store-directory/wisconsin",
+          "sourceTitle": "Target — official Wisconsin location directory"
+        }
+      }
+    },
+    {
+      "id": "lowes",
+      "reviewedAt": "2026-10-25",
+      "locations": {
+        "AL": {
+          "city": "Alabama store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Alabama. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Alabama/AL",
+          "sourceTitle": "Lowe’s — official Alabama location directory"
+        },
+        "AZ": {
+          "city": "Arizona store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Arizona. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Arizona/AZ",
+          "sourceTitle": "Lowe’s — official Arizona location directory"
+        },
+        "CA": {
+          "city": "California store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in California. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/California/CA",
+          "sourceTitle": "Lowe’s — official California location directory"
+        },
+        "AR": {
+          "city": "Arkansas store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Arkansas. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Arkansas/AR",
+          "sourceTitle": "Lowe’s — official Arkansas location directory"
+        },
+        "AK": {
+          "city": "Alaska store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Alaska. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Alaska/AK",
+          "sourceTitle": "Lowe’s — official Alaska location directory"
+        },
+        "CT": {
+          "city": "Connecticut store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Connecticut. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Connecticut/CT",
+          "sourceTitle": "Lowe’s — official Connecticut location directory"
+        },
+        "CO": {
+          "city": "Colorado store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Colorado. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Colorado/CO",
+          "sourceTitle": "Lowe’s — official Colorado location directory"
+        },
+        "DE": {
+          "city": "Delaware store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Delaware. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Delaware/DE",
+          "sourceTitle": "Lowe’s — official Delaware location directory"
+        },
+        "FL": {
+          "city": "Florida store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Florida. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Florida/FL",
+          "sourceTitle": "Lowe’s — official Florida location directory"
+        },
+        "HI": {
+          "city": "Hawaii store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Hawaii. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Hawaii/HI",
+          "sourceTitle": "Lowe’s — official Hawaii location directory"
+        },
+        "ID": {
+          "city": "Idaho store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Idaho. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Idaho/ID",
+          "sourceTitle": "Lowe’s — official Idaho location directory"
+        },
+        "GA": {
+          "city": "Georgia store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Georgia. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Georgia/GA",
+          "sourceTitle": "Lowe’s — official Georgia location directory"
+        },
+        "IN": {
+          "city": "Indiana store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Indiana. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Indiana/IN",
+          "sourceTitle": "Lowe’s — official Indiana location directory"
+        },
+        "IL": {
+          "city": "Illinois store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Illinois. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Illinois/IL",
+          "sourceTitle": "Lowe’s — official Illinois location directory"
+        },
+        "IA": {
+          "city": "Iowa store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Iowa. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Iowa/IA",
+          "sourceTitle": "Lowe’s — official Iowa location directory"
+        },
+        "KS": {
+          "city": "Kansas store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Kansas. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Kansas/KS",
+          "sourceTitle": "Lowe’s — official Kansas location directory"
+        },
+        "KY": {
+          "city": "Kentucky store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Kentucky. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Kentucky/KY",
+          "sourceTitle": "Lowe’s — official Kentucky location directory"
+        },
+        "LA": {
+          "city": "Louisiana store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Louisiana. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Louisiana/LA",
+          "sourceTitle": "Lowe’s — official Louisiana location directory"
+        },
+        "ME": {
+          "city": "Maine store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Maine. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Maine/ME",
+          "sourceTitle": "Lowe’s — official Maine location directory"
+        },
+        "MD": {
+          "city": "Maryland store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Maryland. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Maryland/MD",
+          "sourceTitle": "Lowe’s — official Maryland location directory"
+        },
+        "MA": {
+          "city": "Massachusetts store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Massachusetts. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Massachusetts/MA",
+          "sourceTitle": "Lowe’s — official Massachusetts location directory"
+        },
+        "MI": {
+          "city": "Michigan store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Michigan. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Michigan/MI",
+          "sourceTitle": "Lowe’s — official Michigan location directory"
+        },
+        "MN": {
+          "city": "Minnesota store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Minnesota. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Minnesota/MN",
+          "sourceTitle": "Lowe’s — official Minnesota location directory"
+        },
+        "MS": {
+          "city": "Mississippi store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Mississippi. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Mississippi/MS",
+          "sourceTitle": "Lowe’s — official Mississippi location directory"
+        },
+        "MO": {
+          "city": "Missouri store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Missouri. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Missouri/MO",
+          "sourceTitle": "Lowe’s — official Missouri location directory"
+        },
+        "NE": {
+          "city": "Nebraska store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Nebraska. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Nebraska/NE",
+          "sourceTitle": "Lowe’s — official Nebraska location directory"
+        },
+        "NH": {
+          "city": "New Hampshire store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in New Hampshire. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/New-Hampshire/NH",
+          "sourceTitle": "Lowe’s — official New Hampshire location directory"
+        },
+        "NJ": {
+          "city": "New Jersey store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in New Jersey. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/New-Jersey/NJ",
+          "sourceTitle": "Lowe’s — official New Jersey location directory"
+        },
+        "NV": {
+          "city": "Nevada store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Nevada. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Nevada/NV",
+          "sourceTitle": "Lowe’s — official Nevada location directory"
+        },
+        "MT": {
+          "city": "Montana store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Montana. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Montana/MT",
+          "sourceTitle": "Lowe’s — official Montana location directory"
+        },
+        "NM": {
+          "city": "New Mexico store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in New Mexico. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/New-Mexico/NM",
+          "sourceTitle": "Lowe’s — official New Mexico location directory"
+        },
+        "NY": {
+          "city": "New York store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in New York. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/New-York/NY",
+          "sourceTitle": "Lowe’s — official New York location directory"
+        },
+        "ND": {
+          "city": "North Dakota store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in North Dakota. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/North-Dakota/ND",
+          "sourceTitle": "Lowe’s — official North Dakota location directory"
+        },
+        "NC": {
+          "city": "North Carolina store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in North Carolina. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/North-Carolina/NC",
+          "sourceTitle": "Lowe’s — official North Carolina location directory"
+        },
+        "OH": {
+          "city": "Ohio store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Ohio. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Ohio/OH",
+          "sourceTitle": "Lowe’s — official Ohio location directory"
+        },
+        "OK": {
+          "city": "Oklahoma store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Oklahoma. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Oklahoma/OK",
+          "sourceTitle": "Lowe’s — official Oklahoma location directory"
+        },
+        "PA": {
+          "city": "Pennsylvania store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Pennsylvania. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Pennsylvania/PA",
+          "sourceTitle": "Lowe’s — official Pennsylvania location directory"
+        },
+        "OR": {
+          "city": "Oregon store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Oregon. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Oregon/OR",
+          "sourceTitle": "Lowe’s — official Oregon location directory"
+        },
+        "RI": {
+          "city": "Rhode Island store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Rhode Island. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Rhode-Island/RI",
+          "sourceTitle": "Lowe’s — official Rhode Island location directory"
+        },
+        "SD": {
+          "city": "South Dakota store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in South Dakota. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/South-Dakota/SD",
+          "sourceTitle": "Lowe’s — official South Dakota location directory"
+        },
+        "TN": {
+          "city": "Tennessee store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Tennessee. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Tennessee/TN",
+          "sourceTitle": "Lowe’s — official Tennessee location directory"
+        },
+        "TX": {
+          "city": "Texas store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Texas. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Texas/TX",
+          "sourceTitle": "Lowe’s — official Texas location directory"
+        },
+        "SC": {
+          "city": "South Carolina store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in South Carolina. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/South-Carolina/SC",
+          "sourceTitle": "Lowe’s — official South Carolina location directory"
+        },
+        "UT": {
+          "city": "Utah store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Utah. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Utah/UT",
+          "sourceTitle": "Lowe’s — official Utah location directory"
+        },
+        "VT": {
+          "city": "Vermont store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Vermont. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Vermont/VT",
+          "sourceTitle": "Lowe’s — official Vermont location directory"
+        },
+        "VA": {
+          "city": "Virginia store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Virginia. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Virginia/VA",
+          "sourceTitle": "Lowe’s — official Virginia location directory"
+        },
+        "WA": {
+          "city": "Washington store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Washington. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Washington/WA",
+          "sourceTitle": "Lowe’s — official Washington location directory"
+        },
+        "WI": {
+          "city": "Wisconsin store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Wisconsin. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Wisconsin/WI",
+          "sourceTitle": "Lowe’s — official Wisconsin location directory"
+        },
+        "WV": {
+          "city": "West Virginia store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in West Virginia. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/West-Virginia/WV",
+          "sourceTitle": "Lowe’s — official West Virginia location directory"
+        },
+        "WY": {
+          "city": "Wyoming store locations",
+          "evidence": "Lowe’s’s official state directory lists operating locations in Wyoming. Use that directory to choose a local facility and request its community or employee-benefits decision maker. The listing does not establish program participation.",
+          "sourceUrl": "https://www.lowes.com/Lowes-Stores/Wyoming/WY",
+          "sourceTitle": "Lowe’s — official Wyoming location directory"
+        }
+      }
+    },
+    {
+      "id": "home-depot",
+      "reviewedAt": "2026-10-25",
+      "locations": {
+        "AL": {
+          "city": "Alabama store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Alabama in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "AK": {
+          "city": "Alaska store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Alaska in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "AZ": {
+          "city": "Arizona store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Arizona in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "AR": {
+          "city": "Arkansas store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Arkansas in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "CA": {
+          "city": "California store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes California in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "CO": {
+          "city": "Colorado store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Colorado in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "CT": {
+          "city": "Connecticut store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Connecticut in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "DE": {
+          "city": "Delaware store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Delaware in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "DC": {
+          "city": "District of Columbia store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Dist of Columbia in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "FL": {
+          "city": "Florida store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Florida in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "GA": {
+          "city": "Georgia store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Georgia in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "HI": {
+          "city": "Hawaii store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Hawaii in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "ID": {
+          "city": "Idaho store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Idaho in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "IL": {
+          "city": "Illinois store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Illinois in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "IN": {
+          "city": "Indiana store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Indiana in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "IA": {
+          "city": "Iowa store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Iowa in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "KS": {
+          "city": "Kansas store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Kansas in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "KY": {
+          "city": "Kentucky store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Kentucky in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "LA": {
+          "city": "Louisiana store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Louisiana in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "ME": {
+          "city": "Maine store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Maine in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "MD": {
+          "city": "Maryland store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Maryland in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "MA": {
+          "city": "Massachusetts store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Massachusetts in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "MI": {
+          "city": "Michigan store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Michigan in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "MN": {
+          "city": "Minnesota store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Minnesota in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "MS": {
+          "city": "Mississippi store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Mississippi in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "MO": {
+          "city": "Missouri store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Missouri in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "MT": {
+          "city": "Montana store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Montana in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "NE": {
+          "city": "Nebraska store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Nebraska in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "NV": {
+          "city": "Nevada store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Nevada in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "NH": {
+          "city": "New Hampshire store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes New Hampshire in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "NJ": {
+          "city": "New Jersey store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes New Jersey in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "NM": {
+          "city": "New Mexico store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes New Mexico in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "NY": {
+          "city": "New York store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes New York in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "NC": {
+          "city": "North Carolina store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes North Carolina in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "ND": {
+          "city": "North Dakota store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes North Dakota in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "OH": {
+          "city": "Ohio store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Ohio in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "OK": {
+          "city": "Oklahoma store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Oklahoma in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "OR": {
+          "city": "Oregon store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Oregon in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "PA": {
+          "city": "Pennsylvania store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Pennsylvania in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "RI": {
+          "city": "Rhode Island store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Rhode Island in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "SC": {
+          "city": "South Carolina store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes South Carolina in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "SD": {
+          "city": "South Dakota store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes South Dakota in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "TN": {
+          "city": "Tennessee store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Tennessee in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "TX": {
+          "city": "Texas store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Texas in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "UT": {
+          "city": "Utah store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Utah in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "VT": {
+          "city": "Vermont store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Vermont in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "VA": {
+          "city": "Virginia store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Virginia in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "WA": {
+          "city": "Washington store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Washington in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "WV": {
+          "city": "West Virginia store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes West Virginia in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "WI": {
+          "city": "Wisconsin store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Wisconsin in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        },
+        "WY": {
+          "city": "Wyoming store locations",
+          "evidence": "The Home Depot’s official Store Directory explicitly includes Wyoming in its state-location index. Confirm the specific local facility and employee-benefits owner before outreach.",
+          "sourceUrl": "https://www.homedepot.com/l/storeDirectory",
+          "sourceTitle": "The Home Depot — official state store directory"
+        }
+      }
+    }
+  ],
+  "baseProfiles": [
+    {
+      "id": "lowes",
+      "name": "Lowe’s",
+      "kind": "employer",
+      "discoveryScope": "national",
+      "states": null,
+      "websiteUrl": "https://corporate.lowes.com/",
+      "contactUrl": "https://www.lowes.com/Lowes-Stores",
+      "capability": "Home-improvement retailer included for a proposed employee-family education conversation.",
+      "contactRole": "Suggested: local store leadership or community partnerships team; request the HR / employee benefits owner",
+      "pilotFormat": "Use the official state store directory to identify a local facility, request the employee-benefits owner and explore a voluntary employee-family resource session.",
+      "verificationNote": "Store-directory evidence does not establish a partnership, direct HR contact, contribution commitment or permission to organize an event.",
+      "footprintNote": "Official store-directory state presence; confirm the current local facility and its decision maker.",
+      "verifiedAt": "2026-10-25",
+      "sources": [
+        {
+          "title": "Lowe’s — official store directory",
+          "url": "https://www.lowes.com/Lowes-Stores"
+        }
+      ]
+    },
+    {
+      "id": "home-depot",
+      "name": "The Home Depot",
+      "kind": "employer",
+      "discoveryScope": "national",
+      "states": null,
+      "websiteUrl": "https://corporate.homedepot.com/",
+      "contactUrl": "https://www.homedepot.com/l/storeDirectory",
+      "capability": "Home-improvement retailer included for a proposed employee-family education conversation.",
+      "contactRole": "Suggested: local store leadership or community partnerships team; request the HR / employee benefits owner",
+      "pilotFormat": "Use the official state store directory to identify a local facility, request the employee-benefits owner and explore a voluntary employee-family resource session.",
+      "verificationNote": "Store-directory evidence does not establish a partnership, direct HR contact, contribution commitment or permission to organize an event.",
+      "footprintNote": "Official store-directory state presence; confirm the current local facility and its decision maker.",
+      "verifiedAt": "2026-10-25",
+      "sources": [
+        {
+          "title": "The Home Depot — official store directory",
+          "url": "https://www.homedepot.com/l/storeDirectory"
+        }
+      ]
+    }
+  ]
+}

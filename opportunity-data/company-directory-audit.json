@@ -1,0 +1,145 @@
+{
+  "reviewedAt": "2026-10-25",
+  "method": "Official company directory state links plus separately verified, purpose-labeled contact sources.",
+  "chains": [
+    {
+      "id": "best-buy",
+      "name": "Best Buy",
+      "states": 50,
+      "rootSource": "https://stores.bestbuy.com/",
+      "phoneSource": "https://www.bestbuy.com/contact-us",
+      "emailSource": null,
+      "emailPurpose": "general",
+      "method": "Exact state links in official location index. Corporate contacts separately reviewed on official sources."
+    },
+    {
+      "id": "costco",
+      "name": "Costco Wholesale",
+      "states": 47,
+      "rootSource": "https://www.costco.com/sitemaps/warehouses-by-state",
+      "phoneSource": "https://investor.costco.com/resources/investor-contacts/default.aspx",
+      "emailSource": "https://www.costco.com/charitable-giving-faq.html",
+      "emailPurpose": "restricted",
+      "method": "Exact state links in official location index. Corporate contacts separately reviewed on official sources."
+    },
+    {
+      "id": "cvs-health",
+      "name": "CVS Health / CVS Pharmacy",
+      "states": 51,
+      "rootSource": "https://www.cvs.com/store-locator/cvs-pharmacy-locations",
+      "phoneSource": "https://www.cvssuppliers.com/contact-us.html",
+      "emailSource": "https://www.cvshealth.com/impact/chief-sustainability-officer-letter.html",
+      "emailPurpose": "community",
+      "method": "Exact state links in official location index. Corporate contacts separately reviewed on official sources."
+    },
+    {
+      "id": "dicks-sporting-goods",
+      "name": "DICK’S Sporting Goods",
+      "states": 48,
+      "rootSource": "https://stores.dickssportinggoods.com/",
+      "phoneSource": null,
+      "emailSource": null,
+      "emailPurpose": "general",
+      "method": "Exact state links in official location index. Corporate contacts separately reviewed on official sources."
+    },
+    {
+      "id": "dollar-general",
+      "name": "Dollar General",
+      "states": 32,
+      "rootSource": "https://www.dollargeneral.com/store-directory",
+      "phoneSource": "https://www.dollargeneral.com/terms-and-conditions",
+      "emailSource": null,
+      "emailPurpose": "general",
+      "method": "Exact state links in official location index. Corporate contacts separately reviewed on official sources."
+    },
+    {
+      "id": "dollar-tree",
+      "name": "Dollar Tree",
+      "states": 48,
+      "rootSource": "https://locations.dollartree.com/",
+      "phoneSource": "https://corporate.dollartree.com/contact",
+      "emailSource": "https://corporate.dollartree.com/values/community-impact/giving-guidelines",
+      "emailPurpose": "restricted",
+      "method": "Exact state links in official location index. Corporate contacts separately reviewed on official sources."
+    },
+    {
+      "id": "fedex",
+      "name": "FedEx",
+      "states": 50,
+      "rootSource": "https://local.fedex.com/en-us",
+      "phoneSource": "https://www.fedex.com/insight/info/contactus.jsp",
+      "emailSource": null,
+      "emailPurpose": "general",
+      "method": "Exact state links in official location index. Corporate contacts separately reviewed on official sources."
+    },
+    {
+      "id": "jcpenney",
+      "name": "JCPenney",
+      "states": 49,
+      "rootSource": "https://www.jcpenney.com/locations/",
+      "phoneSource": "https://www.jcpenney.com/m/customer-service",
+      "emailSource": null,
+      "emailPurpose": "general",
+      "method": "Exact state links in official location index. Corporate contacts separately reviewed on official sources."
+    },
+    {
+      "id": "macys",
+      "name": "Macy’s",
+      "states": 44,
+      "rootSource": "https://www.macys.com/stores/",
+      "phoneSource": "https://www.macys.com/customer-service/articles/contact-us",
+      "emailSource": null,
+      "emailPurpose": "general",
+      "method": "Exact state links in official location index. Corporate contacts separately reviewed on official sources."
+    },
+    {
+      "id": "oreilly-auto",
+      "name": "O’Reilly Auto Parts",
+      "states": 48,
+      "rootSource": "https://locations.oreillyauto.com/en-us/",
+      "phoneSource": "https://corporate.oreillyauto.com/contact-us/",
+      "emailSource": "https://corporate.oreillyauto.com/contact-us/",
+      "emailPurpose": "sponsorship",
+      "method": "Exact state links in official location index. Corporate contacts separately reviewed on official sources."
+    },
+    {
+      "id": "walgreens",
+      "name": "Walgreens",
+      "states": 51,
+      "rootSource": "https://www.walgreens.com/storelistings/storesbystate.jsp?requestType=locator",
+      "phoneSource": "https://www.walgreens.com/topic/help/customerservicehelp/customer_service_help_main.jsp?foot=customer_service",
+      "emailSource": null,
+      "emailPurpose": "general",
+      "method": "Exact state links in official location index. Corporate contacts separately reviewed on official sources."
+    }
+  ],
+  "additionalCorporateContacts": [
+    {
+      "id": "employer-sec-0000829224",
+      "organization": "STARBUCKS CORP",
+      "stateScope": "US",
+      "purpose": "community",
+      "emailSource": "https://www.starbucks.com/contact"
+    },
+    {
+      "id": "employer-lowes",
+      "organization": "Lowe’s",
+      "stateScope": "US",
+      "purpose": "community",
+      "emailSource": "https://corporate.lowes.com/newsroom/media-resources"
+    },
+    {
+      "id": "employer-pseg",
+      "organization": "PSEG",
+      "stateScope": "NJ",
+      "purpose": "community",
+      "emailSource": "https://corporate.pseg.com/corporatecitizenship/nonprofit-grants/requestforproposals"
+    }
+  ],
+  "limitations": [
+    "Corporate contacts are shared national office routes, not local benefits contacts.",
+    "Restricted-purpose donation and sponsorship inboxes are not general employee-benefits inboxes.",
+    "Company counts do not add individual stores, colleges or bank branches.",
+    "Location indexes do not verify facility ownership or local employee headcount."
+  ]
+}

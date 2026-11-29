@@ -1,0 +1,1546 @@
+{
+  "reviewedAt": "2026-10-24T06:49:51.044992+00:00",
+  "method": "Exact NCES school/agency ID plus state; dated 2024–25 directory phone and website fields. The later official NCES map service was checked for Alaska, Rhode Island and every remaining missing phone. No inferred email addresses. School fallback phones explicitly identify the exact parent agency.",
+  "sources": {
+    "school": "https://nces.ed.gov/ccd/Data/zip/ccd_sch_029_2425_w_0a_051425.zip",
+    "district": "https://nces.ed.gov/ccd/Data/zip/ccd_lea_029_2425_w_0a_051425.zip"
+  },
+  "supplemental": "https://nces.ed.gov/arcgis/rest/services/CCD/CCD_Data/MapServer",
+  "totals": {
+    "schools": 101183,
+    "districts": 13131,
+    "schoolPhones": 101182,
+    "schoolReferralPhones": 12,
+    "districtPhones": 13090,
+    "schoolWebsites": 69640,
+    "districtWebsites": 11925
+  },
+  "states": [
+    {
+      "state": "AL",
+      "schools": 1541,
+      "districts": 141,
+      "schoolPhones": 1541,
+      "schoolReferralPhones": 0,
+      "districtPhones": 139,
+      "schoolWebsites": 1447,
+      "districtWebsites": 135
+    },
+    {
+      "state": "AK",
+      "schools": 501,
+      "districts": 52,
+      "schoolPhones": 500,
+      "schoolReferralPhones": 8,
+      "districtPhones": 52,
+      "schoolWebsites": 0,
+      "districtWebsites": 0
+    },
+    {
+      "state": "AZ",
+      "schools": 2633,
+      "districts": 215,
+      "schoolPhones": 2633,
+      "schoolReferralPhones": 0,
+      "districtPhones": 213,
+      "schoolWebsites": 2017,
+      "districtWebsites": 195
+    },
+    {
+      "state": "AR",
+      "schools": 1117,
+      "districts": 234,
+      "schoolPhones": 1117,
+      "schoolReferralPhones": 0,
+      "districtPhones": 234,
+      "schoolWebsites": 1115,
+      "districtWebsites": 234
+    },
+    {
+      "state": "CA",
+      "schools": 10407,
+      "districts": 938,
+      "schoolPhones": 10407,
+      "schoolReferralPhones": 0,
+      "districtPhones": 938,
+      "schoolWebsites": 7523,
+      "districtWebsites": 931
+    },
+    {
+      "state": "CO",
+      "schools": 1917,
+      "districts": 178,
+      "schoolPhones": 1917,
+      "schoolReferralPhones": 1,
+      "districtPhones": 178,
+      "schoolWebsites": 571,
+      "districtWebsites": 178
+    },
+    {
+      "state": "CT",
+      "schools": 1021,
+      "districts": 165,
+      "schoolPhones": 1021,
+      "schoolReferralPhones": 0,
+      "districtPhones": 164,
+      "schoolWebsites": 960,
+      "districtWebsites": 164
+    },
+    {
+      "state": "DE",
+      "schools": 238,
+      "districts": 16,
+      "schoolPhones": 238,
+      "schoolReferralPhones": 0,
+      "districtPhones": 16,
+      "schoolWebsites": 225,
+      "districtWebsites": 16
+    },
+    {
+      "state": "DC",
+      "schools": 246,
+      "districts": 1,
+      "schoolPhones": 246,
+      "schoolReferralPhones": 0,
+      "districtPhones": 1,
+      "schoolWebsites": 245,
+      "districtWebsites": 1
+    },
+    {
+      "state": "FL",
+      "schools": 4312,
+      "districts": 67,
+      "schoolPhones": 4312,
+      "schoolReferralPhones": 0,
+      "districtPhones": 67,
+      "schoolWebsites": 3369,
+      "districtWebsites": 67
+    },
+    {
+      "state": "GA",
+      "schools": 2349,
+      "districts": 182,
+      "schoolPhones": 2349,
+      "schoolReferralPhones": 0,
+      "districtPhones": 180,
+      "schoolWebsites": 1018,
+      "districtWebsites": 62
+    },
+    {
+      "state": "HI",
+      "schools": 298,
+      "districts": 1,
+      "schoolPhones": 298,
+      "schoolReferralPhones": 0,
+      "districtPhones": 1,
+      "schoolWebsites": 0,
+      "districtWebsites": 1
+    },
+    {
+      "state": "ID",
+      "schools": 819,
+      "districts": 115,
+      "schoolPhones": 819,
+      "schoolReferralPhones": 0,
+      "districtPhones": 115,
+      "schoolWebsites": 2,
+      "districtWebsites": 0
+    },
+    {
+      "state": "IL",
+      "schools": 4439,
+      "districts": 850,
+      "schoolPhones": 4439,
+      "schoolReferralPhones": 0,
+      "districtPhones": 849,
+      "schoolWebsites": 3733,
+      "districtWebsites": 781
+    },
+    {
+      "state": "IN",
+      "schools": 1928,
+      "districts": 290,
+      "schoolPhones": 1928,
+      "schoolReferralPhones": 0,
+      "districtPhones": 290,
+      "schoolWebsites": 0,
+      "districtWebsites": 287
+    },
+    {
+      "state": "IA",
+      "schools": 1339,
+      "districts": 325,
+      "schoolPhones": 1339,
+      "schoolReferralPhones": 0,
+      "districtPhones": 325,
+      "schoolWebsites": 1091,
+      "districtWebsites": 325
+    },
+    {
+      "state": "KS",
+      "schools": 1356,
+      "districts": 286,
+      "schoolPhones": 1356,
+      "schoolReferralPhones": 0,
+      "districtPhones": 286,
+      "schoolWebsites": 1281,
+      "districtWebsites": 286
+    },
+    {
+      "state": "KY",
+      "schools": 1559,
+      "districts": 173,
+      "schoolPhones": 1559,
+      "schoolReferralPhones": 0,
+      "districtPhones": 171,
+      "schoolWebsites": 0,
+      "districtWebsites": 171
+    },
+    {
+      "state": "LA",
+      "schools": 1330,
+      "districts": 69,
+      "schoolPhones": 1330,
+      "schoolReferralPhones": 0,
+      "districtPhones": 69,
+      "schoolWebsites": 1,
+      "districtWebsites": 0
+    },
+    {
+      "state": "ME",
+      "schools": 598,
+      "districts": 267,
+      "schoolPhones": 598,
+      "schoolReferralPhones": 0,
+      "districtPhones": 254,
+      "schoolWebsites": 589,
+      "districtWebsites": 216
+    },
+    {
+      "state": "MD",
+      "schools": 1415,
+      "districts": 24,
+      "schoolPhones": 1415,
+      "schoolReferralPhones": 0,
+      "districtPhones": 24,
+      "schoolWebsites": 1077,
+      "districtWebsites": 24
+    },
+    {
+      "state": "MA",
+      "schools": 1844,
+      "districts": 295,
+      "schoolPhones": 1844,
+      "schoolReferralPhones": 0,
+      "districtPhones": 291,
+      "schoolWebsites": 1723,
+      "districtWebsites": 287
+    },
+    {
+      "state": "MI",
+      "schools": 3508,
+      "districts": 540,
+      "schoolPhones": 3508,
+      "schoolReferralPhones": 0,
+      "districtPhones": 539,
+      "schoolWebsites": 3021,
+      "districtWebsites": 508
+    },
+    {
+      "state": "MN",
+      "schools": 2860,
+      "districts": 329,
+      "schoolPhones": 2860,
+      "schoolReferralPhones": 0,
+      "districtPhones": 329,
+      "schoolWebsites": 2219,
+      "districtWebsites": 327
+    },
+    {
+      "state": "MS",
+      "schools": 1050,
+      "districts": 137,
+      "schoolPhones": 1050,
+      "schoolReferralPhones": 0,
+      "districtPhones": 137,
+      "schoolWebsites": 992,
+      "districtWebsites": 136
+    },
+    {
+      "state": "MO",
+      "schools": 2488,
+      "districts": 516,
+      "schoolPhones": 2488,
+      "schoolReferralPhones": 0,
+      "districtPhones": 516,
+      "schoolWebsites": 1893,
+      "districtWebsites": 508
+    },
+    {
+      "state": "MT",
+      "schools": 857,
+      "districts": 397,
+      "schoolPhones": 857,
+      "schoolReferralPhones": 0,
+      "districtPhones": 397,
+      "schoolWebsites": 776,
+      "districtWebsites": 326
+    },
+    {
+      "state": "NE",
+      "schools": 1116,
+      "districts": 245,
+      "schoolPhones": 1116,
+      "schoolReferralPhones": 0,
+      "districtPhones": 243,
+      "schoolWebsites": 0,
+      "districtWebsites": 0
+    },
+    {
+      "state": "NV",
+      "schools": 746,
+      "districts": 17,
+      "schoolPhones": 746,
+      "schoolReferralPhones": 0,
+      "districtPhones": 17,
+      "schoolWebsites": 341,
+      "districtWebsites": 17
+    },
+    {
+      "state": "NH",
+      "schools": 519,
+      "districts": 179,
+      "schoolPhones": 519,
+      "schoolReferralPhones": 0,
+      "districtPhones": 178,
+      "schoolWebsites": 489,
+      "districtWebsites": 48
+    },
+    {
+      "state": "NJ",
+      "schools": 2575,
+      "districts": 555,
+      "schoolPhones": 2575,
+      "schoolReferralPhones": 0,
+      "districtPhones": 553,
+      "schoolWebsites": 2523,
+      "districtWebsites": 549
+    },
+    {
+      "state": "NM",
+      "schools": 927,
+      "districts": 89,
+      "schoolPhones": 927,
+      "schoolReferralPhones": 0,
+      "districtPhones": 89,
+      "schoolWebsites": 919,
+      "districtWebsites": 89
+    },
+    {
+      "state": "NY",
+      "schools": 4865,
+      "districts": 680,
+      "schoolPhones": 4865,
+      "schoolReferralPhones": 0,
+      "districtPhones": 680,
+      "schoolWebsites": 4076,
+      "districtWebsites": 675
+    },
+    {
+      "state": "NC",
+      "schools": 2766,
+      "districts": 118,
+      "schoolPhones": 2766,
+      "schoolReferralPhones": 0,
+      "districtPhones": 118,
+      "schoolWebsites": 2672,
+      "districtWebsites": 118
+    },
+    {
+      "state": "ND",
+      "schools": 540,
+      "districts": 168,
+      "schoolPhones": 540,
+      "schoolReferralPhones": 0,
+      "districtPhones": 168,
+      "schoolWebsites": 518,
+      "districtWebsites": 165
+    },
+    {
+      "state": "OH",
+      "schools": 3611,
+      "districts": 611,
+      "schoolPhones": 3611,
+      "schoolReferralPhones": 0,
+      "districtPhones": 611,
+      "schoolWebsites": 966,
+      "districtWebsites": 608
+    },
+    {
+      "state": "OK",
+      "schools": 1791,
+      "districts": 507,
+      "schoolPhones": 1791,
+      "schoolReferralPhones": 0,
+      "districtPhones": 507,
+      "schoolWebsites": 1789,
+      "districtWebsites": 507
+    },
+    {
+      "state": "OR",
+      "schools": 1301,
+      "districts": 197,
+      "schoolPhones": 1301,
+      "schoolReferralPhones": 0,
+      "districtPhones": 196,
+      "schoolWebsites": 1276,
+      "districtWebsites": 193
+    },
+    {
+      "state": "PA",
+      "schools": 2949,
+      "districts": 500,
+      "schoolPhones": 2949,
+      "schoolReferralPhones": 0,
+      "districtPhones": 500,
+      "schoolWebsites": 1228,
+      "districtWebsites": 499
+    },
+    {
+      "state": "RI",
+      "schools": 316,
+      "districts": 36,
+      "schoolPhones": 316,
+      "schoolReferralPhones": 2,
+      "districtPhones": 36,
+      "schoolWebsites": 0,
+      "districtWebsites": 0
+    },
+    {
+      "state": "SC",
+      "schools": 1290,
+      "districts": 72,
+      "schoolPhones": 1290,
+      "schoolReferralPhones": 0,
+      "districtPhones": 71,
+      "schoolWebsites": 0,
+      "districtWebsites": 71
+    },
+    {
+      "state": "SD",
+      "schools": 741,
+      "districts": 148,
+      "schoolPhones": 741,
+      "schoolReferralPhones": 0,
+      "districtPhones": 148,
+      "schoolWebsites": 638,
+      "districtWebsites": 147
+    },
+    {
+      "state": "TN",
+      "schools": 1928,
+      "districts": 141,
+      "schoolPhones": 1928,
+      "schoolReferralPhones": 0,
+      "districtPhones": 140,
+      "schoolWebsites": 1618,
+      "districtWebsites": 131
+    },
+    {
+      "state": "TX",
+      "schools": 9774,
+      "districts": 1017,
+      "schoolPhones": 9774,
+      "schoolReferralPhones": 1,
+      "districtPhones": 1017,
+      "schoolWebsites": 7189,
+      "districtWebsites": 1017
+    },
+    {
+      "state": "UT",
+      "schools": 1120,
+      "districts": 41,
+      "schoolPhones": 1120,
+      "schoolReferralPhones": 0,
+      "districtPhones": 41,
+      "schoolWebsites": 963,
+      "districtWebsites": 41
+    },
+    {
+      "state": "VT",
+      "schools": 305,
+      "districts": 52,
+      "schoolPhones": 305,
+      "schoolReferralPhones": 0,
+      "districtPhones": 52,
+      "schoolWebsites": 304,
+      "districtWebsites": 52
+    },
+    {
+      "state": "VA",
+      "schools": 2159,
+      "districts": 136,
+      "schoolPhones": 2159,
+      "schoolReferralPhones": 0,
+      "districtPhones": 131,
+      "schoolWebsites": 1185,
+      "districtWebsites": 131
+    },
+    {
+      "state": "WA",
+      "schools": 2574,
+      "districts": 295,
+      "schoolPhones": 2574,
+      "schoolReferralPhones": 0,
+      "districtPhones": 295,
+      "schoolWebsites": 904,
+      "districtWebsites": 188
+    },
+    {
+      "state": "WV",
+      "schools": 701,
+      "districts": 55,
+      "schoolPhones": 701,
+      "schoolReferralPhones": 0,
+      "districtPhones": 55,
+      "schoolWebsites": 571,
+      "districtWebsites": 44
+    },
+    {
+      "state": "WI",
+      "schools": 2232,
+      "districts": 421,
+      "schoolPhones": 2232,
+      "schoolReferralPhones": 0,
+      "districtPhones": 421,
+      "schoolWebsites": 2216,
+      "districtWebsites": 421
+    },
+    {
+      "state": "WY",
+      "schools": 367,
+      "districts": 48,
+      "schoolPhones": 367,
+      "schoolReferralPhones": 0,
+      "districtPhones": 48,
+      "schoolWebsites": 367,
+      "districtWebsites": 48
+    }
+  ],
+  "missingPhone": [
+    {
+      "state": "AL",
+      "kind": "district",
+      "id": "0100001",
+      "name": "Fort Rucker School District",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "AL",
+      "kind": "district",
+      "id": "0100003",
+      "name": "Maxwell AFB School District",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "AK",
+      "kind": "school",
+      "id": "020071500488",
+      "name": "Maudrey J. Sommer School",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "AZ",
+      "kind": "district",
+      "id": "0402710",
+      "name": "Eagle Elementary District",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "AZ",
+      "kind": "district",
+      "id": "0409030",
+      "name": "Walnut Grove Elementary District",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "CT",
+      "kind": "district",
+      "id": "0999501",
+      "name": "Regional School District 20",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "GA",
+      "kind": "district",
+      "id": "1300002",
+      "name": "Fort Benning Schools",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "GA",
+      "kind": "district",
+      "id": "1300003",
+      "name": "Fort Stewart School District",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "IL",
+      "kind": "district",
+      "id": "1799501",
+      "name": "St. Anne Unit District 24",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "KY",
+      "kind": "district",
+      "id": "2100078",
+      "name": "Fort Campbell Dependent Schools",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "KY",
+      "kind": "district",
+      "id": "2100079",
+      "name": "Fort Knox Dependent Schools",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382001",
+      "name": "Aroostook Unorganized Territory",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382003",
+      "name": "Franklin Unorganized Territory",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382011",
+      "name": "Hancock Unorganized Territory",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382005",
+      "name": "Kennebec Unorganized Territory",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382007",
+      "name": "Knox Unorganized Territory",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382006",
+      "name": "Lincoln Unorganized Territory",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382013",
+      "name": "Louds Island Unorganized Territory",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382002",
+      "name": "Oxford Unorganized Territory",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382010",
+      "name": "Penobscot Unorganized Territory",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382009",
+      "name": "Piscataquis Unorganized Territory",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382004",
+      "name": "Sagadahoc Unorganized Territory",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382008",
+      "name": "Somerset Unorganized Territory",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382012",
+      "name": "Washington Unorganized Territory",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "MA",
+      "kind": "district",
+      "id": "2525010",
+      "name": "Fairhaven/New Bedford School Districts in Acushnet (9-12)",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "MA",
+      "kind": "district",
+      "id": "2525015",
+      "name": "Lee/Berkshire Hills in Farmington River Regional (7-12)",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "MA",
+      "kind": "district",
+      "id": "2525013",
+      "name": "Mount Greylock/New Lebanon (NY) School Districts in Hancock (7-12)",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "MA",
+      "kind": "district",
+      "id": "2525012",
+      "name": "Nauset/Provincetown School Districts in Turo (7-12)",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "MI",
+      "kind": "district",
+      "id": "2631830",
+      "name": "Sigel Township School District 6",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "NE",
+      "kind": "district",
+      "id": "3172700",
+      "name": "Lawrence-Nelson Public Schools",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "NE",
+      "kind": "district",
+      "id": "3176390",
+      "name": "Sandy Creek Schools",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "NH",
+      "kind": "district",
+      "id": "3333009",
+      "name": "Rivendell Interstate School District",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "NJ",
+      "kind": "district",
+      "id": "3499501",
+      "name": "Henry Hudson Regional School District",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "NJ",
+      "kind": "district",
+      "id": "3434001",
+      "name": "Joint Base McGuire-Dix-Lakehurst",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "OR",
+      "kind": "district",
+      "id": "4107880",
+      "name": "McDermitt School District 51",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "SC",
+      "kind": "district",
+      "id": "4599501",
+      "name": "Barnwell County School District",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "TN",
+      "kind": "district",
+      "id": "4700078",
+      "name": "Fort Campbell Schools",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "VA",
+      "kind": "district",
+      "id": "5100022",
+      "name": "Dahlgren Department of Defense School District",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "VA",
+      "kind": "district",
+      "id": "5101190",
+      "name": "Emporia City Public Schools",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "VA",
+      "kind": "district",
+      "id": "5101230",
+      "name": "Fairfax City Public Schools",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "VA",
+      "kind": "district",
+      "id": "5100036",
+      "name": "James City County Public Schools",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    },
+    {
+      "state": "VA",
+      "kind": "district",
+      "id": "5100023",
+      "name": "Quantico Marine Corps Center School District",
+      "reason": "No usable phone in exact-ID NCES directory match"
+    }
+  ],
+  "workforceReview": {
+    "reviewedAt": "2026-10-24",
+    "counts": {
+      "statesRequested": 51,
+      "stateListSuccess": 51,
+      "detailPages": 559,
+      "contacts": 559,
+      "matchedContacts": 549,
+      "unmatchedContacts": 10,
+      "withEmail": 559,
+      "withPhone": 559,
+      "detailErrors": 0,
+      "phoneConflicts": 1,
+      "statesWithContacts": 51,
+      "louisianaLocalOverrides": 15,
+      "uniqueAppBoardsMatched": 549,
+      "additionalPhoneCrosswalkMatches": 230,
+      "identityJoinConflicts": 0,
+      "resolvedPhoneConflicts": 1,
+      "locallyPreferredWorkforceOverrides": 16
+    },
+    "method": "Read public full-state-name lists for all 50 states and DC; follow only observed detail URLs and parse JSON-LD contactPoint plus matching HTML role. Exact normalized name + state joins only, plus deterministic state-wdb-code crosswalk when published external ID equals that state code. Fifteen Louisiana crosswalks and local preferred contacts are explicitly rechecked. No inferred emails or fuzzy identity joins. Additional join authorized: exact normalized first contact phone + state, unique on both current app and published directory sides, only when state/local levels agree. Name differences and both phone/city/name values are retained in identityEvidence. No merges based on a phone shared by multiple state/local records.",
+    "limitations": [
+      "Directory-listed means verified against the public source on 2026-10-24; it does not mean current employment, deliverability, live phone availability, program interest or partnership confirmation.",
+      "Locally rechecked Louisiana recommendations take precedence over national directory records. All raw differing directory data and source URLs are retained.",
+      "Only records with partnerIds can be joined to current app board IDs. Unmatched records retain external IDs and candidates; do not silently join by approximate name, shared city or phone."
+    ],
+    "unmatchedAppBoards": [
+      {
+        "id": "wdb-12998-10342",
+        "name": "East AlabamaWorks!",
+        "city": "Montgomery",
+        "state": "AL",
+        "phone": "334-242-5300",
+        "level": "local"
+      },
+      {
+        "id": "wdb-12998-10341",
+        "name": "North AlabamaWorks!",
+        "city": "Montgomery",
+        "state": "AL",
+        "phone": "334-242-5300",
+        "level": "local"
+      },
+      {
+        "id": "wdb-12998-10345",
+        "name": "Southeast AlabamaWorks!",
+        "city": "Montgomery",
+        "state": "AL",
+        "phone": "334-242-5300",
+        "level": "local"
+      },
+      {
+        "id": "wdb-7023-1",
+        "name": "Little Rock Workforce Investment Board",
+        "city": "Little Rock",
+        "state": "AR",
+        "phone": "501-683-3845",
+        "level": "local"
+      },
+      {
+        "id": "wdb-6960-1",
+        "name": "Mississippi Valley LWDA",
+        "city": "West Burlington",
+        "state": "IA",
+        "phone": "319-759-8980",
+        "level": "local"
+      },
+      {
+        "id": "wdb-406-1",
+        "name": "East Jackson County Workforce Development Board",
+        "city": "Kansas City",
+        "state": "MO",
+        "phone": "816-471-2330",
+        "level": "local"
+      },
+      {
+        "id": "wdb-406-2",
+        "name": "Kansas City Region Workforce Development Board",
+        "city": "Kansas City",
+        "state": "MO",
+        "phone": "816-471-2330",
+        "level": "local"
+      },
+      {
+        "id": "wdb-12242-9530",
+        "name": "South Central Oklahoma Workforce Development Board",
+        "city": "Chickasha",
+        "state": "OK",
+        "phone": "580-467-3486",
+        "level": "local"
+      },
+      {
+        "id": "wdb-7310-1",
+        "name": "Shenandoah Valley Workforce Investment Board",
+        "city": "Harrisonburg",
+        "state": "VA",
+        "phone": "540-649-4322",
+        "level": "local"
+      }
+    ],
+    "unjoinedDirectoryRecords": [
+      {
+        "externalId": "651",
+        "name": "North, Region 1 Board",
+        "state": "AL",
+        "sourceUrl": "https://cloudfront.careeronestop.org/LocalHelp/WorkforceDevelopment/find-workforce-development-boards-details.aspx?location=Alabama&sortcolumns=LOCATION&sortdirections=ASC&curPage=1&pagesize=500&id=651",
+        "candidateMatches": [
+          {
+            "id": "wdb-12998-1",
+            "name": "Central Six AlabamaWorks!",
+            "city": "Montgomery",
+            "phone": "334-242-5154"
+          },
+          {
+            "id": "wdb-12998-10342",
+            "name": "East AlabamaWorks!",
+            "city": "Montgomery",
+            "phone": "334-242-5300"
+          },
+          {
+            "id": "wdb-12998-10341",
+            "name": "North AlabamaWorks!",
+            "city": "Montgomery",
+            "phone": "334-242-5300"
+          },
+          {
+            "id": "wdb-12998-10345",
+            "name": "Southeast AlabamaWorks!",
+            "city": "Montgomery",
+            "phone": "334-242-5300"
+          },
+          {
+            "id": "state-wdb-AL",
+            "name": "State workforce board contact — Alabama",
+            "city": "Montgomery",
+            "phone": "334-242-5300"
+          }
+        ],
+        "reason": "No unique exact normalized name + state match; candidates require explicit identity check"
+      },
+      {
+        "externalId": "653",
+        "name": "East, Region 2 Board",
+        "state": "AL",
+        "sourceUrl": "https://cloudfront.careeronestop.org/LocalHelp/WorkforceDevelopment/find-workforce-development-boards-details.aspx?location=Alabama&sortcolumns=LOCATION&sortdirections=ASC&curPage=1&pagesize=500&id=653",
+        "candidateMatches": [
+          {
+            "id": "wdb-12998-1",
+            "name": "Central Six AlabamaWorks!",
+            "city": "Montgomery",
+            "phone": "334-242-5154"
+          },
+          {
+            "id": "wdb-12998-10342",
+            "name": "East AlabamaWorks!",
+            "city": "Montgomery",
+            "phone": "334-242-5300"
+          },
+          {
+            "id": "wdb-12998-10341",
+            "name": "North AlabamaWorks!",
+            "city": "Montgomery",
+            "phone": "334-242-5300"
+          },
+          {
+            "id": "wdb-12998-10345",
+            "name": "Southeast AlabamaWorks!",
+            "city": "Montgomery",
+            "phone": "334-242-5300"
+          },
+          {
+            "id": "state-wdb-AL",
+            "name": "State workforce board contact — Alabama",
+            "city": "Montgomery",
+            "phone": "334-242-5300"
+          }
+        ],
+        "reason": "No unique exact normalized name + state match; candidates require explicit identity check"
+      },
+      {
+        "externalId": "655",
+        "name": "Central, Region 5 Board",
+        "state": "AL",
+        "sourceUrl": "https://cloudfront.careeronestop.org/LocalHelp/WorkforceDevelopment/find-workforce-development-boards-details.aspx?location=Alabama&sortcolumns=LOCATION&sortdirections=ASC&curPage=1&pagesize=500&id=655",
+        "candidateMatches": [
+          {
+            "id": "wdb-12998-1",
+            "name": "Central Six AlabamaWorks!",
+            "city": "Montgomery",
+            "phone": "334-242-5154"
+          },
+          {
+            "id": "wdb-12998-10342",
+            "name": "East AlabamaWorks!",
+            "city": "Montgomery",
+            "phone": "334-242-5300"
+          },
+          {
+            "id": "wdb-12998-10341",
+            "name": "North AlabamaWorks!",
+            "city": "Montgomery",
+            "phone": "334-242-5300"
+          },
+          {
+            "id": "wdb-12998-10345",
+            "name": "Southeast AlabamaWorks!",
+            "city": "Montgomery",
+            "phone": "334-242-5300"
+          },
+          {
+            "id": "state-wdb-AL",
+            "name": "State workforce board contact — Alabama",
+            "city": "Montgomery",
+            "phone": "334-242-5300"
+          }
+        ],
+        "reason": "No unique exact normalized name + state match; candidates require explicit identity check"
+      },
+      {
+        "externalId": "656",
+        "name": "Southeast, Region 6 Board",
+        "state": "AL",
+        "sourceUrl": "https://cloudfront.careeronestop.org/LocalHelp/WorkforceDevelopment/find-workforce-development-boards-details.aspx?location=Alabama&sortcolumns=LOCATION&sortdirections=ASC&curPage=1&pagesize=500&id=656",
+        "candidateMatches": [
+          {
+            "id": "wdb-12998-1",
+            "name": "Central Six AlabamaWorks!",
+            "city": "Montgomery",
+            "phone": "334-242-5154"
+          },
+          {
+            "id": "wdb-12998-10342",
+            "name": "East AlabamaWorks!",
+            "city": "Montgomery",
+            "phone": "334-242-5300"
+          },
+          {
+            "id": "wdb-12998-10341",
+            "name": "North AlabamaWorks!",
+            "city": "Montgomery",
+            "phone": "334-242-5300"
+          },
+          {
+            "id": "wdb-12998-10345",
+            "name": "Southeast AlabamaWorks!",
+            "city": "Montgomery",
+            "phone": "334-242-5300"
+          },
+          {
+            "id": "state-wdb-AL",
+            "name": "State workforce board contact — Alabama",
+            "city": "Montgomery",
+            "phone": "334-242-5300"
+          }
+        ],
+        "reason": "No unique exact normalized name + state match; candidates require explicit identity check"
+      },
+      {
+        "externalId": "46",
+        "name": "Little Rock Workforce Development Board",
+        "state": "AR",
+        "sourceUrl": "https://cloudfront.careeronestop.org/LocalHelp/WorkforceDevelopment/find-workforce-development-boards-details.aspx?location=Arkansas&sortcolumns=LOCATION&sortdirections=ASC&curPage=1&pagesize=500&id=46",
+        "candidateMatches": [
+          {
+            "id": "wdb-7023-1",
+            "name": "Little Rock Workforce Investment Board",
+            "city": "Little Rock",
+            "phone": "501-683-3845"
+          },
+          {
+            "id": "state-wdb-AR",
+            "name": "State workforce board contact — Arkansas",
+            "city": "Little Rock",
+            "phone": "501-371-1022"
+          }
+        ],
+        "reason": "No unique exact normalized name + state match; candidates require explicit identity check"
+      },
+      {
+        "externalId": "228",
+        "name": "Eastern Iowa Workforce Development Board",
+        "state": "IA",
+        "sourceUrl": "https://cloudfront.careeronestop.org/LocalHelp/WorkforceDevelopment/find-workforce-development-boards-details.aspx?location=Iowa&sortcolumns=LOCATION&sortdirections=ASC&curPage=1&pagesize=500&id=228",
+        "candidateMatches": [
+          {
+            "id": "wdb-6960-1",
+            "name": "Mississippi Valley LWDA",
+            "city": "West Burlington",
+            "phone": "319-759-8980"
+          },
+          {
+            "id": "wdb-7873-6306",
+            "name": "South Central Iowa LWDA",
+            "city": "Ottumwa",
+            "phone": "319-759-8980"
+          }
+        ],
+        "reason": "No unique exact normalized name + state match; candidates require explicit identity check"
+      },
+      {
+        "externalId": "355",
+        "name": "Eastern Jackson County Workforce Development Board",
+        "state": "MO",
+        "sourceUrl": "https://cloudfront.careeronestop.org/LocalHelp/WorkforceDevelopment/find-workforce-development-boards-details.aspx?location=Missouri&sortcolumns=LOCATION&sortdirections=ASC&curPage=1&pagesize=500&id=355",
+        "candidateMatches": [
+          {
+            "id": "wdb-406-1",
+            "name": "East Jackson County Workforce Development Board",
+            "city": "Kansas City",
+            "phone": "816-471-2330"
+          },
+          {
+            "id": "wdb-406-2",
+            "name": "Kansas City Region Workforce Development Board",
+            "city": "Kansas City",
+            "phone": "816-471-2330"
+          }
+        ],
+        "reason": "No unique exact normalized name + state match; candidates require explicit identity check"
+      },
+      {
+        "externalId": "357",
+        "name": "Kansas City Region Workforce Investment Board",
+        "state": "MO",
+        "sourceUrl": "https://cloudfront.careeronestop.org/LocalHelp/WorkforceDevelopment/find-workforce-development-boards-details.aspx?location=Missouri&sortcolumns=LOCATION&sortdirections=ASC&curPage=1&pagesize=500&id=357",
+        "candidateMatches": [
+          {
+            "id": "wdb-406-1",
+            "name": "East Jackson County Workforce Development Board",
+            "city": "Kansas City",
+            "phone": "816-471-2330"
+          },
+          {
+            "id": "wdb-406-2",
+            "name": "Kansas City Region Workforce Development Board",
+            "city": "Kansas City",
+            "phone": "816-471-2330"
+          }
+        ],
+        "reason": "No unique exact normalized name + state match; candidates require explicit identity check"
+      },
+      {
+        "externalId": "606",
+        "name": "Shenandoah Valley Workforce Development Board, Inc.",
+        "state": "VA",
+        "sourceUrl": "https://cloudfront.careeronestop.org/LocalHelp/WorkforceDevelopment/find-workforce-development-boards-details.aspx?location=Virginia&sortcolumns=LOCATION&sortdirections=ASC&curPage=1&pagesize=500&id=606",
+        "candidateMatches": [
+          {
+            "id": "wdb-7310-1",
+            "name": "Shenandoah Valley Workforce Investment Board",
+            "city": "Harrisonburg",
+            "phone": "540-649-4322"
+          }
+        ],
+        "reason": "No unique exact normalized name + state match; candidates require explicit identity check"
+      },
+      {
+        "externalId": "526",
+        "name": "Rhode Island Governor's Workforce Board",
+        "state": "RI",
+        "sourceUrl": "https://cloudfront.careeronestop.org/LocalHelp/WorkforceDevelopment/find-workforce-development-boards-details.aspx?location=Rhode%20Island&sortcolumns=LOCATION&sortdirections=ASC&curPage=1&pagesize=500&id=526",
+        "candidateMatches": [
+          {
+            "id": "state-wdb-RI",
+            "name": "State workforce board contact — Rhode Island",
+            "city": "Cranston",
+            "phone": "401-462-8860"
+          }
+        ],
+        "reason": "No unique exact normalized name + state match; candidates require explicit identity check"
+      }
+    ],
+    "unresolvedAppBoards": []
+  },
+  "reviewedContacts": {
+    "records": 3199,
+    "emails": 2519,
+    "phones": 3191,
+    "verification": "Public listing and published role checked against cited source; no delivery or call-response testing. Directory channels retain source dates. No email patterns inferred."
+  },
+  "directoryGapsWithReviewedReferral": [
+    {
+      "state": "AL",
+      "kind": "district",
+      "id": "0100001",
+      "name": "Fort Rucker School District",
+      "route": "School liaison office",
+      "source": "https://rucker.armymwr.com/programs/school-support-services"
+    },
+    {
+      "state": "AL",
+      "kind": "district",
+      "id": "0100003",
+      "name": "Maxwell AFB School District",
+      "route": "Katheryn Ganster",
+      "source": "https://www.afjag.af.mil/Post/Video/dvpmoduleid/18037/videoid/1002789/"
+    },
+    {
+      "state": "AK",
+      "kind": "school",
+      "id": "020071500488",
+      "name": "Maudrey J. Sommer School",
+      "route": "School office",
+      "source": "https://education.alaska.gov/compass/ParentPortal/SchoolProfile?SchoolID=520130"
+    },
+    {
+      "state": "AZ",
+      "kind": "district",
+      "id": "0402710",
+      "name": "Eagle Elementary District",
+      "route": "Crystal Alvarez",
+      "source": "https://greenlee.az.gov/team/bryan-boling/"
+    },
+    {
+      "state": "AZ",
+      "kind": "district",
+      "id": "0409030",
+      "name": "Walnut Grove Elementary District",
+      "route": "County School Superintendent's Office",
+      "source": "https://yavapaicoesa.gov/contact-us/"
+    },
+    {
+      "state": "CT",
+      "kind": "district",
+      "id": "0999501",
+      "name": "Regional School District 20",
+      "route": "Jeffrey Villar",
+      "source": "https://www.rsd20.org/staff/?page_no=15"
+    },
+    {
+      "state": "GA",
+      "kind": "district",
+      "id": "1300002",
+      "name": "Fort Benning Schools",
+      "route": "Jasponica Florence",
+      "source": "https://installations.militaryonesource.mil/military-installation/fort-benning/education/education"
+    },
+    {
+      "state": "GA",
+      "kind": "district",
+      "id": "1300003",
+      "name": "Fort Stewart School District",
+      "route": "Melany Amato / School Liaison Office",
+      "source": "https://home.army.mil/stewart/about/Garrison/garrison-staff-offices/PAO/marne-message"
+    },
+    {
+      "state": "IL",
+      "kind": "district",
+      "id": "1799501",
+      "name": "St. Anne Unit District 24",
+      "route": "Jill Cowsert",
+      "source": "https://www.stanne24.org/staff/"
+    },
+    {
+      "state": "KY",
+      "kind": "district",
+      "id": "2100078",
+      "name": "Fort Campbell Dependent Schools",
+      "route": "Laquvia Garrett",
+      "source": "https://campbell.armymwr.com/programs/directory"
+    },
+    {
+      "state": "KY",
+      "kind": "district",
+      "id": "2100079",
+      "name": "Fort Knox Dependent Schools",
+      "route": "School liaison office",
+      "source": "https://knox.armymwr.com/programs/school-support-services"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382001",
+      "name": "Aroostook Unorganized Territory",
+      "route": "Richard Colpitts",
+      "source": "https://www.maine.gov/doe/schools/eut"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382003",
+      "name": "Franklin Unorganized Territory",
+      "route": "Richard Colpitts",
+      "source": "https://www.maine.gov/doe/schools/eut"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382011",
+      "name": "Hancock Unorganized Territory",
+      "route": "Richard Colpitts",
+      "source": "https://www.maine.gov/doe/schools/eut"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382005",
+      "name": "Kennebec Unorganized Territory",
+      "route": "Richard Colpitts",
+      "source": "https://www.maine.gov/doe/schools/eut"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382007",
+      "name": "Knox Unorganized Territory",
+      "route": "Richard Colpitts",
+      "source": "https://www.maine.gov/doe/schools/eut"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382006",
+      "name": "Lincoln Unorganized Territory",
+      "route": "Richard Colpitts",
+      "source": "https://www.maine.gov/doe/schools/eut"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382013",
+      "name": "Louds Island Unorganized Territory",
+      "route": "Richard Colpitts",
+      "source": "https://www.maine.gov/doe/schools/eut"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382002",
+      "name": "Oxford Unorganized Territory",
+      "route": "Richard Colpitts",
+      "source": "https://www.maine.gov/doe/schools/eut"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382010",
+      "name": "Penobscot Unorganized Territory",
+      "route": "Richard Colpitts",
+      "source": "https://www.maine.gov/doe/schools/eut"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382009",
+      "name": "Piscataquis Unorganized Territory",
+      "route": "Richard Colpitts",
+      "source": "https://www.maine.gov/doe/schools/eut"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382004",
+      "name": "Sagadahoc Unorganized Territory",
+      "route": "Richard Colpitts",
+      "source": "https://www.maine.gov/doe/schools/eut"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382008",
+      "name": "Somerset Unorganized Territory",
+      "route": "Richard Colpitts",
+      "source": "https://www.maine.gov/doe/schools/eut"
+    },
+    {
+      "state": "ME",
+      "kind": "district",
+      "id": "2382012",
+      "name": "Washington Unorganized Territory",
+      "route": "Richard Colpitts",
+      "source": "https://www.maine.gov/doe/schools/eut"
+    },
+    {
+      "state": "MA",
+      "kind": "district",
+      "id": "2525010",
+      "name": "Fairhaven/New Bedford School Districts in Acushnet (9-12)",
+      "route": "Paula Bailey",
+      "source": "https://profiles.doe.mass.edu/general/general.aspx?leftNavId=100&orgcode=00030000&orgtypecode=5&topNavID=1"
+    },
+    {
+      "state": "MA",
+      "kind": "district",
+      "id": "2525015",
+      "name": "Lee/Berkshire Hills in Farmington River Regional (7-12)",
+      "route": "Cecily Goulange",
+      "source": "https://frrsd.org/contact-us-2/"
+    },
+    {
+      "state": "MA",
+      "kind": "district",
+      "id": "2525013",
+      "name": "Mount Greylock/New Lebanon (NY) School Districts in Hancock (7-12)",
+      "route": "Grace Lillie",
+      "source": "https://hancockschool.org/contact/"
+    },
+    {
+      "state": "MA",
+      "kind": "district",
+      "id": "2525012",
+      "name": "Nauset/Provincetown School Districts in Turo (7-12)",
+      "route": "Stephanie Costigan",
+      "source": "https://profiles.doe.mass.edu/general/general.aspx?dropDownOrgCode=2&leftNavId=100&orgcode=03000000&orgtypecode=5&topNavID=1"
+    },
+    {
+      "state": "MI",
+      "kind": "district",
+      "id": "2631830",
+      "name": "Sigel Township School District 6",
+      "route": "Superintendent's office / William Chilman",
+      "source": "https://www.hbpirates.org/staff/"
+    },
+    {
+      "state": "NE",
+      "kind": "district",
+      "id": "3172700",
+      "name": "Lawrence-Nelson Public Schools",
+      "route": "Josh Lynch",
+      "source": "https://www.lnraiders.org/"
+    },
+    {
+      "state": "NE",
+      "kind": "district",
+      "id": "3176390",
+      "name": "Sandy Creek Schools",
+      "route": "Candice Dooley",
+      "source": "https://www.sandycreek.us/staff?page_no=2"
+    },
+    {
+      "state": "NH",
+      "kind": "district",
+      "id": "3333009",
+      "name": "Rivendell Interstate School District",
+      "route": "District office",
+      "source": "https://www.rivendellschool.org/"
+    },
+    {
+      "state": "NJ",
+      "kind": "district",
+      "id": "3499501",
+      "name": "Henry Hudson Regional School District",
+      "route": "Rosetta Arce",
+      "source": "https://hhrs.tridistrict.org/apps/pages/index.jsp?pREC_ID=2526713&type=d&uREC_ID=3758135"
+    },
+    {
+      "state": "NJ",
+      "kind": "district",
+      "id": "3434001",
+      "name": "Joint Base McGuire-Dix-Lakehurst",
+      "route": "School liaison office",
+      "source": "https://gomdl.com/school-liaison-officer/"
+    },
+    {
+      "state": "OR",
+      "kind": "district",
+      "id": "4107880",
+      "name": "McDermitt School District 51",
+      "route": "Malheur Education Service District main office",
+      "source": "https://www.malesd.org/home"
+    },
+    {
+      "state": "SC",
+      "kind": "district",
+      "id": "4599501",
+      "name": "Barnwell County School District",
+      "route": "Kay M. Gooding",
+      "source": "https://www.bcsd.net/departments/communications"
+    },
+    {
+      "state": "TN",
+      "kind": "district",
+      "id": "4700078",
+      "name": "Fort Campbell Schools",
+      "route": "Laquvia Garrett",
+      "source": "https://campbell.armymwr.com/programs/directory"
+    },
+    {
+      "state": "VA",
+      "kind": "district",
+      "id": "5100022",
+      "name": "Dahlgren Department of Defense School District",
+      "route": "School liaison office",
+      "source": "https://www.navymwrdahlgren.com/programs/c210a366-4c35-4e44-9a21-05447b96d4ff"
+    },
+    {
+      "state": "VA",
+      "kind": "district",
+      "id": "5101190",
+      "name": "Emporia City Public Schools",
+      "route": "Greensville County School Board / central office",
+      "source": "https://www.ci.emporia.va.us/305/Greensville-County-School-Board"
+    },
+    {
+      "state": "VA",
+      "kind": "district",
+      "id": "5101230",
+      "name": "Fairfax City Public Schools",
+      "route": "Dustin Wright",
+      "source": "https://www.fairfaxva.gov/Government/Departments/City-Schools"
+    },
+    {
+      "state": "VA",
+      "kind": "district",
+      "id": "5100036",
+      "name": "James City County Public Schools",
+      "route": "Division central office",
+      "source": "https://wjccschools.org/contact-us/"
+    },
+    {
+      "state": "VA",
+      "kind": "district",
+      "id": "5100023",
+      "name": "Quantico Marine Corps Center School District",
+      "route": "School liaison office — DoDEA service",
+      "source": "https://quantico.usmc-mccs.org/marine-family-support/child-and-youth/school-liaison"
+    }
+  ],
+  "unresolvedPhoneAfterReview": []
+}

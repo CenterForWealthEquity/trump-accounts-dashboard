@@ -1,0 +1,238 @@
+{
+  "reviewedAt": "2026-10-25",
+  "institutionSource": "https://api.fdic.gov/banks/institutions?filters=ACTIVE%3A1&fields=CERT%2CNAME%2CCITY%2CSTALP%2CWEBADDR%2CASSET%2CREPDTE&limit=10000",
+  "institutionIndex": {
+    "name": "institutions_20261023090007",
+    "createTimestamp": "2026-10-23T11:54:56Z"
+  },
+  "employeeSource": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20260630&fields=CERT%2CNAME%2CSTALP%2CNUMEMP%2CREPDTE&limit=10000",
+  "employeePeriod": "2026-06-30",
+  "selection": "Up to six active FDIC-insured banks headquartered in each jurisdiction, ordered by institution-wide FTE, minimum 100 FTE. Separate industries are not compared.",
+  "profiles": 283,
+  "mergedProfiles": 5,
+  "emailContacts": 31,
+  "phoneContacts": 225,
+  "contacts": 226,
+  "limitations": [
+    "Not exhaustive major-employer coverage. Banking is one industry.",
+    "FTE is institution-wide, not state headcount.",
+    "Only exact published broad office channels accepted. Missing email remains missing.",
+    "Website errors and unlisted channels are retained in the local research log."
+  ],
+  "states": [
+    {
+      "code": "AL",
+      "banks": 33
+    },
+    {
+      "code": "AK",
+      "banks": 5
+    },
+    {
+      "code": "AZ",
+      "banks": 35
+    },
+    {
+      "code": "AR",
+      "banks": 19
+    },
+    {
+      "code": "CA",
+      "banks": 38
+    },
+    {
+      "code": "CO",
+      "banks": 38
+    },
+    {
+      "code": "CT",
+      "banks": 22
+    },
+    {
+      "code": "DE",
+      "banks": 19
+    },
+    {
+      "code": "DC",
+      "banks": 23
+    },
+    {
+      "code": "FL",
+      "banks": 62
+    },
+    {
+      "code": "GA",
+      "banks": 41
+    },
+    {
+      "code": "HI",
+      "banks": 9
+    },
+    {
+      "code": "ID",
+      "banks": 22
+    },
+    {
+      "code": "IL",
+      "banks": 34
+    },
+    {
+      "code": "IN",
+      "banks": 26
+    },
+    {
+      "code": "IA",
+      "banks": 21
+    },
+    {
+      "code": "KS",
+      "banks": 28
+    },
+    {
+      "code": "KY",
+      "banks": 25
+    },
+    {
+      "code": "LA",
+      "banks": 16
+    },
+    {
+      "code": "ME",
+      "banks": 12
+    },
+    {
+      "code": "MD",
+      "banks": 29
+    },
+    {
+      "code": "MA",
+      "banks": 26
+    },
+    {
+      "code": "MI",
+      "banks": 24
+    },
+    {
+      "code": "MN",
+      "banks": 27
+    },
+    {
+      "code": "MS",
+      "banks": 19
+    },
+    {
+      "code": "MO",
+      "banks": 38
+    },
+    {
+      "code": "MT",
+      "banks": 12
+    },
+    {
+      "code": "NE",
+      "banks": 21
+    },
+    {
+      "code": "NV",
+      "banks": 26
+    },
+    {
+      "code": "NH",
+      "banks": 25
+    },
+    {
+      "code": "NJ",
+      "banks": 28
+    },
+    {
+      "code": "NM",
+      "banks": 23
+    },
+    {
+      "code": "NY",
+      "banks": 39
+    },
+    {
+      "code": "NC",
+      "banks": 33
+    },
+    {
+      "code": "ND",
+      "banks": 14
+    },
+    {
+      "code": "OH",
+      "banks": 25
+    },
+    {
+      "code": "OK",
+      "banks": 21
+    },
+    {
+      "code": "OR",
+      "banks": 22
+    },
+    {
+      "code": "PA",
+      "banks": 29
+    },
+    {
+      "code": "RI",
+      "banks": 11
+    },
+    {
+      "code": "SC",
+      "banks": 27
+    },
+    {
+      "code": "SD",
+      "banks": 16
+    },
+    {
+      "code": "TN",
+      "banks": 34
+    },
+    {
+      "code": "TX",
+      "banks": 58
+    },
+    {
+      "code": "UT",
+      "banks": 25
+    },
+    {
+      "code": "VT",
+      "banks": 15
+    },
+    {
+      "code": "VA",
+      "banks": 33
+    },
+    {
+      "code": "WA",
+      "banks": 27
+    },
+    {
+      "code": "WV",
+      "banks": 19
+    },
+    {
+      "code": "WI",
+      "banks": 22
+    },
+    {
+      "code": "WY",
+      "banks": 14
+    }
+  ],
+  "branchSource": "https://api.fdic.gov/banks/locations",
+  "branchIndexes": [
+    {
+      "name": "locations_20261023090007",
+      "createTimestamp": "2026-10-23T11:44:16Z"
+    }
+  ],
+  "branchRecordsReviewed": 50502,
+  "presenceMethod": "Selected banks are attached to additional states only when the FDIC operating-location dataset has an exact certificate/state match. Each bank counts once per state; branches do not create extra employer profiles.",
+  "channelMethod": "Exact public broad office listings only. Investment-product and mortgage-product support inboxes excluded. Donation-process inboxes remain purpose-limited and excluded from general pilot recommendations."
+}

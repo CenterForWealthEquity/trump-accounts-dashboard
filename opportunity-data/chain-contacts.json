@@ -1,0 +1,331 @@
+[
+  {
+    "partnerIds": [
+      "employer-sec-0000829224"
+    ],
+    "organization": "STARBUCKS CORP",
+    "state": "US",
+    "firstContact": "Partnership and sponsorship requests office",
+    "role": "Published partnership introduction route; request the relevant community or employee benefits owner",
+    "email": {
+      "value": "partnerships@starbucks.com",
+      "sourceUrl": "https://www.starbucks.com/contact",
+      "sourceTitle": "Starbucks — partnership and sponsorship requests",
+      "scope": "The official contact page invites partnership/sponsorship overviews. A local benefits owner or willingness to host is not confirmed.",
+      "evidence": "Exact address published under Partnership and Sponsorship Requests; media and investor inboxes excluded."
+    },
+    "phone": null,
+    "verifiedAt": "2026-10-25",
+    "route": "direct",
+    "routingPurpose": "community",
+    "firstContactReason": "The company explicitly publishes a partnership-inquiry inbox. Use it for a concise fit discussion and ask which team owns employee-family education.",
+    "nextStep": "Ask whether the proposed voluntary information pilot fits its partnership process and request an introduction to the appropriate benefits owner.",
+    "scopeNote": "Shared corporate partnership inbox. State presence remains limited to the headquarters evidence attached to this record; no other operating state is inferred. Public listing checked, delivery untested."
+  },
+  {
+    "partnerIds": [
+      "employer-best-buy"
+    ],
+    "organization": "Best Buy",
+    "state": "US",
+    "firstContact": "Corporate community affairs / local office introduction",
+    "role": "Corporate community affairs / local office introduction; request an HR/benefits handoff where appropriate",
+    "email": null,
+    "phone": {
+      "value": "888-237-8289",
+      "sourceUrl": "https://www.bestbuy.com/contact-us",
+      "sourceTitle": "Best Buy — official public contact source",
+      "scope": "General customer routing; request a corporate community introduction. National office route, not a state-local or direct HR number.",
+      "evidence": "Exact publicly listed corporate channel; source reviewed October 25, 2026."
+    },
+    "verifiedAt": "2026-10-25",
+    "route": "routing",
+    "routingPurpose": "general",
+    "firstContactReason": "A published national office route is available. Ask for the local community affairs team and confirm the benefits owner before proposing a session.",
+    "nextStep": "Use the channel only for its stated purpose; request a suitable introduction rather than assuming HR ownership.",
+    "scopeNote": "National corporate contact shared across states.  Public listing verified; email delivery and phone response have not been tested."
+  },
+  {
+    "partnerIds": [
+      "employer-costco"
+    ],
+    "organization": "Costco Wholesale",
+    "state": "US",
+    "firstContact": "Community Relations / grant process questions",
+    "role": "Community Relations / grant process questions; request an HR/benefits handoff where appropriate",
+    "email": {
+      "value": "CommunityRelations@costco.com",
+      "sourceUrl": "https://www.costco.com/charitable-giving-faq.html",
+      "sourceTitle": "Costco Wholesale — official public contact source",
+      "scope": "Grant application-related questions only. Use local warehouse processes for local requests; not a general HR or unsolicited partnership inbox.",
+      "evidence": "Exact publicly listed corporate channel; source reviewed October 25, 2026."
+    },
+    "phone": {
+      "value": "425-313-8100",
+      "sourceUrl": "https://investor.costco.com/resources/investor-contacts/default.aspx",
+      "sourceTitle": "Costco Wholesale — official public contact source",
+      "scope": "Corporate office switchboard. National office route, not a state-local or direct HR number.",
+      "evidence": "Exact publicly listed corporate channel; source reviewed October 25, 2026."
+    },
+    "verifiedAt": "2026-10-25",
+    "route": "routing",
+    "routingPurpose": "restricted",
+    "firstContactReason": "Grant application-related questions only. Use local warehouse processes for local requests; not a general HR or unsolicited partnership inbox.",
+    "nextStep": "Use the channel only for its stated purpose; request a suitable introduction rather than assuming HR ownership.",
+    "scopeNote": "National corporate contact shared across states. Grant application-related questions only. Use local warehouse processes for local requests; not a general HR or unsolicited partnership inbox. Public listing verified; email delivery and phone response have not been tested."
+  },
+  {
+    "partnerIds": [
+      "employer-cvs-health"
+    ],
+    "organization": "CVS Health / CVS Pharmacy",
+    "state": "US",
+    "firstContact": "Community Impact / Corporate Social Responsibility office",
+    "role": "Community Impact / Corporate Social Responsibility office; request an HR/benefits handoff where appropriate",
+    "email": {
+      "value": "CSR@cvshealth.com",
+      "sourceUrl": "https://www.cvshealth.com/impact/chief-sustainability-officer-letter.html",
+      "sourceTitle": "CVS Health / CVS Pharmacy — official public contact source",
+      "scope": "The current CSO letter welcomes perspectives at this address. Request a community-impact introduction to employee benefits; direct benefits ownership is unconfirmed.",
+      "evidence": "Exact publicly listed corporate channel; source reviewed October 25, 2026."
+    },
+    "phone": {
+      "value": "401-765-1500",
+      "sourceUrl": "https://www.cvssuppliers.com/contact-us.html",
+      "sourceTitle": "CVS Health / CVS Pharmacy — official public contact source",
+      "scope": "Corporate headquarters switchboard. National office route, not a state-local or direct HR number.",
+      "evidence": "Exact publicly listed corporate channel; source reviewed October 25, 2026."
+    },
+    "verifiedAt": "2026-10-25",
+    "route": "direct",
+    "routingPurpose": "community",
+    "firstContactReason": "The current CSO letter welcomes perspectives at this address. Request a community-impact introduction to employee benefits; direct benefits ownership is unconfirmed.",
+    "nextStep": "Ask the Community Impact / CSR office to identify the local employee benefits owner.",
+    "scopeNote": "National corporate contact shared across states. The current CSO letter welcomes perspectives at this address. Request a community-impact introduction to employee benefits; direct benefits ownership is unconfirmed. Public listing verified; email delivery and phone response have not been tested."
+  },
+  {
+    "partnerIds": [
+      "employer-dollar-general"
+    ],
+    "organization": "Dollar General",
+    "state": "US",
+    "firstContact": "Corporate community affairs / local office introduction",
+    "role": "Corporate community affairs / local office introduction; request an HR/benefits handoff where appropriate",
+    "email": null,
+    "phone": {
+      "value": "615-855-4000",
+      "sourceUrl": "https://www.dollargeneral.com/terms-and-conditions",
+      "sourceTitle": "Dollar General — official public contact source",
+      "scope": "Corporate office switchboard. National office route, not a state-local or direct HR number.",
+      "evidence": "Exact publicly listed corporate channel; source reviewed October 25, 2026."
+    },
+    "verifiedAt": "2026-10-25",
+    "route": "routing",
+    "routingPurpose": "general",
+    "firstContactReason": "A published national office route is available. Ask for the local community affairs team and confirm the benefits owner before proposing a session.",
+    "nextStep": "Use the channel only for its stated purpose; request a suitable introduction rather than assuming HR ownership.",
+    "scopeNote": "National corporate contact shared across states.  Public listing verified; email delivery and phone response have not been tested."
+  },
+  {
+    "partnerIds": [
+      "employer-dollar-tree"
+    ],
+    "organization": "Dollar Tree",
+    "state": "US",
+    "firstContact": "Community Impact program questions",
+    "role": "Community Impact program questions; request an HR/benefits handoff where appropriate",
+    "email": {
+      "value": "donations@dollartree.com",
+      "sourceUrl": "https://corporate.dollartree.com/values/community-impact/giving-guidelines",
+      "sourceTitle": "Dollar Tree — official public contact source",
+      "scope": "Questions about giving guidelines and donations only. Partnerships and grants are invitation-only; unsolicited proposals are not accepted. Ask only for process guidance.",
+      "evidence": "Exact publicly listed corporate channel; source reviewed October 25, 2026."
+    },
+    "phone": {
+      "value": "757-321-5000",
+      "sourceUrl": "https://corporate.dollartree.com/contact",
+      "sourceTitle": "Dollar Tree — official public contact source",
+      "scope": "Corporate office switchboard. National office route, not a state-local or direct HR number.",
+      "evidence": "Exact publicly listed corporate channel; source reviewed October 25, 2026."
+    },
+    "verifiedAt": "2026-10-25",
+    "route": "routing",
+    "routingPurpose": "restricted",
+    "firstContactReason": "Questions about giving guidelines and donations only. Partnerships and grants are invitation-only; unsolicited proposals are not accepted. Ask only for process guidance.",
+    "nextStep": "Use the channel only for its stated purpose; request a suitable introduction rather than assuming HR ownership.",
+    "scopeNote": "National corporate contact shared across states. Questions about giving guidelines and donations only. Partnerships and grants are invitation-only; unsolicited proposals are not accepted. Ask only for process guidance. Public listing verified; email delivery and phone response have not been tested."
+  },
+  {
+    "partnerIds": [
+      "employer-fedex"
+    ],
+    "organization": "FedEx",
+    "state": "US",
+    "firstContact": "Corporate community affairs / local office introduction",
+    "role": "Corporate community affairs / local office introduction; request an HR/benefits handoff where appropriate",
+    "email": null,
+    "phone": {
+      "value": "800-463-3339",
+      "sourceUrl": "https://www.fedex.com/insight/info/contactus.jsp",
+      "sourceTitle": "FedEx — official public contact source",
+      "scope": "General customer routing; request corporate community affairs. National office route, not a state-local or direct HR number.",
+      "evidence": "Exact publicly listed corporate channel; source reviewed October 25, 2026."
+    },
+    "verifiedAt": "2026-10-25",
+    "route": "routing",
+    "routingPurpose": "general",
+    "firstContactReason": "A published national office route is available. Ask for the local community affairs team and confirm the benefits owner before proposing a session.",
+    "nextStep": "Use the channel only for its stated purpose; request a suitable introduction rather than assuming HR ownership.",
+    "scopeNote": "National corporate contact shared across states.  Public listing verified; email delivery and phone response have not been tested."
+  },
+  {
+    "partnerIds": [
+      "employer-jcpenney"
+    ],
+    "organization": "JCPenney",
+    "state": "US",
+    "firstContact": "Corporate community affairs / local office introduction",
+    "role": "Corporate community affairs / local office introduction; request an HR/benefits handoff where appropriate",
+    "email": null,
+    "phone": {
+      "value": "800-322-1189",
+      "sourceUrl": "https://www.jcpenney.com/m/customer-service",
+      "sourceTitle": "JCPenney — official public contact source",
+      "scope": "Customer service routing; request a community or corporate office introduction. National office route, not a state-local or direct HR number.",
+      "evidence": "Exact publicly listed corporate channel; source reviewed October 25, 2026."
+    },
+    "verifiedAt": "2026-10-25",
+    "route": "routing",
+    "routingPurpose": "general",
+    "firstContactReason": "A published national office route is available. Ask for the local community affairs team and confirm the benefits owner before proposing a session.",
+    "nextStep": "Use the channel only for its stated purpose; request a suitable introduction rather than assuming HR ownership.",
+    "scopeNote": "National corporate contact shared across states.  Public listing verified; email delivery and phone response have not been tested."
+  },
+  {
+    "partnerIds": [
+      "employer-macys"
+    ],
+    "organization": "Macy’s",
+    "state": "US",
+    "firstContact": "Corporate community affairs / local office introduction",
+    "role": "Corporate community affairs / local office introduction; request an HR/benefits handoff where appropriate",
+    "email": null,
+    "phone": {
+      "value": "800-289-6229",
+      "sourceUrl": "https://www.macys.com/customer-service/articles/contact-us",
+      "sourceTitle": "Macy’s — official public contact source",
+      "scope": "Customer Care routing; request a local corporate/community office introduction. National office route, not a state-local or direct HR number.",
+      "evidence": "Exact publicly listed corporate channel; source reviewed October 25, 2026."
+    },
+    "verifiedAt": "2026-10-25",
+    "route": "routing",
+    "routingPurpose": "general",
+    "firstContactReason": "A published national office route is available. Ask for the local community affairs team and confirm the benefits owner before proposing a session.",
+    "nextStep": "Use the channel only for its stated purpose; request a suitable introduction rather than assuming HR ownership.",
+    "scopeNote": "National corporate contact shared across states.  Public listing verified; email delivery and phone response have not been tested."
+  },
+  {
+    "partnerIds": [
+      "employer-oreilly-auto"
+    ],
+    "organization": "O’Reilly Auto Parts",
+    "state": "US",
+    "firstContact": "Sponsorship requests team",
+    "role": "Sponsorship requests team; request an HR/benefits handoff where appropriate",
+    "email": {
+      "value": "sponsorships@oreillyauto.com",
+      "sourceUrl": "https://corporate.oreillyauto.com/contact-us/",
+      "sourceTitle": "O’Reilly Auto Parts — official public contact source",
+      "scope": "Event sponsorship requests only. Not an employee benefits inbox; use only if the proposed event fits its sponsorship process.",
+      "evidence": "Exact publicly listed corporate channel; source reviewed October 25, 2026."
+    },
+    "phone": {
+      "value": "417-862-2674",
+      "sourceUrl": "https://corporate.oreillyauto.com/contact-us/",
+      "sourceTitle": "O’Reilly Auto Parts — official public contact source",
+      "scope": "Corporate switchboard; direct extension not established. National office route, not a state-local or direct HR number.",
+      "evidence": "Exact publicly listed corporate channel; source reviewed October 25, 2026."
+    },
+    "verifiedAt": "2026-10-25",
+    "route": "routing",
+    "routingPurpose": "sponsorship",
+    "firstContactReason": "Event sponsorship requests only. Not an employee benefits inbox; use only if the proposed event fits its sponsorship process.",
+    "nextStep": "Use the channel only for its stated purpose; request a suitable introduction rather than assuming HR ownership.",
+    "scopeNote": "National corporate contact shared across states. Event sponsorship requests only. Not an employee benefits inbox; use only if the proposed event fits its sponsorship process. Public listing verified; email delivery and phone response have not been tested."
+  },
+  {
+    "partnerIds": [
+      "employer-walgreens"
+    ],
+    "organization": "Walgreens",
+    "state": "US",
+    "firstContact": "Corporate community affairs / local office introduction",
+    "role": "Corporate community affairs / local office introduction; request an HR/benefits handoff where appropriate",
+    "email": null,
+    "phone": {
+      "value": "847-914-2500",
+      "sourceUrl": "https://www.walgreens.com/topic/help/customerservicehelp/customer_service_help_main.jsp?foot=customer_service",
+      "sourceTitle": "Walgreens — official public contact source",
+      "scope": "Corporate inquiries office. National office route, not a state-local or direct HR number.",
+      "evidence": "Exact publicly listed corporate channel; source reviewed October 25, 2026."
+    },
+    "verifiedAt": "2026-10-25",
+    "route": "routing",
+    "routingPurpose": "general",
+    "firstContactReason": "A published national office route is available. Ask for the local community affairs team and confirm the benefits owner before proposing a session.",
+    "nextStep": "Use the channel only for its stated purpose; request a suitable introduction rather than assuming HR ownership.",
+    "scopeNote": "National corporate contact shared across states.  Public listing verified; email delivery and phone response have not been tested."
+  },
+  {
+    "partnerIds": [
+      "employer-lowes"
+    ],
+    "organization": "Lowe’s",
+    "state": "US",
+    "firstContact": "Community relations office",
+    "role": "Nonprofit and community partner inquiries; request the employee benefits owner",
+    "email": {
+      "value": "community@lowes.com",
+      "sourceUrl": "https://corporate.lowes.com/newsroom/media-resources",
+      "sourceTitle": "Lowe’s — nonprofit and community partner inquiries",
+      "scope": "Explicitly published for questions from nonprofits and other community partners. National office, not a local HR contact.",
+      "evidence": "Decoded the official page’s published email protection link; adjacent media inbox excluded."
+    },
+    "phone": null,
+    "verifiedAt": "2026-10-25",
+    "route": "direct",
+    "routingPurpose": "community",
+    "firstContactReason": "The company publishes this inbox specifically for nonprofit and community partners, making it a more suitable introduction route than customer service. HR ownership and participation remain unconfirmed.",
+    "nextStep": "Request the community partner lead for the selected state and ask for an introduction to employee benefits.",
+    "scopeNote": "National community inquiries office. Listing verified on the official site; no message sent or delivery test performed."
+  },
+  {
+    "partnerIds": [
+      "employer-pseg"
+    ],
+    "organization": "PSEG",
+    "state": "NJ",
+    "firstContact": "Corporate Citizenship / regional public affairs office",
+    "role": "Community program fit discussion; request the appropriate local community and benefits owner",
+    "email": {
+      "value": "Corporate.Citizenship@pseg.com",
+      "sourceUrl": "https://corporate.pseg.com/corporatecitizenship/nonprofit-grants/requestforproposals",
+      "sourceTitle": "PSEG — community event and program fit discussion",
+      "scope": "Discuss program fit with a regional public affairs manager before applying. Applications must use the portal, not email. This researched recipient remains scoped to New Jersey.",
+      "evidence": "Official page explicitly encourages contacting this address to discuss whether a proposal fits."
+    },
+    "phone": {
+      "value": "973-430-7000",
+      "sourceUrl": "https://data.sec.gov/submissions/CIK0000788784.json",
+      "sourceTitle": "SEC — PSEG principal office",
+      "scope": "Corporate office routing in Newark; not a direct program or benefits number.",
+      "evidence": "Exact SEC issuer office phone."
+    },
+    "verifiedAt": "2026-10-25",
+    "route": "direct",
+    "routingPurpose": "community",
+    "firstContactReason": "A published community-program discussion route can help establish local fit before requesting an HR introduction. No employee benefit or sponsorship commitment is established.",
+    "nextStep": "Discuss community-program fit and ask for the relevant regional public affairs manager; use the official portal for any application.",
+    "scopeNote": "New Jersey-scoped community contact retained separately from nationwide corporate-office metadata. Listing reviewed; no delivery or phone response test."
+  }
+]

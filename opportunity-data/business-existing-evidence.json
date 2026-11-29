@@ -1,0 +1,765 @@
+[
+  {
+    "id": "regions-state",
+    "locations": {
+      "AL": {
+        "city": "Birmingham",
+        "evidence": "FDIC lists Regions Bank as an active insured institution headquartered in Birmingham, AL. Its June 30, 2026 report lists 19,895 full-time-equivalent employees institution-wide; this is not a state employment count.",
+        "sourceUrl": "https://banks.data.fdic.gov/bankfind-suite/bankfind/details/12368",
+        "sourceTitle": "FDIC BankFind: active institution and headquarters",
+        "phone": "800-472-2265"
+      },
+      "AR": {
+        "city": "Arkansas banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A12368+AND+STALP%3AAR&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 55 operating offices for Regions Bank (certificate 12368) in Arkansas. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "FL": {
+        "city": "Florida banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A12368+AND+STALP%3AFL&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 270 operating offices for Regions Bank (certificate 12368) in Florida. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "GA": {
+        "city": "Georgia banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A12368+AND+STALP%3AGA&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 122 operating offices for Regions Bank (certificate 12368) in Georgia. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "IL": {
+        "city": "Illinois banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A12368+AND+STALP%3AIL&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 41 operating offices for Regions Bank (certificate 12368) in Illinois. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "IN": {
+        "city": "Indiana banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A12368+AND+STALP%3AIN&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 41 operating offices for Regions Bank (certificate 12368) in Indiana. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "IA": {
+        "city": "Iowa banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A12368+AND+STALP%3AIA&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 4 operating offices for Regions Bank (certificate 12368) in Iowa. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "KY": {
+        "city": "Kentucky banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A12368+AND+STALP%3AKY&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 9 operating offices for Regions Bank (certificate 12368) in Kentucky. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "LA": {
+        "city": "Louisiana banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A12368+AND+STALP%3ALA&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 79 operating offices for Regions Bank (certificate 12368) in Louisiana. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "MS": {
+        "city": "Mississippi banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A12368+AND+STALP%3AMS&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 96 operating offices for Regions Bank (certificate 12368) in Mississippi. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "MO": {
+        "city": "Missouri banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A12368+AND+STALP%3AMO&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 49 operating offices for Regions Bank (certificate 12368) in Missouri. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "NC": {
+        "city": "North Carolina banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A12368+AND+STALP%3ANC&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 6 operating offices for Regions Bank (certificate 12368) in North Carolina. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "SC": {
+        "city": "South Carolina banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A12368+AND+STALP%3ASC&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 18 operating offices for Regions Bank (certificate 12368) in South Carolina. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "TN": {
+        "city": "Tennessee banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A12368+AND+STALP%3ATN&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 196 operating offices for Regions Bank (certificate 12368) in Tennessee. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "TX": {
+        "city": "Texas banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A12368+AND+STALP%3ATX&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 85 operating offices for Regions Bank (certificate 12368) in Texas. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "UT": {
+        "city": "Utah banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A12368+AND+STALP%3AUT&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 1 operating offices for Regions Bank (certificate 12368) in Utah. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      }
+    },
+    "employeeEvidence": {
+      "count": 19895,
+      "unit": "FTE",
+      "scope": "Institution-wide",
+      "period": "2026-06-30",
+      "sourceUrl": "https://api.fdic.gov/banks/financials?filters=CERT%3A12368+AND+REPDTE%3A20260630&fields=CERT%2CNAME%2CNUMEMP%2CREPDTE&limit=1",
+      "sourceTitle": "FDIC quarterly financial report: NUMEMP",
+      "institutionName": "Regions Bank"
+    }
+  },
+  {
+    "id": "principal-state",
+    "locations": {
+      "IA": {
+        "city": "Des Moines",
+        "evidence": "FDIC lists Principal Bank as an active insured institution headquartered in Des Moines, IA. Its June 30, 2026 report lists 627 full-time-equivalent employees institution-wide; this is not a state employment count.",
+        "sourceUrl": "https://banks.data.fdic.gov/bankfind-suite/bankfind/details/34507",
+        "sourceTitle": "FDIC BankFind: active institution and headquarters",
+        "phone": "800-547-7754"
+      }
+    },
+    "employeeEvidence": {
+      "count": 627,
+      "unit": "FTE",
+      "scope": "Institution-wide",
+      "period": "2026-06-30",
+      "sourceUrl": "https://api.fdic.gov/banks/financials?filters=CERT%3A34507+AND+REPDTE%3A20260630&fields=CERT%2CNAME%2CNUMEMP%2CREPDTE&limit=1",
+      "sourceTitle": "FDIC quarterly financial report: NUMEMP",
+      "institutionName": "Principal Bank"
+    }
+  },
+  {
+    "id": "jpmorgan-chase",
+    "locations": {
+      "OH": {
+        "city": "Columbus",
+        "evidence": "FDIC lists JPMorgan Chase Bank, National Association as an active insured institution headquartered in Columbus, OH. Its June 30, 2026 report lists 226,846 full-time-equivalent employees institution-wide; this is not a state employment count.",
+        "sourceUrl": "https://banks.data.fdic.gov/bankfind-suite/bankfind/details/628",
+        "sourceTitle": "FDIC BankFind: active institution and headquarters"
+      },
+      "AL": {
+        "city": "Alabama banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AAL&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 19 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Alabama. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "AZ": {
+        "city": "Arizona banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AAZ&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 189 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Arizona. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "AR": {
+        "city": "Arkansas banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AAR&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 13 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Arkansas. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "CA": {
+        "city": "California banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3ACA&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 856 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in California. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "CO": {
+        "city": "Colorado banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3ACO&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 108 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Colorado. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "CT": {
+        "city": "Connecticut banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3ACT&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 64 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Connecticut. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "DE": {
+        "city": "Delaware banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3ADE&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 16 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Delaware. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "DC": {
+        "city": "District of Columbia banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3ADC&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 23 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in District of Columbia. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "FL": {
+        "city": "Florida banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AFL&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 437 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Florida. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "GA": {
+        "city": "Georgia banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AGA&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 118 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Georgia. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "ID": {
+        "city": "Idaho banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AID&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 17 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Idaho. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "IL": {
+        "city": "Illinois banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AIL&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 264 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Illinois. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "IN": {
+        "city": "Indiana banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AIN&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 123 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Indiana. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "IA": {
+        "city": "Iowa banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AIA&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 13 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Iowa. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "KS": {
+        "city": "Kansas banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AKS&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 17 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Kansas. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "KY": {
+        "city": "Kentucky banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AKY&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 46 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Kentucky. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "LA": {
+        "city": "Louisiana banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3ALA&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 104 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Louisiana. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "ME": {
+        "city": "Maine banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AME&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 7 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Maine. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "MD": {
+        "city": "Maryland banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AMD&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 59 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Maryland. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "MA": {
+        "city": "Massachusetts banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AMA&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 99 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Massachusetts. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "MI": {
+        "city": "Michigan banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AMI&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 171 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Michigan. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "MN": {
+        "city": "Minnesota banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AMN&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 47 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Minnesota. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "MS": {
+        "city": "Mississippi banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AMS&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 8 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Mississippi. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "MO": {
+        "city": "Missouri banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AMO&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 45 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Missouri. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "MT": {
+        "city": "Montana banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AMT&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 4 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Montana. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "NE": {
+        "city": "Nebraska banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3ANE&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 15 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Nebraska. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "NV": {
+        "city": "Nevada banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3ANV&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 53 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Nevada. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "NH": {
+        "city": "New Hampshire banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3ANH&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 13 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in New Hampshire. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "NJ": {
+        "city": "New Jersey banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3ANJ&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 188 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in New Jersey. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "NM": {
+        "city": "New Mexico banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3ANM&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 9 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in New Mexico. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "NY": {
+        "city": "New York banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3ANY&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 580 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in New York. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "NC": {
+        "city": "North Carolina banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3ANC&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 66 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in North Carolina. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "ND": {
+        "city": "North Dakota banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AND&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 3 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in North Dakota. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "OK": {
+        "city": "Oklahoma banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AOK&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 29 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Oklahoma. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "OR": {
+        "city": "Oregon banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AOR&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 84 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Oregon. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "PA": {
+        "city": "Pennsylvania banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3APA&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 109 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Pennsylvania. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "RI": {
+        "city": "Rhode Island banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3ARI&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 16 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Rhode Island. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "SC": {
+        "city": "South Carolina banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3ASC&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 44 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in South Carolina. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "SD": {
+        "city": "South Dakota banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3ASD&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 4 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in South Dakota. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "TN": {
+        "city": "Tennessee banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3ATN&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 49 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Tennessee. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "TX": {
+        "city": "Texas banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3ATX&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 489 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Texas. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "UT": {
+        "city": "Utah banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AUT&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 46 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Utah. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "VT": {
+        "city": "Vermont banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AVT&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 3 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Vermont. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "VA": {
+        "city": "Virginia banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AVA&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 78 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Virginia. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "WA": {
+        "city": "Washington banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AWA&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 149 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Washington. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "WV": {
+        "city": "West Virginia banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AWV&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 17 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in West Virginia. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "WI": {
+        "city": "Wisconsin banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AWI&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 65 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Wisconsin. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "WY": {
+        "city": "Wyoming banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A628+AND+STALP%3AWY&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 3 operating offices for JPMorgan Chase Bank, National Association (certificate 628) in Wyoming. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      }
+    },
+    "employeeEvidence": {
+      "count": 226846,
+      "unit": "FTE",
+      "scope": "Institution-wide",
+      "period": "2026-06-30",
+      "sourceUrl": "https://api.fdic.gov/banks/financials?filters=CERT%3A628+AND+REPDTE%3A20260630&fields=CERT%2CNAME%2CNUMEMP%2CREPDTE&limit=1",
+      "sourceTitle": "FDIC quarterly financial report: NUMEMP",
+      "institutionName": "JPMorgan Chase Bank, National Association"
+    }
+  },
+  {
+    "id": "wells-fargo",
+    "locations": {
+      "SD": {
+        "city": "Sioux Falls",
+        "evidence": "FDIC lists Wells Fargo Bank, National Association as an active insured institution headquartered in Sioux Falls, SD. Its June 30, 2026 report lists 174,186 full-time-equivalent employees institution-wide; this is not a state employment count.",
+        "sourceUrl": "https://banks.data.fdic.gov/bankfind-suite/bankfind/details/3511",
+        "sourceTitle": "FDIC BankFind: active institution and headquarters"
+      },
+      "AL": {
+        "city": "Alabama banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3AAL&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 70 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Alabama. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "AK": {
+        "city": "Alaska banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3AAK&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 34 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Alaska. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "AZ": {
+        "city": "Arizona banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3AAZ&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 153 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Arizona. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "AR": {
+        "city": "Arkansas banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3AAR&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 1 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Arkansas. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "CA": {
+        "city": "California banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3ACA&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 765 operating offices for Wells Fargo Bank, National Association (certificate 3511) in California. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "CO": {
+        "city": "Colorado banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3ACO&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 117 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Colorado. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "CT": {
+        "city": "Connecticut banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3ACT&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 47 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Connecticut. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "DE": {
+        "city": "Delaware banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3ADE&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 14 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Delaware. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "DC": {
+        "city": "District of Columbia banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3ADC&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 23 operating offices for Wells Fargo Bank, National Association (certificate 3511) in District of Columbia. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "FL": {
+        "city": "Florida banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3AFL&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 456 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Florida. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "GA": {
+        "city": "Georgia banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3AGA&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 178 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Georgia. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "ID": {
+        "city": "Idaho banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3AID&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 44 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Idaho. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "IL": {
+        "city": "Illinois banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3AIL&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 27 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Illinois. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "IA": {
+        "city": "Iowa banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3AIA&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 38 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Iowa. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "KS": {
+        "city": "Kansas banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3AKS&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 7 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Kansas. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "MD": {
+        "city": "Maryland banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3AMD&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 73 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Maryland. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "MA": {
+        "city": "Massachusetts banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3AMA&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 1 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Massachusetts. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "MI": {
+        "city": "Michigan banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3AMI&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 1 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Michigan. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "MN": {
+        "city": "Minnesota banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3AMN&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 119 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Minnesota. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "MS": {
+        "city": "Mississippi banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3AMS&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 9 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Mississippi. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "MO": {
+        "city": "Missouri banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3AMO&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 1 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Missouri. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "MT": {
+        "city": "Montana banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3AMT&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 21 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Montana. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "NE": {
+        "city": "Nebraska banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3ANE&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 31 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Nebraska. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "NV": {
+        "city": "Nevada banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3ANV&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 87 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Nevada. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "NJ": {
+        "city": "New Jersey banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3ANJ&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 193 operating offices for Wells Fargo Bank, National Association (certificate 3511) in New Jersey. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "NM": {
+        "city": "New Mexico banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3ANM&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 54 operating offices for Wells Fargo Bank, National Association (certificate 3511) in New Mexico. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "NY": {
+        "city": "New York banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3ANY&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 93 operating offices for Wells Fargo Bank, National Association (certificate 3511) in New York. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "NC": {
+        "city": "North Carolina banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3ANC&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 216 operating offices for Wells Fargo Bank, National Association (certificate 3511) in North Carolina. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "ND": {
+        "city": "North Dakota banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3AND&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 11 operating offices for Wells Fargo Bank, National Association (certificate 3511) in North Dakota. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "OR": {
+        "city": "Oregon banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3AOR&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 71 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Oregon. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "PA": {
+        "city": "Pennsylvania banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3APA&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 166 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Pennsylvania. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "SC": {
+        "city": "South Carolina banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3ASC&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 102 operating offices for Wells Fargo Bank, National Association (certificate 3511) in South Carolina. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "TN": {
+        "city": "Tennessee banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3ATN&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 23 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Tennessee. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "TX": {
+        "city": "Texas banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3ATX&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 456 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Texas. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "UT": {
+        "city": "Utah banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3AUT&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 72 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Utah. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "VA": {
+        "city": "Virginia banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3AVA&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 178 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Virginia. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "WA": {
+        "city": "Washington banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3AWA&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 112 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Washington. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "WI": {
+        "city": "Wisconsin banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3AWI&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 30 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Wisconsin. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "WY": {
+        "city": "Wyoming banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A3511+AND+STALP%3AWY&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 16 operating offices for Wells Fargo Bank, National Association (certificate 3511) in Wyoming. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      }
+    },
+    "employeeEvidence": {
+      "count": 174186,
+      "unit": "FTE",
+      "scope": "Institution-wide",
+      "period": "2026-06-30",
+      "sourceUrl": "https://api.fdic.gov/banks/financials?filters=CERT%3A3511+AND+REPDTE%3A20260630&fields=CERT%2CNAME%2CNUMEMP%2CREPDTE&limit=1",
+      "sourceTitle": "FDIC quarterly financial report: NUMEMP",
+      "institutionName": "Wells Fargo Bank, National Association"
+    }
+  },
+  {
+    "id": "capital-one-state",
+    "locations": {
+      "VA": {
+        "city": "Mclean",
+        "evidence": "FDIC lists Capital One, National Association as an active insured institution headquartered in Mclean, VA. Its June 30, 2026 report lists 90,255 full-time-equivalent employees institution-wide; this is not a state employment count.",
+        "sourceUrl": "https://banks.data.fdic.gov/bankfind-suite/bankfind/details/4297",
+        "sourceTitle": "FDIC BankFind: active institution and headquarters",
+        "phone": "877-383-4802"
+      },
+      "CT": {
+        "city": "Connecticut banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A4297+AND+STALP%3ACT&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 1 operating offices for Capital One, National Association (certificate 4297) in Connecticut. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "DE": {
+        "city": "Delaware banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A4297+AND+STALP%3ADE&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 3 operating offices for Capital One, National Association (certificate 4297) in Delaware. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "DC": {
+        "city": "District of Columbia banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A4297+AND+STALP%3ADC&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 5 operating offices for Capital One, National Association (certificate 4297) in District of Columbia. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "LA": {
+        "city": "Louisiana banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A4297+AND+STALP%3ALA&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 64 operating offices for Capital One, National Association (certificate 4297) in Louisiana. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "MD": {
+        "city": "Maryland banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A4297+AND+STALP%3AMD&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 41 operating offices for Capital One, National Association (certificate 4297) in Maryland. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "NJ": {
+        "city": "New Jersey banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A4297+AND+STALP%3ANJ&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 16 operating offices for Capital One, National Association (certificate 4297) in New Jersey. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "NY": {
+        "city": "New York banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A4297+AND+STALP%3ANY&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 76 operating offices for Capital One, National Association (certificate 4297) in New York. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      },
+      "TX": {
+        "city": "Texas banking offices",
+        "sourceUrl": "https://api.fdic.gov/banks/locations?filters=CERT%3A4297+AND+STALP%3ATX&fields=CERT%2CNAME%2CCITY%2CSTALP%2CUNINUM&limit=10000",
+        "sourceTitle": "FDIC BankFind: exact bank certificate and state locations",
+        "evidence": "FDIC's current location directory lists 21 operating offices for Capital One, National Association (certificate 4297) in Texas. One bank is counted once per state, not once per branch. Institution-wide FTE and shared office channels are not state-local headcounts or HR contacts."
+      }
+    },
+    "employeeEvidence": {
+      "count": 90255,
+      "unit": "FTE",
+      "scope": "Institution-wide",
+      "period": "2026-06-30",
+      "sourceUrl": "https://api.fdic.gov/banks/financials?filters=CERT%3A4297+AND+REPDTE%3A20260630&fields=CERT%2CNAME%2CNUMEMP%2CREPDTE&limit=1",
+      "sourceTitle": "FDIC quarterly financial report: NUMEMP",
+      "institutionName": "Capital One, National Association"
+    }
+  }
+]

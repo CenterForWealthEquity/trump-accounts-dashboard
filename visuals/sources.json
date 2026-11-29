@@ -1,0 +1,9 @@
+{
+  "reference": "https://trumpaccounts.gov/",
+  "assets": {
+    "piggy-bank.webp": "https://trumpaccounts.gov/images/piggy-icon.webp",
+    "quarter.webp": "https://trumpaccounts.gov/images/coins/quarter.webp",
+    "dime.webp": "https://trumpaccounts.gov/images/coins/dime.webp",
+    "family-newborn.webp": "https://trumpaccounts.gov/images/feature-section/family-newborn.webp"
+  }
+}

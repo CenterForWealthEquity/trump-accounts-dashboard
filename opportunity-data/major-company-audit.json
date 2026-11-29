@@ -1,0 +1,250 @@
+{
+  "reviewedAt": "2026-10-25",
+  "source": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+  "method": "Curated operating-company tickers matched to exact SEC CIK. Retain U.S. principal addresses and corporate phones read from recent 10-K/10-Q/8-K covers. Issuer metadata alone is insufficient phone evidence. Existing identities are merged.",
+  "records": 246,
+  "phoneMetadataDifferences": [
+    {
+      "ticker": "TXN",
+      "metadataPhone": "972-995-3773",
+      "filingPhone": "214-479-3773",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm"
+    },
+    {
+      "ticker": "AMAT",
+      "metadataPhone": "408-563-5300",
+      "filingPhone": "408-727-5555",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026059257/amat-20260827.htm"
+    },
+    {
+      "ticker": "LRCX",
+      "metadataPhone": "510-659-0200",
+      "filingPhone": "510-572-0200",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm"
+    },
+    {
+      "ticker": "ADI",
+      "metadataPhone": "781-329-4700",
+      "filingPhone": "781-935-5565",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6281/000119312526394361/d175690d8k.htm"
+    },
+    {
+      "ticker": "BA",
+      "metadataPhone": "703-414-6338",
+      "filingPhone": "703-465-3500",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/12927/000162828026059427/ba-20260824.htm"
+    },
+    {
+      "ticker": "CMI",
+      "metadataPhone": "812-377-3842",
+      "filingPhone": "812-377-5000",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/26172/000002617226000029/cmi-20260630.htm"
+    },
+    {
+      "ticker": "PCAR",
+      "metadataPhone": "425-468-7525",
+      "filingPhone": "425-468-7400",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/75362/000119312526323642/pcar-20260630.htm"
+    },
+    {
+      "ticker": "TSN",
+      "metadataPhone": "479-290-5799",
+      "filingPhone": "479-290-4000",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/100493/000010049326000067/tsn-20260903.htm"
+    },
+    {
+      "ticker": "ADM",
+      "metadataPhone": "312-634-8233",
+      "filingPhone": "312-634-8100",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/7084/000119312526345800/d176752d8k.htm"
+    },
+    {
+      "ticker": "NKE",
+      "metadataPhone": "503-671-3173",
+      "filingPhone": "503-671-6453",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000193/nke-20260831.htm"
+    },
+    {
+      "ticker": "VLO",
+      "metadataPhone": "210-345-4524",
+      "filingPhone": "210-345-2000",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/vlo-20261022.htm"
+    },
+    {
+      "ticker": "DVN",
+      "metadataPhone": "405-552-3333",
+      "filingPhone": "281-589-4600",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1090012/000119312526417944/d141547d8k.htm"
+    },
+    {
+      "ticker": "NEE",
+      "metadataPhone": "561-694-4697",
+      "filingPhone": "561-694-4000",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000081/nee-20260930.htm"
+    },
+    {
+      "ticker": "D",
+      "metadataPhone": "804-819-2000",
+      "filingPhone": "804-819-2284",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/715957/000119312526390654/d107020d8k.htm"
+    },
+    {
+      "ticker": "ED",
+      "metadataPhone": "800-522-5635",
+      "filingPhone": "212-460-4600",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1047862/000119312526383674/d144518d8k.htm"
+    },
+    {
+      "ticker": "ES",
+      "metadataPhone": "860-665-5000",
+      "filingPhone": "800-286-5000",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/72741/000162828026051906/es-20260630.htm"
+    },
+    {
+      "ticker": "FE",
+      "metadataPhone": "330-761-7837",
+      "filingPhone": "800-736-3402",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1031296/000103129626000123/fe-20260630.htm"
+    },
+    {
+      "ticker": "NI",
+      "metadataPhone": "219-647-5200",
+      "filingPhone": "614-460-6000",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1111711/000119312526423375/d114059d8k.htm"
+    },
+    {
+      "ticker": "CNP",
+      "metadataPhone": "713-207-3000",
+      "filingPhone": "713-207-1111",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1130310/000110465926117423/tm2627902d1_8k.htm"
+    },
+    {
+      "ticker": "JNJ",
+      "metadataPhone": "732-524-2455",
+      "filingPhone": "732-524-0400",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000197/jnj-20260927.htm"
+    },
+    {
+      "ticker": "VRTX",
+      "metadataPhone": "617-341-6393",
+      "filingPhone": "617-341-6100",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000278/vrtx-20261020.htm"
+    },
+    {
+      "ticker": "ELV",
+      "metadataPhone": "800-331-1476",
+      "filingPhone": "833-401-1577",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000071/elv-20260930.htm"
+    },
+    {
+      "ticker": "CAH",
+      "metadataPhone": "614-757-3033",
+      "filingPhone": "614-757-5000",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/721371/000072137126000041/cah-20261001.htm"
+    },
+    {
+      "ticker": "WMT",
+      "metadataPhone": "501-273-4000",
+      "filingPhone": "479-273-4000",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/104169/000119312526429539/d184548d8k.htm"
+    },
+    {
+      "ticker": "KR",
+      "metadataPhone": "513-762-4437",
+      "filingPhone": "513-762-4000",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/56873/000110465926117103/tm2627753d1_8k.htm"
+    },
+    {
+      "ticker": "ORLY",
+      "metadataPhone": "417-829-5878",
+      "filingPhone": "417-862-6708",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/898173/000089817326000048/orly-20261001x8k.htm"
+    },
+    {
+      "ticker": "TSCO",
+      "metadataPhone": "615-440-4600",
+      "filingPhone": "615-440-4000",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/916365/000091636526000069/tsco-20261022.htm"
+    },
+    {
+      "ticker": "EBAY",
+      "metadataPhone": "408-376-7400",
+      "filingPhone": "408-376-9659",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000205/ebay-20261020.htm"
+    },
+    {
+      "ticker": "UNP",
+      "metadataPhone": "402-544-6763",
+      "filingPhone": "402-544-5000",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000321/unp-20260930.htm"
+    },
+    {
+      "ticker": "NSC",
+      "metadataPhone": "470-463-6807",
+      "filingPhone": "855-667-3655",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/702165/000162828026066836/nsc-20260930.htm"
+    },
+    {
+      "ticker": "KNX",
+      "metadataPhone": "602-269-9700",
+      "filingPhone": "602-269-2000",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1492691/000149269126000065/knx-20261021.htm"
+    },
+    {
+      "ticker": "V",
+      "metadataPhone": "650-432-7644",
+      "filingPhone": "650-432-3200",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000121/v-20260918.htm"
+    },
+    {
+      "ticker": "TRV",
+      "metadataPhone": "651-310-7911",
+      "filingPhone": "917-778-6000",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000181/trv-20260930.htm"
+    },
+    {
+      "ticker": "ALL",
+      "metadataPhone": "847-402-5000",
+      "filingPhone": "847-402-2800",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000150/all-20261015.htm"
+    },
+    {
+      "ticker": "WH",
+      "metadataPhone": "973-753-7791",
+      "filingPhone": "973-753-6000",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1722684/000172268426000083/wh-20260930.htm"
+    },
+    {
+      "ticker": "TMUS",
+      "metadataPhone": "800-318-9270",
+      "filingPhone": "425-378-4000",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526381901/d155079d8k.htm"
+    },
+    {
+      "ticker": "IRM",
+      "metadataPhone": "617-535-4781",
+      "filingPhone": "617-535-4766",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1020569/000102056926000071/irm-20260630.htm"
+    }
+  ],
+  "excluded": [
+    {
+      "ticker": "CTRA",
+      "excluded": "Not in current SEC ticker index"
+    },
+    {
+      "ticker": "MMC",
+      "excluded": "Not in current SEC ticker index"
+    },
+    {
+      "ticker": "AON",
+      "excluded": "Business address outside the 50 states/DC"
+    }
+  ],
+  "limitations": [
+    "Principal business address establishes headquarters-state evidence only.",
+    "Filing-cover phone is a corporate office route, not a benefits owner; no email inferred.",
+    "Selection is curated, not an exhaustive or all-industry employer-size ranking.",
+    "An SEC legal parent and separately chartered banking subsidiary can be different employing entities."
+  ]
+}

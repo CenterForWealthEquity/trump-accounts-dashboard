@@ -1,0 +1,373 @@
+{
+  "reviewedAt": "2026-10-25",
+  "period": "September 2026",
+  "sourceUrl": "https://cloudfront.careeronestop.org/TridionMultimedia/tcm24-51446_XLS_AJC_Data_ACC.xlsx",
+  "boards": 558,
+  "jobCenters": 2108,
+  "totalEntries": 2666,
+  "excludedClosedCenters": [
+    {
+      "id": "55040",
+      "name": "WorkOne Greencastle",
+      "state": "IN",
+      "reason": "Publisher closure flag Y"
+    },
+    {
+      "id": "31216574",
+      "name": "WorkOne Northeast - LaGrange County",
+      "state": "IN",
+      "reason": "Publisher closure flag Y"
+    },
+    {
+      "id": "32873783",
+      "name": "Mercer Public Library",
+      "state": "KY",
+      "reason": "Publisher closure flag Y"
+    },
+    {
+      "id": "31640900",
+      "name": "West Carroll American Job Center",
+      "state": "LA",
+      "reason": "Publisher closure flag Y"
+    },
+    {
+      "id": "31219292",
+      "name": "Workforce Solutions Golden Crescent",
+      "state": "TX",
+      "reason": "Publisher closure flag Y"
+    },
+    {
+      "id": "913311",
+      "name": "Denver Webb Workforce Center",
+      "state": "CO",
+      "reason": "Publisher closure flag Y"
+    },
+    {
+      "id": "32838397",
+      "name": "CareerSource South Florida The College of the Florida Keys",
+      "state": "FL",
+      "reason": "Publisher closure flag Y"
+    },
+    {
+      "id": "1135017",
+      "name": "Northwest Michigan Works! Cadillac Service Center",
+      "state": "MI",
+      "reason": "Publisher closure flag Y"
+    },
+    {
+      "id": "34977",
+      "name": "Greenwood SC Works",
+      "state": "SC",
+      "reason": "Publisher closure flag Y"
+    }
+  ],
+  "limitation": "Boards are organizations; American Job Centers are service locations and may share an operator. Counts must not be interpreted as unique legal organizations.",
+  "states": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "boards": 7,
+      "jobCenters": 44
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "boards": 1,
+      "jobCenters": 14
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "boards": 13,
+      "jobCenters": 48
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "boards": 11,
+      "jobCenters": 21
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "boards": 46,
+      "jobCenters": 182
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "boards": 11,
+      "jobCenters": 43
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "boards": 6,
+      "jobCenters": 16
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "boards": 1,
+      "jobCenters": 4
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "boards": 1,
+      "jobCenters": 2
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "boards": 22,
+      "jobCenters": 96
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "boards": 19,
+      "jobCenters": 38
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "boards": 5,
+      "jobCenters": 5
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "boards": 1,
+      "jobCenters": 8
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "boards": 23,
+      "jobCenters": 82
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "boards": 13,
+      "jobCenters": 69
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "boards": 7,
+      "jobCenters": 18
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "boards": 5,
+      "jobCenters": 23
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "boards": 11,
+      "jobCenters": 72
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "boards": 15,
+      "jobCenters": 55
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "boards": 4,
+      "jobCenters": 11
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "boards": 14,
+      "jobCenters": 30
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "boards": 17,
+      "jobCenters": 24
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "boards": 17,
+      "jobCenters": 87
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "boards": 17,
+      "jobCenters": 54
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "boards": 5,
+      "jobCenters": 29
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "boards": 14,
+      "jobCenters": 37
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "boards": 1,
+      "jobCenters": 17
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "boards": 4,
+      "jobCenters": 11
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "boards": 3,
+      "jobCenters": 12
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "boards": 1,
+      "jobCenters": 12
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "boards": 18,
+      "jobCenters": 26
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "boards": 5,
+      "jobCenters": 25
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "boards": 34,
+      "jobCenters": 87
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "boards": 21,
+      "jobCenters": 87
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "boards": 1,
+      "jobCenters": 9
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "boards": 21,
+      "jobCenters": 86
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "boards": 5,
+      "jobCenters": 32
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "boards": 10,
+      "jobCenters": 38
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "boards": 23,
+      "jobCenters": 64
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "boards": 2,
+      "jobCenters": 3
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "boards": 13,
+      "jobCenters": 42
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "boards": 1,
+      "jobCenters": 10
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "boards": 10,
+      "jobCenters": 65
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "boards": 28,
+      "jobCenters": 169
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "boards": 1,
+      "jobCenters": 30
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "boards": 1,
+      "jobCenters": 12
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "boards": 15,
+      "jobCenters": 50
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "boards": 13,
+      "jobCenters": 39
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "boards": 8,
+      "jobCenters": 18
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "boards": 12,
+      "jobCenters": 34
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "boards": 1,
+      "jobCenters": 18
+    }
+  ]
+}

@@ -1,0 +1,1287 @@
+{
+  "reviewedAt": "2026-10-24",
+  "coverage": "50 states and Washington, D.C.",
+  "method": "Curated employers with state presence supported by official company sources; no employer-size ranking or partnership agreement is implied.",
+  "records": [
+    {
+      "id": "regions-state",
+      "name": "Regions Financial Corporation",
+      "anchorState": "AL",
+      "sector": "Financial services",
+      "websiteUrl": "https://www.regions.com/",
+      "contactUrl": "https://www.regions.com/",
+      "phone": null,
+      "sourceUrl": "https://ir.regions.com/company/investor-faqs/default.aspx",
+      "sourceTitle": "Regions Financial Corporation — official location / organization source",
+      "locations": {
+        "AL": {
+          "city": "Birmingham",
+          "evidence": "The official source identifies Regions Financial Corporation in Birmingham, AL.",
+          "sourceUrl": "https://ir.regions.com/company/investor-faqs/default.aspx",
+          "sourceTitle": "Regions Financial Corporation — state presence"
+        }
+      }
+    },
+    {
+      "id": "gci-state",
+      "name": "GCI",
+      "anchorState": "AK",
+      "sector": "Telecommunications",
+      "websiteUrl": "https://www.gci.com/",
+      "contactUrl": "https://www.gci.com/business/support/small-business-contact",
+      "phone": "907-265-5600",
+      "sourceUrl": "https://www.gci.com/business/support/small-business-contact",
+      "sourceTitle": "GCI — official location / organization source",
+      "locations": {
+        "AK": {
+          "city": "Anchorage",
+          "evidence": "The official source identifies GCI in Anchorage, AK.",
+          "sourceUrl": "https://www.gci.com/business/support/small-business-contact",
+          "sourceTitle": "GCI — state presence"
+        }
+      }
+    },
+    {
+      "id": "banner-health-state",
+      "name": "Banner Health",
+      "anchorState": "AZ",
+      "sector": "Healthcare",
+      "websiteUrl": "https://www.bannerhealth.com/",
+      "contactUrl": "https://www.bannerhealth.com/",
+      "phone": null,
+      "sourceUrl": "https://www.bannerhealth.com/newsroom/press-releases/banner-relocates-corporate-office",
+      "sourceTitle": "Banner Health — official location / organization source",
+      "locations": {
+        "AZ": {
+          "city": "Phoenix",
+          "evidence": "The official source identifies Banner Health in Phoenix, AZ.",
+          "sourceUrl": "https://www.bannerhealth.com/newsroom/press-releases/banner-relocates-corporate-office",
+          "sourceTitle": "Banner Health — state presence"
+        },
+        "CA": {
+          "city": "California operations",
+          "evidence": "Banner Health’s official announcement lists operations in Arizona, California, Colorado, Nebraska, Nevada and Wyoming. Confirm the specific local facility before outreach.",
+          "sourceUrl": "https://www.bannerhealth.com/newsroom/press-releases/banner-relocates-corporate-office",
+          "sourceTitle": "Banner Health — official operating locations"
+        },
+        "CO": {
+          "city": "Colorado operations",
+          "evidence": "Banner Health’s official announcement lists operations in Arizona, California, Colorado, Nebraska, Nevada and Wyoming. Confirm the specific local facility before outreach.",
+          "sourceUrl": "https://www.bannerhealth.com/newsroom/press-releases/banner-relocates-corporate-office",
+          "sourceTitle": "Banner Health — official operating locations"
+        },
+        "NE": {
+          "city": "Nebraska operations",
+          "evidence": "Banner Health’s official announcement lists operations in Arizona, California, Colorado, Nebraska, Nevada and Wyoming. Confirm the specific local facility before outreach.",
+          "sourceUrl": "https://www.bannerhealth.com/newsroom/press-releases/banner-relocates-corporate-office",
+          "sourceTitle": "Banner Health — official operating locations"
+        },
+        "NV": {
+          "city": "Nevada operations",
+          "evidence": "Banner Health’s official announcement lists operations in Arizona, California, Colorado, Nebraska, Nevada and Wyoming. Confirm the specific local facility before outreach.",
+          "sourceUrl": "https://www.bannerhealth.com/newsroom/press-releases/banner-relocates-corporate-office",
+          "sourceTitle": "Banner Health — official operating locations"
+        },
+        "WY": {
+          "city": "Wyoming operations",
+          "evidence": "Banner Health’s official announcement lists operations in Arizona, California, Colorado, Nebraska, Nevada and Wyoming. Confirm the specific local facility before outreach.",
+          "sourceUrl": "https://www.bannerhealth.com/newsroom/press-releases/banner-relocates-corporate-office",
+          "sourceTitle": "Banner Health — official operating locations"
+        }
+      }
+    },
+    {
+      "id": "tyson-foods-state",
+      "name": "Tyson Foods",
+      "anchorState": "AR",
+      "sector": "Food production",
+      "websiteUrl": "https://www.tysonfoods.com/",
+      "contactUrl": "https://www.tysonfoods.com/Contact-Us",
+      "phone": "479-290-4000",
+      "sourceUrl": "https://www.tysonfoods.com/Contact-Us",
+      "sourceTitle": "Tyson Foods — official location / organization source",
+      "locations": {
+        "AR": {
+          "city": "Springdale",
+          "evidence": "The official source identifies Tyson Foods in Springdale, AR.",
+          "sourceUrl": "https://www.tysonfoods.com/Contact-Us",
+          "sourceTitle": "Tyson Foods — state presence"
+        }
+      }
+    },
+    {
+      "id": "kaiser-permanente-state",
+      "name": "Kaiser Permanente",
+      "anchorState": "CA",
+      "sector": "Healthcare",
+      "websiteUrl": "https://about.kaiserpermanente.org/",
+      "contactUrl": "https://about.kaiserpermanente.org/",
+      "phone": null,
+      "sourceUrl": "https://about.kaiserpermanente.org/who-we-are/fast-facts",
+      "sourceTitle": "Kaiser Permanente — official location / organization source",
+      "locations": {
+        "CA": {
+          "city": "Oakland",
+          "evidence": "The official source identifies Kaiser Permanente in Oakland, CA.",
+          "sourceUrl": "https://about.kaiserpermanente.org/who-we-are/fast-facts",
+          "sourceTitle": "Kaiser Permanente — state presence"
+        }
+      }
+    },
+    {
+      "id": "uchealth-state",
+      "name": "UCHealth",
+      "anchorState": "CO",
+      "sector": "Healthcare",
+      "websiteUrl": "https://www.uchealth.org/",
+      "contactUrl": "https://www.uchealth.org/",
+      "phone": null,
+      "sourceUrl": "https://www.uchealth.org/locations/uchealth-university-of-colorado-hospital-uch/",
+      "sourceTitle": "UCHealth — official location / organization source",
+      "locations": {
+        "CO": {
+          "city": "Aurora",
+          "evidence": "The official source identifies UCHealth in Aurora, CO.",
+          "sourceUrl": "https://www.uchealth.org/locations/uchealth-university-of-colorado-hospital-uch/",
+          "sourceTitle": "UCHealth — state presence"
+        }
+      }
+    },
+    {
+      "id": "the-hartford-state",
+      "name": "The Hartford",
+      "anchorState": "CT",
+      "sector": "Insurance",
+      "websiteUrl": "https://www.thehartford.com/",
+      "contactUrl": "https://www.thehartford.com/",
+      "phone": null,
+      "sourceUrl": "https://ir.thehartford.com/news/news-details/2026/The-Hartford-Reports-First-Quarter-2026-Financial-Results/default.aspx",
+      "sourceTitle": "The Hartford — official location / organization source",
+      "locations": {
+        "CT": {
+          "city": "Hartford",
+          "evidence": "The official source identifies The Hartford in Hartford, CT.",
+          "sourceUrl": "https://ir.thehartford.com/news/news-details/2026/The-Hartford-Reports-First-Quarter-2026-Financial-Results/default.aspx",
+          "sourceTitle": "The Hartford — state presence"
+        }
+      }
+    },
+    {
+      "id": "christianacare-state",
+      "name": "ChristianaCare",
+      "anchorState": "DE",
+      "sector": "Healthcare",
+      "websiteUrl": "https://christianacare.org/",
+      "contactUrl": "https://christianacare.org/",
+      "phone": null,
+      "sourceUrl": "https://christianacare.org/us/en/about-us/who-we-are",
+      "sourceTitle": "ChristianaCare — official location / organization source",
+      "locations": {
+        "DE": {
+          "city": "Wilmington",
+          "evidence": "The official source identifies ChristianaCare in Wilmington, DE.",
+          "sourceUrl": "https://christianacare.org/us/en/about-us/who-we-are",
+          "sourceTitle": "ChristianaCare — state presence"
+        }
+      }
+    },
+    {
+      "id": "medstar-whc-state",
+      "name": "MedStar Washington Hospital Center",
+      "anchorState": "DC",
+      "sector": "Healthcare",
+      "websiteUrl": "https://www.medstarhealth.org/",
+      "contactUrl": "https://www.medstarhealth.org/",
+      "phone": null,
+      "sourceUrl": "https://www.medstarhealth.org/locations/medstar-washington-hospital-center/about-our-hospital",
+      "sourceTitle": "MedStar Washington Hospital Center — official location / organization source",
+      "locations": {
+        "DC": {
+          "city": "Washington",
+          "evidence": "The official source identifies MedStar Washington Hospital Center in Washington, DC.",
+          "sourceUrl": "https://www.medstarhealth.org/locations/medstar-washington-hospital-center/about-our-hospital",
+          "sourceTitle": "MedStar Washington Hospital Center — state presence"
+        }
+      }
+    },
+    {
+      "id": "publix-state",
+      "name": "Publix Super Markets",
+      "anchorState": "FL",
+      "sector": "Retail and groceries",
+      "websiteUrl": "https://www.publix.com/",
+      "contactUrl": "https://www.publix.com/locations/9997-publix-corporate-office",
+      "phone": "863-688-1188",
+      "sourceUrl": "https://www.publix.com/locations/9997-publix-corporate-office",
+      "sourceTitle": "Publix Super Markets — official location / organization source",
+      "locations": {
+        "FL": {
+          "city": "Lakeland",
+          "evidence": "The official source identifies Publix Super Markets in Lakeland, FL.",
+          "sourceUrl": "https://www.publix.com/locations/9997-publix-corporate-office",
+          "sourceTitle": "Publix Super Markets — state presence"
+        }
+      }
+    },
+    {
+      "id": "home-depot-state",
+      "name": "The Home Depot",
+      "anchorState": "GA",
+      "sector": "Retail",
+      "websiteUrl": "https://corporate.homedepot.com/",
+      "contactUrl": "https://ir.homedepot.com/investor-resources/contact-investor-relations",
+      "phone": "770-433-8211",
+      "sourceUrl": "https://ir.homedepot.com/investor-resources/contact-investor-relations",
+      "sourceTitle": "The Home Depot — official location / organization source",
+      "locations": {
+        "GA": {
+          "city": "Atlanta",
+          "evidence": "The official source identifies The Home Depot in Atlanta, GA.",
+          "sourceUrl": "https://ir.homedepot.com/investor-resources/contact-investor-relations",
+          "sourceTitle": "The Home Depot — state presence"
+        }
+      }
+    },
+    {
+      "id": "hawaiian-electric-state",
+      "name": "Hawaiian Electric",
+      "anchorState": "HI",
+      "sector": "Utilities",
+      "websiteUrl": "https://www.hawaiianelectric.com/",
+      "contactUrl": "https://www.hawaiianelectric.com/",
+      "phone": null,
+      "sourceUrl": "https://www.hawaiianelectric.com/customer-service/oahu-directory",
+      "sourceTitle": "Hawaiian Electric — official location / organization source",
+      "locations": {
+        "HI": {
+          "city": "Honolulu / Oahu",
+          "evidence": "The official source identifies Hawaiian Electric in Honolulu / Oahu, HI.",
+          "sourceUrl": "https://www.hawaiianelectric.com/customer-service/oahu-directory",
+          "sourceTitle": "Hawaiian Electric — state presence"
+        }
+      },
+      "contact": {
+        "firstContact": "Human Resources Service Center",
+        "role": "Public HR service center; request the appropriate employee-benefits or community-partnership owner",
+        "phone": "808-543-4848",
+        "email": "HRServiceCenter@hawaiianelectric.com",
+        "sourceUrl": "https://www.hawaiianelectric.com/customer-service/oahu-directory",
+        "sourceTitle": "Hawaiian Electric — Oahu employment directory",
+        "evidence": "The Employment section lists the HR Service Center email and phone.",
+        "scope": "Public employment inquiry route, not a confirmed partnership or employee-benefits program decision maker."
+      }
+    },
+    {
+      "id": "micron-state",
+      "name": "Micron Technology",
+      "anchorState": "ID",
+      "sector": "Technology and manufacturing",
+      "websiteUrl": "https://www.micron.com/",
+      "contactUrl": "https://www.micron.com/about/locations",
+      "phone": "208-368-4000",
+      "sourceUrl": "https://www.micron.com/about/locations",
+      "sourceTitle": "Micron Technology — official location / organization source",
+      "locations": {
+        "ID": {
+          "city": "Boise",
+          "evidence": "The official source identifies Micron Technology in Boise, ID.",
+          "sourceUrl": "https://www.micron.com/about/locations",
+          "sourceTitle": "Micron Technology — state presence"
+        },
+        "TX": {
+          "city": "Austin / Richardson",
+          "evidence": "Micron’s official locations directory lists an office in this selected state. Confirm the local HR or community-relations owner.",
+          "sourceUrl": "https://www.micron.com/about/locations",
+          "sourceTitle": "Micron Technology — official operating locations",
+          "phone": "512-493-3631"
+        },
+        "CA": {
+          "city": "Folsom / San Jose",
+          "evidence": "Micron’s official locations directory lists an office in this selected state. Confirm the local HR or community-relations owner.",
+          "sourceUrl": "https://www.micron.com/about/locations",
+          "sourceTitle": "Micron Technology — official operating locations",
+          "phone": "916-458-3000"
+        },
+        "CO": {
+          "city": "Longmont",
+          "evidence": "Micron’s official locations directory lists an office in this selected state. Confirm the local HR or community-relations owner.",
+          "sourceUrl": "https://www.micron.com/about/locations",
+          "sourceTitle": "Micron Technology — official operating locations",
+          "phone": "720-494-5000"
+        },
+        "VA": {
+          "city": "Manassas",
+          "evidence": "Micron’s official locations directory lists an office in this selected state. Confirm the local HR or community-relations owner.",
+          "sourceUrl": "https://www.micron.com/about/locations",
+          "sourceTitle": "Micron Technology — official operating locations",
+          "phone": "703-396-1000"
+        },
+        "MN": {
+          "city": "Minneapolis",
+          "evidence": "Micron’s official locations directory lists an office in this selected state. Confirm the local HR or community-relations owner.",
+          "sourceUrl": "https://www.micron.com/about/locations",
+          "sourceTitle": "Micron Technology — official operating locations",
+          "phone": "612-884-2700"
+        },
+        "NY": {
+          "city": "Syracuse",
+          "evidence": "Micron’s official locations directory lists an office in this selected state. Confirm the local HR or community-relations owner.",
+          "sourceUrl": "https://www.micron.com/about/locations",
+          "sourceTitle": "Micron Technology — official operating locations"
+        }
+      }
+    },
+    {
+      "id": "state-farm-state",
+      "name": "State Farm",
+      "anchorState": "IL",
+      "sector": "Insurance",
+      "websiteUrl": "https://www.statefarm.com/",
+      "contactUrl": "https://www.statefarm.com/contact-us",
+      "phone": null,
+      "sourceUrl": "https://www.statefarm.com/contact-us",
+      "sourceTitle": "State Farm — official location / organization source",
+      "locations": {
+        "IL": {
+          "city": "Bloomington",
+          "evidence": "The official source identifies State Farm in Bloomington, IL.",
+          "sourceUrl": "https://www.statefarm.com/contact-us",
+          "sourceTitle": "State Farm — state presence"
+        }
+      }
+    },
+    {
+      "id": "lilly-state",
+      "name": "Eli Lilly and Company",
+      "anchorState": "IN",
+      "sector": "Life sciences",
+      "websiteUrl": "https://www.lilly.com/",
+      "contactUrl": "https://www.lilly.com/about/contact",
+      "phone": "317-276-2000",
+      "sourceUrl": "https://www.lilly.com/about/contact",
+      "sourceTitle": "Eli Lilly and Company — official location / organization source",
+      "locations": {
+        "IN": {
+          "city": "Indianapolis",
+          "evidence": "The official source identifies Eli Lilly and Company in Indianapolis, IN.",
+          "sourceUrl": "https://www.lilly.com/about/contact",
+          "sourceTitle": "Eli Lilly and Company — state presence"
+        }
+      }
+    },
+    {
+      "id": "principal-state",
+      "name": "Principal Financial Group",
+      "anchorState": "IA",
+      "sector": "Financial services",
+      "websiteUrl": "https://www.principal.com/",
+      "contactUrl": "https://www.principal.com/",
+      "phone": null,
+      "sourceUrl": "https://www.principal.com/about-us/our-company/worldwide-locations",
+      "sourceTitle": "Principal Financial Group — official location / organization source",
+      "locations": {
+        "IA": {
+          "city": "Des Moines",
+          "evidence": "The official source identifies Principal Financial Group in Des Moines, IA.",
+          "sourceUrl": "https://www.principal.com/about-us/our-company/worldwide-locations",
+          "sourceTitle": "Principal Financial Group — state presence"
+        }
+      }
+    },
+    {
+      "id": "black-veatch-state",
+      "name": "Black & Veatch",
+      "anchorState": "KS",
+      "sector": "Engineering",
+      "websiteUrl": "https://www.bv.com/",
+      "contactUrl": "https://www.bv.com/",
+      "phone": null,
+      "sourceUrl": "https://www.bv.com/en-US/about-us/kansas-city",
+      "sourceTitle": "Black & Veatch — official location / organization source",
+      "locations": {
+        "KS": {
+          "city": "Overland Park",
+          "evidence": "The official source identifies Black & Veatch in Overland Park, KS.",
+          "sourceUrl": "https://www.bv.com/en-US/about-us/kansas-city",
+          "sourceTitle": "Black & Veatch — state presence"
+        }
+      }
+    },
+    {
+      "id": "humana-state",
+      "name": "Humana",
+      "anchorState": "KY",
+      "sector": "Health insurance",
+      "websiteUrl": "https://www.humana.com/",
+      "contactUrl": "https://www.humana.com/",
+      "phone": "502-580-1000",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/49071/000004907126000052/hum-20260901.htm",
+      "sourceTitle": "Humana — September 2026 SEC filing, principal executive offices",
+      "locations": {
+        "KY": {
+          "city": "Louisville",
+          "evidence": "The official source identifies Humana in Louisville, KY.",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/49071/000004907126000052/hum-20260901.htm",
+          "sourceTitle": "Humana — September 2026 SEC filing, principal executive offices"
+        }
+      }
+    },
+    {
+      "id": "entergy-state",
+      "name": "Entergy",
+      "anchorState": "LA",
+      "sector": "Utilities",
+      "websiteUrl": "https://www.entergy.com/",
+      "contactUrl": "https://www.entergy.com/",
+      "phone": null,
+      "sourceUrl": "https://www.entergy.com/about",
+      "sourceTitle": "Entergy — official location / organization source",
+      "locations": {
+        "LA": {
+          "city": "New Orleans",
+          "evidence": "The official source identifies Entergy in New Orleans, LA.",
+          "sourceUrl": "https://www.entergy.com/about",
+          "sourceTitle": "Entergy — state presence"
+        },
+        "AR": {
+          "city": "Arkansas operations",
+          "evidence": "Entergy’s official company overview identifies utility operating companies in Arkansas, Louisiana, Mississippi and Texas. Confirm the local operating-company contact.",
+          "sourceUrl": "https://www.entergy.com/about",
+          "sourceTitle": "Entergy — official operating locations"
+        },
+        "MS": {
+          "city": "Mississippi operations",
+          "evidence": "Entergy’s official company overview identifies utility operating companies in Arkansas, Louisiana, Mississippi and Texas. Confirm the local operating-company contact.",
+          "sourceUrl": "https://www.entergy.com/about",
+          "sourceTitle": "Entergy — official operating locations"
+        },
+        "TX": {
+          "city": "Texas operations",
+          "evidence": "Entergy’s official company overview identifies utility operating companies in Arkansas, Louisiana, Mississippi and Texas. Confirm the local operating-company contact.",
+          "sourceUrl": "https://www.entergy.com/about",
+          "sourceTitle": "Entergy — official operating locations"
+        }
+      }
+    },
+    {
+      "id": "mainehealth-state",
+      "name": "MaineHealth",
+      "anchorState": "ME",
+      "sector": "Healthcare",
+      "websiteUrl": "https://www.mainehealth.org/",
+      "contactUrl": "https://www.mainehealth.org/",
+      "phone": null,
+      "sourceUrl": "https://www.mainehealth.org/locations/mainehealth-maine-medical-center/mainehealth-maine-medical-center-portland",
+      "sourceTitle": "MaineHealth — official location / organization source",
+      "locations": {
+        "ME": {
+          "city": "Portland",
+          "evidence": "The official source identifies MaineHealth in Portland, ME.",
+          "sourceUrl": "https://www.mainehealth.org/locations/mainehealth-maine-medical-center/mainehealth-maine-medical-center-portland",
+          "sourceTitle": "MaineHealth — state presence"
+        }
+      }
+    },
+    {
+      "id": "johns-hopkins-medicine-state",
+      "name": "Johns Hopkins Medicine",
+      "anchorState": "MD",
+      "sector": "Healthcare and research",
+      "websiteUrl": "https://www.hopkinsmedicine.org/",
+      "contactUrl": "https://www.hopkinsmedicine.org/",
+      "phone": null,
+      "sourceUrl": "https://www.hopkinsmedicine.org/about",
+      "sourceTitle": "Johns Hopkins Medicine — official location / organization source",
+      "locations": {
+        "MD": {
+          "city": "Baltimore",
+          "evidence": "The official source identifies Johns Hopkins Medicine in Baltimore, MD.",
+          "sourceUrl": "https://www.hopkinsmedicine.org/about",
+          "sourceTitle": "Johns Hopkins Medicine — state presence"
+        }
+      }
+    },
+    {
+      "id": "mass-general-brigham-state",
+      "name": "Mass General Brigham",
+      "anchorState": "MA",
+      "sector": "Healthcare",
+      "websiteUrl": "https://www.massgeneralbrigham.org/",
+      "contactUrl": "https://www.massgeneralbrigham.org/en/about/contact-us",
+      "phone": null,
+      "sourceUrl": "https://www.massgeneralbrigham.org/en/about/contact-us",
+      "sourceTitle": "Mass General Brigham — official location / organization source",
+      "locations": {
+        "MA": {
+          "city": "Somerville",
+          "evidence": "The official source identifies Mass General Brigham in Somerville, MA.",
+          "sourceUrl": "https://www.massgeneralbrigham.org/en/about/contact-us",
+          "sourceTitle": "Mass General Brigham — state presence"
+        }
+      }
+    },
+    {
+      "id": "general-motors-state",
+      "name": "General Motors",
+      "anchorState": "MI",
+      "sector": "Automotive manufacturing",
+      "websiteUrl": "https://www.gm.com/",
+      "contactUrl": "https://www.gm.com/",
+      "phone": null,
+      "sourceUrl": "https://www.gm.com/company/us-operations",
+      "sourceTitle": "General Motors — official location / organization source",
+      "locations": {
+        "MI": {
+          "city": "Detroit",
+          "evidence": "The official source identifies General Motors in Detroit, MI.",
+          "sourceUrl": "https://www.gm.com/company/us-operations",
+          "sourceTitle": "General Motors — state presence"
+        }
+      }
+    },
+    {
+      "id": "mayo-clinic-state",
+      "name": "Mayo Clinic",
+      "anchorState": "MN",
+      "sector": "Healthcare",
+      "websiteUrl": "https://www.mayoclinic.org/",
+      "contactUrl": "https://www.mayoclinic.org/about-mayo-clinic/contact",
+      "phone": "507-284-2511",
+      "sourceUrl": "https://www.mayoclinic.org/about-mayo-clinic/contact",
+      "sourceTitle": "Mayo Clinic — official location / organization source",
+      "locations": {
+        "MN": {
+          "city": "Rochester",
+          "evidence": "The official source identifies Mayo Clinic in Rochester, MN.",
+          "sourceUrl": "https://www.mayoclinic.org/about-mayo-clinic/contact",
+          "sourceTitle": "Mayo Clinic — state presence"
+        }
+      }
+    },
+    {
+      "id": "ingalls-state",
+      "name": "HII / Ingalls Shipbuilding",
+      "anchorState": "MS",
+      "sector": "Shipbuilding",
+      "websiteUrl": "https://www.hii.com/ingalls-shipbuilding",
+      "contactUrl": "https://www.hii.com/contact",
+      "phone": null,
+      "sourceUrl": "https://www.hii.com/ingalls-shipbuilding",
+      "sourceTitle": "HII — current Ingalls Shipbuilding division page",
+      "locations": {
+        "MS": {
+          "city": "Pascagoula",
+          "evidence": "HII’s current Ingalls Shipbuilding page identifies the division and its shipyard address in Pascagoula, Mississippi.",
+          "sourceUrl": "https://www.hii.com/ingalls-shipbuilding",
+          "sourceTitle": "HII — current Ingalls Shipbuilding division page"
+        }
+      }
+    },
+    {
+      "id": "bjc-state",
+      "name": "BJC HealthCare",
+      "anchorState": "MO",
+      "sector": "Healthcare",
+      "websiteUrl": "https://www.bjc.org/",
+      "contactUrl": "https://www.bjc.org/about/facts-and-figures/bjc-healthcare-main-offices",
+      "phone": "314-286-2000",
+      "sourceUrl": "https://www.bjc.org/about/facts-and-figures/bjc-healthcare-main-offices",
+      "sourceTitle": "BJC HealthCare — official location / organization source",
+      "locations": {
+        "MO": {
+          "city": "St. Louis",
+          "evidence": "The official source identifies BJC HealthCare in St. Louis, MO.",
+          "sourceUrl": "https://www.bjc.org/about/facts-and-figures/bjc-healthcare-main-offices",
+          "sourceTitle": "BJC HealthCare — state presence"
+        }
+      }
+    },
+    {
+      "id": "billings-clinic-state",
+      "name": "Billings Clinic",
+      "anchorState": "MT",
+      "sector": "Healthcare",
+      "websiteUrl": "https://www.billingsclinic.com/",
+      "contactUrl": "https://www.billingsclinic.com/care-at-billings-clinic/contact-billings-clinic/",
+      "phone": null,
+      "sourceUrl": "https://www.billingsclinic.com/about-us/",
+      "sourceTitle": "Billings Clinic — current official system overview",
+      "locations": {
+        "MT": {
+          "city": "Billings",
+          "evidence": "Billings Clinic’s current official overview describes Billings Clinic–Logan Health as a Montana-based health system. The official contact page lists the Billings, Montana office.",
+          "sourceUrl": "https://www.billingsclinic.com/about-us/",
+          "sourceTitle": "Billings Clinic — current official system overview"
+        }
+      },
+      "contact": {
+        "firstContact": "Careers / employment office — request an HR or benefits referral",
+        "role": "Published careers/employment office; employee benefits owner unconfirmed",
+        "phone": "406-238-2595",
+        "sourceUrl": "https://www.billingsclinic.com/care-at-billings-clinic/contact-billings-clinic/",
+        "sourceTitle": "Billings Clinic — general contact information",
+        "scope": "Careers/employment inquiries and internal referral only; this is not a confirmed community partnership or benefits contact.",
+        "evidence": "The official Contact Billings Clinic page lists 406-238-2595 under Careers/Employment."
+      }
+    },
+    {
+      "id": "union-pacific-state",
+      "name": "Union Pacific Railroad",
+      "anchorState": "NE",
+      "sector": "Transportation",
+      "websiteUrl": "https://www.up.com/",
+      "contactUrl": "https://www.up.com/aboutup/contact/contact_faq/contacting_up/",
+      "phone": null,
+      "sourceUrl": "https://www.up.com/aboutup/contact/contact_faq/contacting_up/",
+      "sourceTitle": "Union Pacific Railroad — official location / organization source",
+      "locations": {
+        "NE": {
+          "city": "Omaha",
+          "evidence": "The official source identifies Union Pacific Railroad in Omaha, NE.",
+          "sourceUrl": "https://www.up.com/aboutup/contact/contact_faq/contacting_up/",
+          "sourceTitle": "Union Pacific Railroad — state presence"
+        }
+      }
+    },
+    {
+      "id": "mgm-resorts-state",
+      "name": "MGM Resorts International",
+      "anchorState": "NV",
+      "sector": "Hospitality",
+      "websiteUrl": "https://www.mgmresorts.com/",
+      "contactUrl": "https://www.mgmresorts.com/en/company/contact-us.html",
+      "phone": null,
+      "sourceUrl": "https://www.mgmresorts.com/en/company/contact-us.html",
+      "sourceTitle": "MGM Resorts International — official location / organization source",
+      "locations": {
+        "NV": {
+          "city": "Las Vegas",
+          "evidence": "The official source identifies MGM Resorts International in Las Vegas, NV.",
+          "sourceUrl": "https://www.mgmresorts.com/en/company/contact-us.html",
+          "sourceTitle": "MGM Resorts International — state presence"
+        }
+      }
+    },
+    {
+      "id": "dartmouth-health-state",
+      "name": "Dartmouth Health / Dartmouth Hitchcock Medical Center",
+      "anchorState": "NH",
+      "sector": "Healthcare",
+      "websiteUrl": "https://www.dartmouth-hitchcock.org/",
+      "contactUrl": "https://www.dartmouth-hitchcock.org/",
+      "phone": null,
+      "sourceUrl": "https://www.dartmouth-hitchcock.org/locations-directions/dh-lebanon",
+      "sourceTitle": "Dartmouth Health / Dartmouth Hitchcock Medical Center — official location / organization source",
+      "locations": {
+        "NH": {
+          "city": "Lebanon",
+          "evidence": "The official source identifies Dartmouth Health / Dartmouth Hitchcock Medical Center in Lebanon, NH.",
+          "sourceUrl": "https://www.dartmouth-hitchcock.org/locations-directions/dh-lebanon",
+          "sourceTitle": "Dartmouth Health / Dartmouth Hitchcock Medical Center — state presence"
+        }
+      }
+    },
+    {
+      "id": "prudential-state",
+      "name": "Prudential Financial",
+      "anchorState": "NJ",
+      "sector": "Financial services",
+      "websiteUrl": "https://www.prudential.com/",
+      "contactUrl": "https://investor.prudential.com/financials/sec-filings/content/0001104659-26-035169/0001104659-26-035169.pdf",
+      "phone": "973-802-6000",
+      "sourceUrl": "https://investor.prudential.com/financials/sec-filings/content/0001104659-26-035169/0001104659-26-035169.pdf",
+      "sourceTitle": "Prudential Financial — official location / organization source",
+      "locations": {
+        "NJ": {
+          "city": "Newark",
+          "evidence": "The official source identifies Prudential Financial in Newark, NJ.",
+          "sourceUrl": "https://investor.prudential.com/financials/sec-filings/content/0001104659-26-035169/0001104659-26-035169.pdf",
+          "sourceTitle": "Prudential Financial — state presence"
+        }
+      }
+    },
+    {
+      "id": "sandia-state",
+      "name": "Sandia National Laboratories",
+      "anchorState": "NM",
+      "sector": "Research and technology",
+      "websiteUrl": "https://www.sandia.gov/",
+      "contactUrl": "https://www.sandia.gov/contact-us/",
+      "phone": "505-844-8066",
+      "sourceUrl": "https://www.sandia.gov/contact-us/",
+      "sourceTitle": "Sandia National Laboratories — official location / organization source",
+      "locations": {
+        "NM": {
+          "city": "Albuquerque",
+          "evidence": "The official source identifies Sandia National Laboratories in Albuquerque, NM.",
+          "sourceUrl": "https://www.sandia.gov/contact-us/",
+          "sourceTitle": "Sandia National Laboratories — state presence"
+        }
+      }
+    },
+    {
+      "id": "northwell-state",
+      "name": "Northwell Health",
+      "anchorState": "NY",
+      "sector": "Healthcare",
+      "websiteUrl": "https://www.northwell.edu/",
+      "contactUrl": "https://www.northwell.edu/",
+      "phone": null,
+      "sourceUrl": "https://jobs.northwell.edu/about_us/",
+      "sourceTitle": "Northwell Health — official location / organization source",
+      "locations": {
+        "NY": {
+          "city": "New York operations",
+          "evidence": "The official source identifies Northwell Health in New York operations, NY.",
+          "sourceUrl": "https://jobs.northwell.edu/about_us/",
+          "sourceTitle": "Northwell Health — state presence"
+        },
+        "CT": {
+          "city": "Connecticut operations",
+          "evidence": "Northwell’s official employer page identifies operations serving New York and Connecticut. Confirm the specific facility before outreach.",
+          "sourceUrl": "https://jobs.northwell.edu/about_us/",
+          "sourceTitle": "Northwell Health — official operating locations"
+        }
+      }
+    },
+    {
+      "id": "duke-energy-state",
+      "name": "Duke Energy",
+      "anchorState": "NC",
+      "sector": "Utilities",
+      "websiteUrl": "https://www.duke-energy.com/",
+      "contactUrl": "https://www.duke-energy.com/",
+      "phone": null,
+      "sourceUrl": "https://investors.duke-energy.com/overview/",
+      "sourceTitle": "Duke Energy — official location / organization source",
+      "locations": {
+        "NC": {
+          "city": "Charlotte",
+          "evidence": "The official source identifies Duke Energy in Charlotte, NC.",
+          "sourceUrl": "https://investors.duke-energy.com/overview/",
+          "sourceTitle": "Duke Energy — state presence"
+        }
+      }
+    },
+    {
+      "id": "bobcat-state",
+      "name": "Bobcat Company",
+      "anchorState": "ND",
+      "sector": "Manufacturing",
+      "websiteUrl": "https://www.bobcat.com/",
+      "contactUrl": "https://www.bobcat.com/na/en/company/locations",
+      "phone": "701-241-8700",
+      "sourceUrl": "https://www.bobcat.com/na/en/company/locations",
+      "sourceTitle": "Bobcat Company — official location / organization source",
+      "locations": {
+        "ND": {
+          "city": "West Fargo",
+          "evidence": "The official source identifies Bobcat Company in West Fargo, ND.",
+          "sourceUrl": "https://www.bobcat.com/na/en/company/locations",
+          "sourceTitle": "Bobcat Company — state presence"
+        },
+        "MN": {
+          "city": "Minnesota operations",
+          "evidence": "Bobcat’s official company locations page identifies operations in this state. Confirm the facility and responsible employee-benefits owner.",
+          "sourceUrl": "https://www.bobcat.com/na/en/company/locations",
+          "sourceTitle": "Bobcat Company — official operating locations"
+        },
+        "CO": {
+          "city": "Aurora",
+          "evidence": "Bobcat’s official company locations page identifies operations in this state. Confirm the facility and responsible employee-benefits owner.",
+          "sourceUrl": "https://www.bobcat.com/na/en/company/locations",
+          "sourceTitle": "Bobcat Company — official operating locations"
+        },
+        "NC": {
+          "city": "North Carolina operations",
+          "evidence": "Bobcat’s official company locations page identifies operations in this state. Confirm the facility and responsible employee-benefits owner.",
+          "sourceUrl": "https://www.bobcat.com/na/en/company/locations",
+          "sourceTitle": "Bobcat Company — official operating locations"
+        },
+        "GA": {
+          "city": "Buford",
+          "evidence": "Bobcat’s official company locations page identifies operations in this state. Confirm the facility and responsible employee-benefits owner.",
+          "sourceUrl": "https://www.bobcat.com/na/en/company/locations",
+          "sourceTitle": "Bobcat Company — official operating locations"
+        },
+        "WI": {
+          "city": "Wisconsin operations",
+          "evidence": "Bobcat’s official company locations page identifies operations in this state. Confirm the facility and responsible employee-benefits owner.",
+          "sourceUrl": "https://www.bobcat.com/na/en/company/locations",
+          "sourceTitle": "Bobcat Company — official operating locations"
+        }
+      }
+    },
+    {
+      "id": "nationwide-state",
+      "name": "Nationwide",
+      "anchorState": "OH",
+      "sector": "Insurance and financial services",
+      "websiteUrl": "https://www.nationwide.com/",
+      "contactUrl": "https://www.nationwide.com/personal/contact/call-us/?tab=insurance",
+      "phone": "800-882-2822",
+      "sourceUrl": "https://www.nationwide.com/personal/contact/call-us/?tab=insurance",
+      "sourceTitle": "Nationwide — official location / organization source",
+      "locations": {
+        "OH": {
+          "city": "Columbus",
+          "evidence": "The official source identifies Nationwide in Columbus, OH.",
+          "sourceUrl": "https://www.nationwide.com/personal/contact/call-us/?tab=insurance",
+          "sourceTitle": "Nationwide — state presence"
+        }
+      }
+    },
+    {
+      "id": "oneok-state",
+      "name": "ONEOK",
+      "anchorState": "OK",
+      "sector": "Energy",
+      "websiteUrl": "https://www.oneok.com/",
+      "contactUrl": "https://www.oneok.com/about-us/contact",
+      "phone": "918-588-7000",
+      "sourceUrl": "https://www.oneok.com/about-us/contact",
+      "sourceTitle": "ONEOK — official location / organization source",
+      "locations": {
+        "OK": {
+          "city": "Tulsa",
+          "evidence": "The official source identifies ONEOK in Tulsa, OK.",
+          "sourceUrl": "https://www.oneok.com/about-us/contact",
+          "sourceTitle": "ONEOK — state presence"
+        }
+      }
+    },
+    {
+      "id": "columbia-sportswear-state",
+      "name": "Columbia Sportswear Company",
+      "anchorState": "OR",
+      "sector": "Apparel",
+      "websiteUrl": "https://www.columbia.com/",
+      "contactUrl": "https://www.columbia.com/",
+      "phone": null,
+      "sourceUrl": "https://investor.columbia.com/company-information/faq",
+      "sourceTitle": "Columbia Sportswear Company — official location / organization source",
+      "locations": {
+        "OR": {
+          "city": "Portland",
+          "evidence": "The official source identifies Columbia Sportswear Company in Portland, OR.",
+          "sourceUrl": "https://investor.columbia.com/company-information/faq",
+          "sourceTitle": "Columbia Sportswear Company — state presence"
+        }
+      }
+    },
+    {
+      "id": "comcast-state",
+      "name": "Comcast Corporation",
+      "anchorState": "PA",
+      "sector": "Telecommunications",
+      "websiteUrl": "https://corporate.comcast.com/",
+      "contactUrl": "https://corporate.comcast.com/contact-information",
+      "phone": null,
+      "sourceUrl": "https://corporate.comcast.com/contact-information",
+      "sourceTitle": "Comcast Corporation — official location / organization source",
+      "locations": {
+        "PA": {
+          "city": "Philadelphia",
+          "evidence": "The official source identifies Comcast Corporation in Philadelphia, PA.",
+          "sourceUrl": "https://corporate.comcast.com/contact-information",
+          "sourceTitle": "Comcast Corporation — state presence"
+        }
+      }
+    },
+    {
+      "id": "cvs-health-state",
+      "name": "CVS Health",
+      "anchorState": "RI",
+      "sector": "Healthcare and retail",
+      "websiteUrl": "https://www.cvshealth.com/",
+      "contactUrl": "https://www.cvshealth.com/contact.html",
+      "phone": "800-746-7287",
+      "sourceUrl": "https://www.cvshealth.com/contact.html",
+      "sourceTitle": "CVS Health — official location / organization source",
+      "locations": {
+        "RI": {
+          "city": "Woonsocket",
+          "evidence": "The official source identifies CVS Health in Woonsocket, RI.",
+          "sourceUrl": "https://www.cvshealth.com/contact.html",
+          "sourceTitle": "CVS Health — state presence"
+        }
+      }
+    },
+    {
+      "id": "michelin-state",
+      "name": "Michelin North America",
+      "anchorState": "SC",
+      "sector": "Manufacturing",
+      "websiteUrl": "https://www.michelinman.com/",
+      "contactUrl": "https://business.michelinman.com/contact-us",
+      "phone": null,
+      "sourceUrl": "https://business.michelinman.com/contact-us",
+      "sourceTitle": "Michelin North America — official location / organization source",
+      "locations": {
+        "SC": {
+          "city": "Greenville",
+          "evidence": "The official source identifies Michelin North America in Greenville, SC.",
+          "sourceUrl": "https://business.michelinman.com/contact-us",
+          "sourceTitle": "Michelin North America — state presence"
+        }
+      }
+    },
+    {
+      "id": "avera-state",
+      "name": "Avera Health",
+      "anchorState": "SD",
+      "sector": "Healthcare",
+      "websiteUrl": "https://www.avera.org/",
+      "contactUrl": "https://www.avera.org/",
+      "phone": null,
+      "sourceUrl": "https://locations.avera.org/sd/sioux-falls",
+      "sourceTitle": "Avera Health — official location / organization source",
+      "locations": {
+        "SD": {
+          "city": "Sioux Falls",
+          "evidence": "The official source identifies Avera Health in Sioux Falls, SD.",
+          "sourceUrl": "https://locations.avera.org/sd/sioux-falls",
+          "sourceTitle": "Avera Health — state presence"
+        }
+      }
+    },
+    {
+      "id": "fedex-state",
+      "name": "FedEx Corporation",
+      "anchorState": "TN",
+      "sector": "Transportation and logistics",
+      "websiteUrl": "https://www.fedex.com/",
+      "contactUrl": "https://www.fedex.com/",
+      "phone": null,
+      "sourceUrl": "https://www.fedex.com/en-us/about/company-structure.html",
+      "sourceTitle": "FedEx Corporation — official location / organization source",
+      "locations": {
+        "TN": {
+          "city": "Memphis",
+          "evidence": "The official source identifies FedEx Corporation in Memphis, TN.",
+          "sourceUrl": "https://www.fedex.com/en-us/about/company-structure.html",
+          "sourceTitle": "FedEx Corporation — state presence"
+        }
+      }
+    },
+    {
+      "id": "heb-state",
+      "name": "H-E-B",
+      "anchorState": "TX",
+      "sector": "Retail and groceries",
+      "websiteUrl": "https://www.heb.com/",
+      "contactUrl": "https://www.heb.com/static-page/heb-corporate-office-hq",
+      "phone": "210-938-8000",
+      "sourceUrl": "https://www.heb.com/static-page/heb-corporate-office-hq",
+      "sourceTitle": "H-E-B — official location / organization source",
+      "locations": {
+        "TX": {
+          "city": "San Antonio",
+          "evidence": "The official source identifies H-E-B in San Antonio, TX.",
+          "sourceUrl": "https://www.heb.com/static-page/heb-corporate-office-hq",
+          "sourceTitle": "H-E-B — state presence"
+        }
+      },
+      "contact": {
+        "firstContact": "San Antonio Public Affairs office",
+        "role": "Regional public affairs; request a handoff to the employee-benefits owner",
+        "phone": "210-938-8075",
+        "sourceUrl": "https://newsroom.heb.com/contact-us/",
+        "sourceTitle": "H-E-B — Public Affairs regional contacts",
+        "evidence": "The official Public Affairs regional list publishes the San Antonio office phone 210-938-8075.",
+        "scope": "San Antonio Public Affairs route; other Texas regions have separate public-affairs contacts on the same source page."
+      }
+    },
+    {
+      "id": "intermountain-state",
+      "name": "Intermountain Health",
+      "anchorState": "UT",
+      "sector": "Healthcare",
+      "websiteUrl": "https://intermountainhealthcare.org/",
+      "contactUrl": "https://intermountainhealthcare.org/about/contact",
+      "phone": "801-442-2000",
+      "sourceUrl": "https://intermountainhealthcare.org/about/contact",
+      "sourceTitle": "Intermountain Health — official location / organization source",
+      "locations": {
+        "UT": {
+          "city": "Salt Lake City",
+          "evidence": "The official source identifies Intermountain Health in Salt Lake City, UT.",
+          "sourceUrl": "https://intermountainhealthcare.org/about/contact",
+          "sourceTitle": "Intermountain Health — state presence"
+        },
+        "ID": {
+          "city": "Idaho operations",
+          "evidence": "Intermountain Health’s official contact page names this state among its service communities. A specific facility and local employer contact still need confirmation.",
+          "sourceUrl": "https://intermountainhealthcare.org/about/contact",
+          "sourceTitle": "Intermountain Health — official operating locations"
+        },
+        "NV": {
+          "city": "Nevada operations",
+          "evidence": "Intermountain Health’s official contact page names this state among its service communities. A specific facility and local employer contact still need confirmation.",
+          "sourceUrl": "https://intermountainhealthcare.org/about/contact",
+          "sourceTitle": "Intermountain Health — official operating locations"
+        },
+        "CO": {
+          "city": "Colorado operations",
+          "evidence": "Intermountain Health’s official contact page names this state among its service communities. A specific facility and local employer contact still need confirmation.",
+          "sourceUrl": "https://intermountainhealthcare.org/about/contact",
+          "sourceTitle": "Intermountain Health — official operating locations"
+        },
+        "MT": {
+          "city": "Montana operations",
+          "evidence": "Intermountain Health’s official contact page names this state among its service communities. A specific facility and local employer contact still need confirmation.",
+          "sourceUrl": "https://intermountainhealthcare.org/about/contact",
+          "sourceTitle": "Intermountain Health — official operating locations"
+        },
+        "WY": {
+          "city": "Wyoming operations",
+          "evidence": "Intermountain Health’s official contact page names this state among its service communities. A specific facility and local employer contact still need confirmation.",
+          "sourceUrl": "https://intermountainhealthcare.org/about/contact",
+          "sourceTitle": "Intermountain Health — official operating locations"
+        }
+      }
+    },
+    {
+      "id": "national-life-state",
+      "name": "National Life Group",
+      "anchorState": "VT",
+      "sector": "Financial services",
+      "websiteUrl": "https://www.nationallife.com/",
+      "contactUrl": "https://www.nationallife.com/Contact",
+      "phone": null,
+      "sourceUrl": "https://www.nationallife.com/Contact",
+      "sourceTitle": "National Life Group — official location / organization source",
+      "locations": {
+        "VT": {
+          "city": "Montpelier",
+          "evidence": "The official source identifies National Life Group in Montpelier, VT.",
+          "sourceUrl": "https://www.nationallife.com/Contact",
+          "sourceTitle": "National Life Group — state presence"
+        }
+      },
+      "contact": {
+        "firstContact": "National Life Group Foundation — giving and sponsorship inquiries",
+        "role": "Giving and sponsorship team; request an appropriate community-relations and HR handoff",
+        "email": "giving@nationallife.com",
+        "sourceUrl": "https://www.nationallife.com/Contact",
+        "sourceTitle": "National Life Group — charitable giving and sponsorship contact",
+        "evidence": "The official contact page publishes giving@nationallife.com for questions about charitable giving and sponsorship.",
+        "scope": "Foundation giving questions only; this is not a direct employee-benefits inbox or an approved grant application."
+      }
+    },
+    {
+      "id": "capital-one-state",
+      "name": "Capital One",
+      "anchorState": "VA",
+      "sector": "Financial services",
+      "websiteUrl": "https://www.capitalone.com/",
+      "contactUrl": "https://www.capitalone.com/",
+      "phone": null,
+      "sourceUrl": "https://www.capitalone.com/about/corporate-information/corporate-offices/",
+      "sourceTitle": "Capital One — official location / organization source",
+      "locations": {
+        "VA": {
+          "city": "McLean",
+          "evidence": "The official source identifies Capital One in McLean, VA.",
+          "sourceUrl": "https://www.capitalone.com/about/corporate-information/corporate-offices/",
+          "sourceTitle": "Capital One — state presence"
+        },
+        "NY": {
+          "city": "New York City",
+          "evidence": "Capital One’s official corporate-office directory lists an office in this selected state. This does not establish a local partnership or employee-program agreement.",
+          "sourceUrl": "https://www.capitalone.com/about/corporate-information/corporate-offices/",
+          "sourceTitle": "Capital One — official operating locations"
+        },
+        "TX": {
+          "city": "Plano",
+          "evidence": "Capital One’s official corporate-office directory lists an office in this selected state. This does not establish a local partnership or employee-program agreement.",
+          "sourceUrl": "https://www.capitalone.com/about/corporate-information/corporate-offices/",
+          "sourceTitle": "Capital One — official operating locations"
+        },
+        "DE": {
+          "city": "Wilmington",
+          "evidence": "Capital One’s official corporate-office directory lists an office in this selected state. This does not establish a local partnership or employee-program agreement.",
+          "sourceUrl": "https://www.capitalone.com/about/corporate-information/corporate-offices/",
+          "sourceTitle": "Capital One — official operating locations"
+        },
+        "IL": {
+          "city": "Chicago",
+          "evidence": "Capital One’s official corporate-office directory lists an office in this selected state. This does not establish a local partnership or employee-program agreement.",
+          "sourceUrl": "https://www.capitalone.com/about/corporate-information/corporate-offices/",
+          "sourceTitle": "Capital One — official operating locations"
+        },
+        "CA": {
+          "city": "San Francisco",
+          "evidence": "Capital One’s official corporate-office directory lists an office in this selected state. This does not establish a local partnership or employee-program agreement.",
+          "sourceUrl": "https://www.capitalone.com/about/corporate-information/corporate-offices/",
+          "sourceTitle": "Capital One — official operating locations"
+        }
+      }
+    },
+    {
+      "id": "amazon-state",
+      "name": "Amazon",
+      "anchorState": "WA",
+      "sector": "Technology and logistics",
+      "websiteUrl": "https://www.aboutamazon.com/",
+      "contactUrl": "https://www.aboutamazon.com/",
+      "phone": null,
+      "sourceUrl": "https://www.aboutamazon.com/workplace/corporate-offices",
+      "sourceTitle": "Amazon — official location / organization source",
+      "locations": {
+        "WA": {
+          "city": "Seattle / Puget Sound",
+          "evidence": "The official source identifies Amazon in Seattle / Puget Sound, WA.",
+          "sourceUrl": "https://www.aboutamazon.com/workplace/corporate-offices",
+          "sourceTitle": "Amazon — state presence"
+        },
+        "VA": {
+          "city": "Arlington",
+          "evidence": "Amazon’s official corporate-campus page identifies its second headquarters in Arlington, Virginia.",
+          "sourceUrl": "https://www.aboutamazon.com/workplace/corporate-offices",
+          "sourceTitle": "Amazon — official operating locations"
+        }
+      }
+    },
+    {
+      "id": "wvu-medicine-state",
+      "name": "WVU Medicine",
+      "anchorState": "WV",
+      "sector": "Healthcare",
+      "websiteUrl": "https://wvumedicine.org/",
+      "contactUrl": "https://wvumedicine.org/about-us/contact-us/",
+      "phone": null,
+      "sourceUrl": "https://wvumedicine.org/about-us/contact-us/",
+      "sourceTitle": "WVU Medicine — official location / organization source",
+      "locations": {
+        "WV": {
+          "city": "Morgantown",
+          "evidence": "The official source identifies WVU Medicine in Morgantown, WV.",
+          "sourceUrl": "https://wvumedicine.org/about-us/contact-us/",
+          "sourceTitle": "WVU Medicine — state presence"
+        }
+      }
+    },
+    {
+      "id": "northwestern-mutual-state",
+      "name": "Northwestern Mutual",
+      "anchorState": "WI",
+      "sector": "Financial services",
+      "websiteUrl": "https://www.northwesternmutual.com/",
+      "contactUrl": "https://www.northwesternmutual.com/",
+      "phone": "414-271-1444",
+      "sourceUrl": "https://careers.northwesternmutual.com/downtown-milwaukee-campus/",
+      "sourceTitle": "Northwestern Mutual — official downtown Milwaukee campus",
+      "locations": {
+        "WI": {
+          "city": "Milwaukee",
+          "evidence": "Northwestern Mutual’s official campus page lists 720 East Wisconsin Avenue, Milwaukee, WI 53202, and the published office number 414-271-1444. The recruitment email on that page is not treated as a partnership contact.",
+          "sourceUrl": "https://careers.northwesternmutual.com/downtown-milwaukee-campus/",
+          "sourceTitle": "Northwestern Mutual — official downtown Milwaukee campus"
+        }
+      }
+    },
+    {
+      "id": "bcbs-wyoming-state",
+      "name": "Blue Cross Blue Shield of Wyoming",
+      "anchorState": "WY",
+      "sector": "Health insurance",
+      "websiteUrl": "https://www.bcbswy.com/",
+      "contactUrl": "https://www.bcbswy.com/company_info/contact-us/office-locations/",
+      "phone": "307-634-1393",
+      "sourceUrl": "https://www.bcbswy.com/company_info/contact-us/office-locations/",
+      "sourceTitle": "Blue Cross Blue Shield of Wyoming — official location / organization source",
+      "locations": {
+        "WY": {
+          "city": "Cheyenne",
+          "evidence": "The official source identifies Blue Cross Blue Shield of Wyoming in Cheyenne, WY.",
+          "sourceUrl": "https://www.bcbswy.com/company_info/contact-us/office-locations/",
+          "sourceTitle": "Blue Cross Blue Shield of Wyoming — state presence"
+        }
+      }
+    },
+    {
+      "id": "ochsner-state",
+      "name": "Ochsner Health",
+      "anchorState": "LA",
+      "sector": "Healthcare",
+      "websiteUrl": "https://www.ochsner.org/",
+      "contactUrl": "https://www.ochsner.org/about-ochsner/contact-us/",
+      "phone": null,
+      "sourceUrl": "https://www.ochsner.org/about-ochsner/contact-us/",
+      "sourceTitle": "Ochsner Health — official location / organization source",
+      "locations": {
+        "LA": {
+          "city": "New Orleans",
+          "evidence": "The official source identifies Ochsner Health in New Orleans, LA.",
+          "sourceUrl": "https://www.ochsner.org/about-ochsner/contact-us/",
+          "sourceTitle": "Ochsner Health — state presence"
+        }
+      }
+    },
+    {
+      "id": "marriott-state",
+      "name": "Marriott International",
+      "anchorState": "MD",
+      "sector": "Hospitality",
+      "websiteUrl": "https://www.marriott.com/",
+      "contactUrl": "https://www.marriott.com/",
+      "phone": null,
+      "sourceUrl": "https://www.marriott.com/en-gb/about/imprint.mi",
+      "sourceTitle": "Marriott International — official location / organization source",
+      "locations": {
+        "MD": {
+          "city": "Bethesda",
+          "evidence": "The official source identifies Marriott International in Bethesda, MD.",
+          "sourceUrl": "https://www.marriott.com/en-gb/about/imprint.mi",
+          "sourceTitle": "Marriott International — state presence"
+        }
+      }
+    },
+    {
+      "id": "rwjbh-state",
+      "name": "RWJBarnabas Health",
+      "anchorState": "NJ",
+      "sector": "Healthcare",
+      "websiteUrl": "https://www.rwjbh.org/",
+      "contactUrl": "https://www.rwjbh.org/",
+      "phone": null,
+      "sourceUrl": "https://www.rwjbh.org/documents/financial%20reporting/2023-RWJ-BARNABAS-HEALTH-INC-IRS-FORM-990-SUBORDINATES.pdf",
+      "sourceTitle": "RWJBarnabas Health — official location / organization source",
+      "locations": {
+        "NJ": {
+          "city": "West Orange",
+          "evidence": "The official source identifies RWJBarnabas Health in West Orange, NJ.",
+          "sourceUrl": "https://www.rwjbh.org/documents/financial%20reporting/2023-RWJ-BARNABAS-HEALTH-INC-IRS-FORM-990-SUBORDINATES.pdf",
+          "sourceTitle": "RWJBarnabas Health — state presence"
+        }
+      }
+    },
+    {
+      "id": "verizon-state",
+      "name": "Verizon",
+      "anchorState": "NY",
+      "sector": "Telecommunications",
+      "websiteUrl": "https://www.verizon.com/",
+      "contactUrl": "https://www.verizon.com/about/our-company/verizon-corporate-headquarters",
+      "phone": "212-395-1000",
+      "sourceUrl": "https://www.verizon.com/about/our-company/verizon-corporate-headquarters",
+      "sourceTitle": "Verizon — official location / organization source",
+      "locations": {
+        "NY": {
+          "city": "New York City",
+          "evidence": "The official source identifies Verizon in New York City, NY.",
+          "sourceUrl": "https://www.verizon.com/about/our-company/verizon-corporate-headquarters",
+          "sourceTitle": "Verizon — state presence"
+        },
+        "NJ": {
+          "city": "Basking Ridge",
+          "evidence": "Verizon’s official headquarters page identifies its operational headquarters and corporate functions in Basking Ridge, New Jersey.",
+          "sourceUrl": "https://www.verizon.com/about/our-company/verizon-corporate-headquarters",
+          "sourceTitle": "Verizon — official operating locations",
+          "phone": "908-559-2001"
+        }
+      }
+    }
+  ]
+}

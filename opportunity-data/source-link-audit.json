@@ -1,0 +1,174 @@
+{
+  "checkedAt": "2026-10-24T10:03:00.641Z",
+  "scope": "Employer official websites, state-presence evidence and contact routes, plus cited publication URLs for all 620 reviewed contact records. The 101,183 individual school websites were not each fetched.",
+  "method": "Automated HTTPS GET with redirect following, HTTP status and page-title checks. Successful access does not validate every page claim or test inbox delivery or phone response. Access-block responses are not treated as proof that a page or contact is invalid.",
+  "summary": {
+    "urls": 766,
+    "respondedSuccessfully": 746,
+    "accessBlocked": 19,
+    "serverErrors": 1,
+    "notFound": 0
+  },
+  "needsReview": [
+    {
+      "url": "https://careers.northwesternmutual.com/downtown-milwaukee-campus/",
+      "status": 403,
+      "title": "Just a moment...",
+      "organizations": [
+        "Northwestern Mutual"
+      ]
+    },
+    {
+      "url": "https://greenlee.az.gov/team/bryan-boling/",
+      "status": 500,
+      "title": "Bryan Boling &#8211; Greenlee County, Arizona",
+      "organizations": [
+        "Eagle Elementary geography — Greenlee County School Superintendent"
+      ]
+    },
+    {
+      "url": "https://investor.costco.com/resources/investor-contacts/default.aspx",
+      "status": 403,
+      "title": "Just a moment...",
+      "organizations": [
+        "Costco Wholesale"
+      ]
+    },
+    {
+      "url": "https://investors.duke-energy.com/overview/",
+      "status": 403,
+      "title": "Just a moment...",
+      "organizations": [
+        "Duke Energy"
+      ]
+    },
+    {
+      "url": "https://ir.regions.com/company/investor-faqs/default.aspx",
+      "status": 403,
+      "title": "Just a moment...",
+      "organizations": [
+        "Regions Financial Corporation"
+      ]
+    },
+    {
+      "url": "https://ir.thehartford.com/news/news-details/2026/The-Hartford-Reports-First-Quarter-2026-Financial-Results/default.aspx",
+      "status": 403,
+      "title": "Just a moment...",
+      "organizations": [
+        "The Hartford"
+      ]
+    },
+    {
+      "url": "https://www.bannerhealth.com/",
+      "status": 403,
+      "title": "Attention Required! | Cloudflare",
+      "organizations": [
+        "Banner Health"
+      ]
+    },
+    {
+      "url": "https://www.bannerhealth.com/newsroom/press-releases/banner-relocates-corporate-office",
+      "status": 403,
+      "title": "Attention Required! | Cloudflare",
+      "organizations": [
+        "Banner Health"
+      ]
+    },
+    {
+      "url": "https://www.columbia.com/",
+      "status": 403,
+      "title": "Attention Required! | Cloudflare",
+      "organizations": [
+        "Columbia Sportswear Company"
+      ]
+    },
+    {
+      "url": "https://www.hopkinsmedicine.org/",
+      "status": 403,
+      "title": "Attention Required! | Cloudflare",
+      "organizations": [
+        "Johns Hopkins Medicine"
+      ]
+    },
+    {
+      "url": "https://www.hopkinsmedicine.org/about",
+      "status": 403,
+      "title": "Attention Required! | Cloudflare",
+      "organizations": [
+        "Johns Hopkins Medicine"
+      ]
+    },
+    {
+      "url": "https://www.jeffparish.gov/541/Workforce-Development-Board",
+      "status": 403,
+      "title": "Attention Required! | Cloudflare",
+      "organizations": [
+        "Jefferson Parish Workforce Development Board"
+      ]
+    },
+    {
+      "url": "https://www.lilly.com/",
+      "status": 403,
+      "title": "Just a moment...",
+      "organizations": [
+        "Eli Lilly and Company"
+      ]
+    },
+    {
+      "url": "https://www.lilly.com/about/contact",
+      "status": 403,
+      "title": "Just a moment...",
+      "organizations": [
+        "Eli Lilly and Company"
+      ]
+    },
+    {
+      "url": "https://www.lrworkforce.com/about/staff/",
+      "status": 403,
+      "title": "Just a moment...",
+      "organizations": [
+        "Little Rock Workforce Development Board (formerly listed as Workforce Investment Board)"
+      ]
+    },
+    {
+      "url": "https://www.maine.gov/doe/schools/eut",
+      "status": 403,
+      "title": "ERROR: The request could not be satisfied",
+      "organizations": [
+        "Maine Department of Education — Education in the Unorganized Territory"
+      ]
+    },
+    {
+      "url": "https://www.mainehealth.org/",
+      "status": 403,
+      "title": "ERROR: The request could not be satisfied",
+      "organizations": [
+        "MaineHealth"
+      ]
+    },
+    {
+      "url": "https://www.mainehealth.org/locations/mainehealth-maine-medical-center/mainehealth-maine-medical-center-portland",
+      "status": 403,
+      "title": "ERROR: The request could not be satisfied",
+      "organizations": [
+        "MaineHealth"
+      ]
+    },
+    {
+      "url": "https://www.marriott.com/",
+      "status": 403,
+      "title": "Access Denied",
+      "organizations": [
+        "Marriott International"
+      ]
+    },
+    {
+      "url": "https://www.rwjbh.org/",
+      "status": 403,
+      "title": "Just a moment...",
+      "organizations": [
+        "RWJBarnabas Health"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4487 @@
+{
+  "reviewedAt": "2026-10-25",
+  "companyProfiles": 585,
+  "companyStateMatches": 2348,
+  "emailProfiles": 42,
+  "phoneProfiles": 481,
+  "minimumPerState": 17,
+  "maximumPerState": 108,
+  "meaning": "Counts are employer profiles with state evidence, not individual stores or bank branches. Contacts may be shared corporate routes; emails are exact public listings, not tested for delivery. Missing direct HR contacts are not inferred.",
+  "states": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "companies": 48,
+      "emails": 8,
+      "phones": 40,
+      "education": 51,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-16604",
+          "name": "Bank Independent",
+          "score": 80,
+          "email": "customerservice@bibank.com",
+          "phone": "256-386-5000"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 30
+        },
+        {
+          "name": "Financial services",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "companies": 17,
+      "emails": 4,
+      "phones": 16,
+      "education": 4,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-best-buy",
+          "name": "Best Buy",
+          "score": 65,
+          "email": null,
+          "phone": "888-237-8289"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 4
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 1
+        },
+        {
+          "name": "Retail",
+          "count": 3
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Telecommunications",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "companies": 54,
+      "emails": 9,
+      "phones": 42,
+      "education": 39,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-16980",
+          "name": "Bank of Colorado",
+          "score": 80,
+          "email": "CustomerService@bankofcolorado.com",
+          "phone": "800-227-7715"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 33
+        },
+        {
+          "name": "Healthcare",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 5
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Technology",
+          "count": 2
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 2
+        },
+        {
+          "name": "Utilities",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "companies": 36,
+      "emails": 7,
+      "phones": 32,
+      "education": 35,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-11241",
+          "name": "Centennial Bank",
+          "score": 80,
+          "email": "info@my100bank.com",
+          "phone": "888-372-9788"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 16
+        },
+        {
+          "name": "Financial services",
+          "count": 1
+        },
+        {
+          "name": "Food production",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 4
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 3
+        },
+        {
+          "name": "Utilities",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "companies": 86,
+      "emails": 7,
+      "phones": 72,
+      "education": 128,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-57833",
+          "name": "Beal Bank USA",
+          "score": 80,
+          "email": "info@bealbank.com",
+          "phone": "877-879-2325"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 36
+        },
+        {
+          "name": "Construction & real estate",
+          "count": 2
+        },
+        {
+          "name": "Consumer goods & food",
+          "count": 1
+        },
+        {
+          "name": "Financial services",
+          "count": 1
+        },
+        {
+          "name": "Healthcare",
+          "count": 2
+        },
+        {
+          "name": "Healthcare & life sciences",
+          "count": 4
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Insurance & business services",
+          "count": 1
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Restaurants",
+          "count": 1
+        },
+        {
+          "name": "Retail",
+          "count": 8
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Technology",
+          "count": 15
+        },
+        {
+          "name": "Technology and manufacturing",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Utilities",
+          "count": 3
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "companies": 58,
+      "emails": 7,
+      "phones": 42,
+      "education": 30,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-16980",
+          "name": "Bank of Colorado",
+          "score": 80,
+          "email": "CustomerService@bankofcolorado.com",
+          "phone": "800-227-7715"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 36
+        },
+        {
+          "name": "Consumer goods & food",
+          "count": 1
+        },
+        {
+          "name": "Healthcare",
+          "count": 3
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Manufacturing",
+          "count": 1
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 5
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Technology and manufacturing",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "companies": 43,
+      "emails": 8,
+      "phones": 35,
+      "education": 23,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-18238",
+          "name": "Chelsea Groton Bank",
+          "score": 80,
+          "email": "customercare@chelseagroton.com",
+          "phone": "860-448-4200"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 19
+        },
+        {
+          "name": "Construction & real estate",
+          "count": 1
+        },
+        {
+          "name": "Financial services",
+          "count": 1
+        },
+        {
+          "name": "Healthcare",
+          "count": 1
+        },
+        {
+          "name": "Healthcare & life sciences",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Insurance",
+          "count": 1
+        },
+        {
+          "name": "Manufacturing",
+          "count": 1
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 5
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Telecommunications",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 2
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "companies": 33,
+      "emails": 5,
+      "phones": 27,
+      "education": 6,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-58410",
+          "name": "Cross River Bank",
+          "score": 85,
+          "email": "foundation@crossriver.com",
+          "phone": null
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Banking & finance",
+          "count": 16
+        },
+        {
+          "name": "Financial services",
+          "count": 1
+        },
+        {
+          "name": "Healthcare",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 5
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "companies": 32,
+      "emails": 2,
+      "phones": 25,
+      "education": 10,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-fdic-14679",
+          "name": "Industrial Bank",
+          "score": 80,
+          "email": "customerservice@industrial-bank.com",
+          "phone": "202-722-2000"
+        },
+        {
+          "id": "employer-fdic-34589",
+          "name": "Atlantic Union Bank",
+          "score": 65,
+          "email": null,
+          "phone": "800-990-4828"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Banking & finance",
+          "count": 20
+        },
+        {
+          "name": "Financial services",
+          "count": 1
+        },
+        {
+          "name": "Healthcare",
+          "count": 1
+        },
+        {
+          "name": "Healthcare & life sciences",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 1
+        },
+        {
+          "name": "Manufacturing",
+          "count": 1
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 2
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "companies": 89,
+      "emails": 9,
+      "phones": 66,
+      "education": 135,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-57833",
+          "name": "Beal Bank USA",
+          "score": 80,
+          "email": "info@bealbank.com",
+          "phone": "877-879-2325"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 59
+        },
+        {
+          "name": "Construction & real estate",
+          "count": 2
+        },
+        {
+          "name": "Financial services",
+          "count": 1
+        },
+        {
+          "name": "Healthcare",
+          "count": 2
+        },
+        {
+          "name": "Healthcare & life sciences",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Leisure & hospitality",
+          "count": 3
+        },
+        {
+          "name": "Manufacturing",
+          "count": 1
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Restaurants",
+          "count": 1
+        },
+        {
+          "name": "Retail",
+          "count": 5
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail and groceries",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 2
+        },
+        {
+          "name": "Utilities",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "companies": 67,
+      "emails": 9,
+      "phones": 58,
+      "education": 65,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-57833",
+          "name": "Beal Bank USA",
+          "score": 80,
+          "email": "info@bealbank.com",
+          "phone": "877-879-2325"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 38
+        },
+        {
+          "name": "Construction & real estate",
+          "count": 1
+        },
+        {
+          "name": "Consumer goods & food",
+          "count": 1
+        },
+        {
+          "name": "Financial services",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Insurance & business services",
+          "count": 1
+        },
+        {
+          "name": "Manufacturing",
+          "count": 1
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 8
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 5
+        },
+        {
+          "name": "Utilities",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "companies": 22,
+      "emails": 8,
+      "phones": 21,
+      "education": 14,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-32526",
+          "name": "American Savings Bank, National Association",
+          "score": 80,
+          "email": "Info@asbhawaii.com",
+          "phone": "808-627-6900"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 9
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 3
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 2
+        },
+        {
+          "name": "Utilities",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "companies": 39,
+      "emails": 8,
+      "phones": 33,
+      "education": 6,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-11666",
+          "name": "D. L. Evans Bank",
+          "score": 80,
+          "email": "Support@dlevans.com",
+          "phone": "212-826-0808"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 20
+        },
+        {
+          "name": "Healthcare",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 5
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Technology and manufacturing",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Utilities",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "companies": 66,
+      "emails": 8,
+      "phones": 55,
+      "education": 62,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-fdic-6600",
+          "name": "First Financial Bank",
+          "score": 95,
+          "email": "CommunityDevelopment@bankatfirst.com",
+          "phone": "866-604-7946"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 31
+        },
+        {
+          "name": "Consumer goods & food",
+          "count": 3
+        },
+        {
+          "name": "Financial services",
+          "count": 2
+        },
+        {
+          "name": "Healthcare & life sciences",
+          "count": 3
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Hospitality",
+          "count": 1
+        },
+        {
+          "name": "Insurance",
+          "count": 1
+        },
+        {
+          "name": "Insurance & business services",
+          "count": 2
+        },
+        {
+          "name": "Manufacturing",
+          "count": 3
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Restaurants",
+          "count": 1
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 2
+        },
+        {
+          "name": "Utilities",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "companies": 46,
+      "emails": 7,
+      "phones": 39,
+      "education": 62,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-fdic-6600",
+          "name": "First Financial Bank",
+          "score": 95,
+          "email": "CommunityDevelopment@bankatfirst.com",
+          "phone": "866-604-7946"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 24
+        },
+        {
+          "name": "Construction & real estate",
+          "count": 1
+        },
+        {
+          "name": "Financial services",
+          "count": 1
+        },
+        {
+          "name": "Healthcare & life sciences",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Life sciences",
+          "count": 1
+        },
+        {
+          "name": "Manufacturing",
+          "count": 1
+        },
+        {
+          "name": "Other company / health system",
+          "count": 1
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Utilities",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "companies": 34,
+      "emails": 5,
+      "phones": 30,
+      "education": 35,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-3931",
+          "name": "Alerus Financial, National Association",
+          "score": 65,
+          "email": null,
+          "phone": "800-279-3200"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 17
+        },
+        {
+          "name": "Financial services",
+          "count": 2
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 4
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "companies": 43,
+      "emails": 6,
+      "phones": 35,
+      "education": 46,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-3890",
+          "name": "Simmons Bank",
+          "score": 80,
+          "email": "support@simmonsbank.com",
+          "phone": "866-246-2400"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 26
+        },
+        {
+          "name": "Engineering",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 5
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "companies": 43,
+      "emails": 8,
+      "phones": 40,
+      "education": 38,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-fdic-6600",
+          "name": "First Financial Bank",
+          "score": 95,
+          "email": "CommunityDevelopment@bankatfirst.com",
+          "phone": "866-604-7946"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 23
+        },
+        {
+          "name": "Financial services",
+          "count": 1
+        },
+        {
+          "name": "Health insurance",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 1
+        },
+        {
+          "name": "Restaurants",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "companies": 36,
+      "emails": 7,
+      "phones": 30,
+      "education": 45,
+      "first": [
+        {
+          "id": "employer-baton-rouge-city-parish",
+          "name": "City of Baton Rouge / Parish of East Baton Rouge",
+          "score": 100,
+          "email": "lpierson@brla.gov",
+          "phone": "225-389-3219 ext.6217"
+        },
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 13
+        },
+        {
+          "name": "Energy",
+          "count": 1
+        },
+        {
+          "name": "Financial services",
+          "count": 2
+        },
+        {
+          "name": "Healthcare",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 1
+        },
+        {
+          "name": "Public sector employer",
+          "count": 1
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Telecommunications",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Utilities",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "companies": 28,
+      "emails": 5,
+      "phones": 25,
+      "education": 19,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-18408",
+          "name": "Bangor Savings Bank",
+          "score": 65,
+          "email": null,
+          "phone": "877-226-4671"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 11
+        },
+        {
+          "name": "Healthcare",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 1
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "companies": 49,
+      "emails": 9,
+      "phones": 43,
+      "education": 29,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-4857",
+          "name": "First United Bank & Trust",
+          "score": 80,
+          "email": "customerservice@MyBank.com",
+          "phone": "888-692-2654"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 26
+        },
+        {
+          "name": "Consumer goods & food",
+          "count": 1
+        },
+        {
+          "name": "Financial services",
+          "count": 1
+        },
+        {
+          "name": "Healthcare and research",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Hospitality",
+          "count": 2
+        },
+        {
+          "name": "Manufacturing",
+          "count": 1
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "companies": 50,
+      "emails": 6,
+      "phones": 39,
+      "education": 41,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-24540",
+          "name": "Bank of New England",
+          "score": 80,
+          "email": "info@bankofnewengland.com",
+          "phone": "603-894-5700"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 24
+        },
+        {
+          "name": "Construction & real estate",
+          "count": 1
+        },
+        {
+          "name": "Healthcare",
+          "count": 1
+        },
+        {
+          "name": "Healthcare & life sciences",
+          "count": 3
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Manufacturing",
+          "count": 1
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 7
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Technology",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Utilities",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "companies": 43,
+      "emails": 6,
+      "phones": 36,
+      "education": 63,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-fdic-6600",
+          "name": "First Financial Bank",
+          "score": 95,
+          "email": "CommunityDevelopment@bankatfirst.com",
+          "phone": "866-604-7946"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive manufacturing",
+          "count": 1
+        },
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 22
+        },
+        {
+          "name": "Healthcare & life sciences",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Manufacturing",
+          "count": 1
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Restaurants",
+          "count": 1
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "companies": 52,
+      "emails": 5,
+      "phones": 42,
+      "education": 48,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-sec-0000066740",
+          "name": "3M CO",
+          "score": 65,
+          "email": null,
+          "phone": "651-733-1110"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 25
+        },
+        {
+          "name": "Consumer goods & food",
+          "count": 2
+        },
+        {
+          "name": "Healthcare",
+          "count": 1
+        },
+        {
+          "name": "Healthcare & life sciences",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Manufacturing",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Technology and manufacturing",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 2
+        },
+        {
+          "name": "Utilities",
+          "count": 2
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "companies": 35,
+      "emails": 6,
+      "phones": 30,
+      "education": 30,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-23220",
+          "name": "Woodforest National Bank",
+          "score": 80,
+          "email": "info@woodforest.com",
+          "phone": "877-968-7962"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 16
+        },
+        {
+          "name": "Financial services",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 5
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Shipbuilding",
+          "count": 1
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Utilities",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "companies": 55,
+      "emails": 6,
+      "phones": 43,
+      "education": 52,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-3890",
+          "name": "Simmons Bank",
+          "score": 80,
+          "email": "support@simmonsbank.com",
+          "phone": "866-246-2400"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 35
+        },
+        {
+          "name": "Financial services",
+          "count": 1
+        },
+        {
+          "name": "Healthcare",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Manufacturing",
+          "count": 1
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "companies": 27,
+      "emails": 5,
+      "phones": 24,
+      "education": 16,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-best-buy",
+          "name": "Best Buy",
+          "score": 65,
+          "email": null,
+          "phone": "888-237-8289"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 10
+        },
+        {
+          "name": "Healthcare",
+          "count": 2
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 5
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "companies": 38,
+      "emails": 6,
+      "phones": 31,
+      "education": 23,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-2232",
+          "name": "Pinnacle Bank - Wyoming",
+          "score": 80,
+          "email": "CustomerService@wyPinnBank.com",
+          "phone": "800-227-7715"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 19
+        },
+        {
+          "name": "Healthcare",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 5
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 2
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "companies": 45,
+      "emails": 7,
+      "phones": 35,
+      "education": 7,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-57833",
+          "name": "Beal Bank USA",
+          "score": 80,
+          "email": "info@bealbank.com",
+          "phone": "877-879-2325"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 24
+        },
+        {
+          "name": "Healthcare",
+          "count": 2
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Hospitality",
+          "count": 3
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 5
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "companies": 42,
+      "emails": 7,
+      "phones": 34,
+      "education": 17,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-24540",
+          "name": "Bank of New England",
+          "score": 80,
+          "email": "info@bankofnewengland.com",
+          "phone": "603-894-5700"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 24
+        },
+        {
+          "name": "Construction & real estate",
+          "count": 1
+        },
+        {
+          "name": "Healthcare",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 1
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "companies": 55,
+      "emails": 7,
+      "phones": 45,
+      "education": 36,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-pseg",
+          "name": "PSEG / PSE&G",
+          "score": 95,
+          "email": "Corporate.Citizenship@pseg.com",
+          "phone": "973-430-7000"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Banking & finance",
+          "count": 25
+        },
+        {
+          "name": "Consumer goods & food",
+          "count": 2
+        },
+        {
+          "name": "Financial services",
+          "count": 2
+        },
+        {
+          "name": "Healthcare",
+          "count": 1
+        },
+        {
+          "name": "Healthcare & life sciences",
+          "count": 4
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Hospitality",
+          "count": 1
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 7
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Technology",
+          "count": 1
+        },
+        {
+          "name": "Telecommunications",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Utilities",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "companies": 39,
+      "emails": 8,
+      "phones": 32,
+      "education": 21,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-16980",
+          "name": "Bank of Colorado",
+          "score": 80,
+          "email": "CustomerService@bankofcolorado.com",
+          "phone": "800-227-7715"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 21
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Research and technology",
+          "count": 1
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "companies": 78,
+      "emails": 8,
+      "phones": 64,
+      "education": 91,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-11241",
+          "name": "Centennial Bank",
+          "score": 80,
+          "email": "info@my100bank.com",
+          "phone": "888-372-9788"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 37
+        },
+        {
+          "name": "Consumer goods & food",
+          "count": 6
+        },
+        {
+          "name": "Financial services",
+          "count": 1
+        },
+        {
+          "name": "Healthcare",
+          "count": 1
+        },
+        {
+          "name": "Healthcare & life sciences",
+          "count": 2
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Insurance & business services",
+          "count": 8
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 7
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Technology",
+          "count": 2
+        },
+        {
+          "name": "Technology and manufacturing",
+          "count": 1
+        },
+        {
+          "name": "Telecommunications",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Utilities",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "companies": 52,
+      "emails": 6,
+      "phones": 44,
+      "education": 95,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-23220",
+          "name": "Woodforest National Bank",
+          "score": 80,
+          "email": "info@woodforest.com",
+          "phone": "877-968-7962"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 30
+        },
+        {
+          "name": "Financial services",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Manufacturing",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 2
+        },
+        {
+          "name": "Utilities",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "companies": 30,
+      "emails": 6,
+      "phones": 26,
+      "education": 14,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-57197",
+          "name": "BNC National Bank",
+          "score": 80,
+          "email": "info@bnc.bank",
+          "phone": "800-262-2265"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 12
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Manufacturing",
+          "count": 1
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 5
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Utilities",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "companies": 53,
+      "emails": 7,
+      "phones": 47,
+      "education": 90,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-fdic-6600",
+          "name": "First Financial Bank",
+          "score": 95,
+          "email": "CommunityDevelopment@bankatfirst.com",
+          "phone": "866-604-7946"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 24
+        },
+        {
+          "name": "Consumer goods & food",
+          "count": 2
+        },
+        {
+          "name": "Energy",
+          "count": 1
+        },
+        {
+          "name": "Healthcare & life sciences",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Insurance & business services",
+          "count": 1
+        },
+        {
+          "name": "Insurance and financial services",
+          "count": 1
+        },
+        {
+          "name": "Manufacturing",
+          "count": 4
+        },
+        {
+          "name": "Other company / health system",
+          "count": 1
+        },
+        {
+          "name": "Retail",
+          "count": 7
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Utilities",
+          "count": 2
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "companies": 38,
+      "emails": 6,
+      "phones": 33,
+      "education": 39,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-3890",
+          "name": "Simmons Bank",
+          "score": 80,
+          "email": "support@simmonsbank.com",
+          "phone": "866-246-2400"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 20
+        },
+        {
+          "name": "Energy",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 1
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Utilities",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "companies": 40,
+      "emails": 8,
+      "phones": 34,
+      "education": 37,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-57633",
+          "name": "1st Security Bank of Washington",
+          "score": 80,
+          "email": "info@fsbwa.com",
+          "phone": "800-683-0973"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Apparel",
+          "count": 1
+        },
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 20
+        },
+        {
+          "name": "Consumer goods & food",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Utilities",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "companies": 52,
+      "emails": 7,
+      "phones": 45,
+      "education": 103,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-57833",
+          "name": "Beal Bank USA",
+          "score": 80,
+          "email": "info@bealbank.com",
+          "phone": "877-879-2325"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 27
+        },
+        {
+          "name": "Construction & real estate",
+          "count": 1
+        },
+        {
+          "name": "Consumer goods & food",
+          "count": 2
+        },
+        {
+          "name": "Energy",
+          "count": 1
+        },
+        {
+          "name": "Healthcare & life sciences",
+          "count": 2
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Telecommunications",
+          "count": 2
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "companies": 26,
+      "emails": 5,
+      "phones": 22,
+      "education": 9,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-23623",
+          "name": "The Washington Trust Company, of Westerly",
+          "score": 80,
+          "email": "info@washtrust.com",
+          "phone": "800-226-5877"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 10
+        },
+        {
+          "name": "Healthcare and retail",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 1
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "companies": 43,
+      "emails": 6,
+      "phones": 36,
+      "education": 43,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-23220",
+          "name": "Woodforest National Bank",
+          "score": 80,
+          "email": "info@woodforest.com",
+          "phone": "877-968-7962"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 24
+        },
+        {
+          "name": "Financial services",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Manufacturing",
+          "count": 1
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "companies": 33,
+      "emails": 5,
+      "phones": 25,
+      "education": 15,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-best-buy",
+          "name": "Best Buy",
+          "score": 65,
+          "email": null,
+          "phone": "888-237-8289"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 14
+        },
+        {
+          "name": "Healthcare",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Utilities",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "companies": 53,
+      "emails": 7,
+      "phones": 45,
+      "education": 48,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-11241",
+          "name": "Centennial Bank",
+          "score": 80,
+          "email": "info@my100bank.com",
+          "phone": "888-372-9788"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 31
+        },
+        {
+          "name": "Financial services",
+          "count": 1
+        },
+        {
+          "name": "Healthcare & life sciences",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 8
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Transportation and logistics",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "companies": 108,
+      "emails": 9,
+      "phones": 93,
+      "education": 98,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-11241",
+          "name": "Centennial Bank",
+          "score": 80,
+          "email": "info@my100bank.com",
+          "phone": "888-372-9788"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 54
+        },
+        {
+          "name": "Construction & real estate",
+          "count": 6
+        },
+        {
+          "name": "Consumer goods & food",
+          "count": 1
+        },
+        {
+          "name": "Energy",
+          "count": 12
+        },
+        {
+          "name": "Financial services",
+          "count": 2
+        },
+        {
+          "name": "Healthcare & life sciences",
+          "count": 2
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Insurance & business services",
+          "count": 1
+        },
+        {
+          "name": "Manufacturing",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail and groceries",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Technology",
+          "count": 4
+        },
+        {
+          "name": "Technology and manufacturing",
+          "count": 1
+        },
+        {
+          "name": "Telecommunications",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 3
+        },
+        {
+          "name": "Utilities",
+          "count": 2
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "companies": 41,
+      "emails": 7,
+      "phones": 35,
+      "education": 18,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-11666",
+          "name": "D. L. Evans Bank",
+          "score": 80,
+          "email": "Support@dlevans.com",
+          "phone": "212-826-0808"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 22
+        },
+        {
+          "name": "Financial services",
+          "count": 1
+        },
+        {
+          "name": "Healthcare",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "companies": 30,
+      "emails": 7,
+      "phones": 24,
+      "education": 4,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-33418",
+          "name": "Ledyard National Bank",
+          "score": 80,
+          "email": "contactus@ledyard.bank",
+          "phone": "888-746-4562"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 14
+        },
+        {
+          "name": "Financial services",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 1
+        },
+        {
+          "name": "Retail",
+          "count": 5
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "companies": 59,
+      "emails": 6,
+      "phones": 52,
+      "education": 57,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-23220",
+          "name": "Woodforest National Bank",
+          "score": 80,
+          "email": "info@woodforest.com",
+          "phone": "877-968-7962"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 30
+        },
+        {
+          "name": "Construction & real estate",
+          "count": 1
+        },
+        {
+          "name": "Financial services",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Hospitality",
+          "count": 1
+        },
+        {
+          "name": "Manufacturing",
+          "count": 4
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Shipbuilding",
+          "count": 1
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Technology and logistics",
+          "count": 1
+        },
+        {
+          "name": "Technology and manufacturing",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Utilities",
+          "count": 2
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "companies": 55,
+      "emails": 11,
+      "phones": 45,
+      "education": 44,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-sec-0000829224",
+          "name": "STARBUCKS CORP",
+          "score": 95,
+          "email": "partnerships@starbucks.com",
+          "phone": "206-447-1575"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 25
+        },
+        {
+          "name": "Food services",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Manufacturing",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Real estate services",
+          "count": 1
+        },
+        {
+          "name": "Restaurants",
+          "count": 1
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Technology",
+          "count": 2
+        },
+        {
+          "name": "Technology & entertainment",
+          "count": 1
+        },
+        {
+          "name": "Technology and logistics",
+          "count": 1
+        },
+        {
+          "name": "Telecommunications",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 3
+        },
+        {
+          "name": "Utilities",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "companies": 34,
+      "emails": 7,
+      "phones": 29,
+      "education": 25,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-4857",
+          "name": "First United Bank & Trust",
+          "score": 80,
+          "email": "customerservice@MyBank.com",
+          "phone": "888-692-2654"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 18
+        },
+        {
+          "name": "Healthcare",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 1
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "companies": 43,
+      "emails": 5,
+      "phones": 36,
+      "education": 46,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-3931",
+          "name": "Alerus Financial, National Association",
+          "score": 65,
+          "email": null,
+          "phone": "800-279-3200"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 20
+        },
+        {
+          "name": "Financial services",
+          "count": 1
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Manufacturing",
+          "count": 4
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 6
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        },
+        {
+          "name": "Utilities",
+          "count": 1
+        },
+        {
+          "name": "Wholesale retail",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "companies": 30,
+      "emails": 5,
+      "phones": 23,
+      "education": 4,
+      "first": [
+        {
+          "id": "employer-cvs-health",
+          "name": "CVS Health / CVS Pharmacy",
+          "score": 95,
+          "email": "CSR@cvshealth.com",
+          "phone": "401-765-1500"
+        },
+        {
+          "id": "employer-lowes",
+          "name": "Lowe’s",
+          "score": 95,
+          "email": "community@lowes.com",
+          "phone": "704-758-1000"
+        },
+        {
+          "id": "employer-fdic-2232",
+          "name": "Pinnacle Bank - Wyoming",
+          "score": 80,
+          "email": "CustomerService@wyPinnBank.com",
+          "phone": "800-227-7715"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Automotive retail",
+          "count": 1
+        },
+        {
+          "name": "Banking & finance",
+          "count": 12
+        },
+        {
+          "name": "Health insurance",
+          "count": 1
+        },
+        {
+          "name": "Healthcare",
+          "count": 2
+        },
+        {
+          "name": "Home improvement retail",
+          "count": 2
+        },
+        {
+          "name": "Other company / health system",
+          "count": 2
+        },
+        {
+          "name": "Retail",
+          "count": 5
+        },
+        {
+          "name": "Retail & technology",
+          "count": 1
+        },
+        {
+          "name": "Retail pharmacy",
+          "count": 2
+        },
+        {
+          "name": "Sporting goods retail",
+          "count": 1
+        },
+        {
+          "name": "Transportation & logistics",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

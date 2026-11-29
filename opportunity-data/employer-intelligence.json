@@ -1,0 +1,792 @@
+{
+  "reviewedAt": "2026-10-25",
+  "method": "Exact official organization/staff pages and city publications. Source confirmation is not inbox delivery, phone response, pilot approval or employment verification. City, metropolitan and wider-area boundaries remain separate.",
+  "records": [
+    {
+      "id": "lowes",
+      "hrContacts": [
+        {
+          "id": "lowes-hr",
+          "name": "HR Service Center",
+          "role": "Human resources service center",
+          "category": "hr",
+          "audience": "recruitment-support",
+          "state": "US",
+          "sourceUrl": "https://talent.lowes.com/us/en/faq",
+          "sourceTitle": "Lowe’s careers FAQ",
+          "reviewedAt": "2026-10-25",
+          "sourcePeriod": "Undated current public page",
+          "confirmation": "Official source confirms role and published channel",
+          "email": {
+            "value": "HRServiceCenter@lowes.com",
+            "sourceUrl": "https://talent.lowes.com/us/en/faq",
+            "sourceTitle": "Lowe’s careers FAQ",
+            "scope": "U.S. applicant accommodation escalation after local leadership; not a community partnership inbox.",
+            "evidence": "The cited official publication lists this exact channel for the stated role and scope."
+          },
+          "phone": {
+            "value": "1-844-HRLOWES",
+            "sourceUrl": "https://talent.lowes.com/us/en/faq",
+            "sourceTitle": "Lowe’s careers FAQ",
+            "scope": "U.S. applicant accommodation escalation after local leadership; not a community partnership inbox.",
+            "evidence": "The cited official publication lists this exact channel for the stated role and scope."
+          },
+          "scope": "U.S. applicant accommodation escalation after local leadership; not a community partnership inbox.",
+          "limitation": "Employee or applicant support route; this is not a confirmed external partnership or pilot approval contact."
+        },
+        {
+          "id": "lowes-benefits",
+          "name": "Benefits Service Center",
+          "role": "Employee benefits service center",
+          "category": "benefits",
+          "audience": "employee-support",
+          "state": "US",
+          "sourceUrl": "https://corporate.lowes.com/onleaveassociate",
+          "sourceTitle": "Lowe’s on-leave associate guidance",
+          "reviewedAt": "2026-10-25",
+          "sourcePeriod": "Undated current public page",
+          "confirmation": "Official source confirms role and published channel",
+          "email": null,
+          "phone": {
+            "value": "1-833-877-1975",
+            "sourceUrl": "https://corporate.lowes.com/onleaveassociate",
+            "sourceTitle": "Lowe’s on-leave associate guidance",
+            "scope": "Shared U.S. associate benefits support; not a named local benefits decision maker.",
+            "evidence": "The cited official publication lists this exact channel for the stated role and scope."
+          },
+          "scope": "Shared U.S. associate benefits support; not a named local benefits decision maker.",
+          "limitation": "Employee or applicant support route; this is not a confirmed external partnership or pilot approval contact."
+        }
+      ]
+    },
+    {
+      "id": "ochsner-state",
+      "hrContacts": [
+        {
+          "id": "ochsner-hr",
+          "name": "HR Connect",
+          "role": "HR and employee benefits support",
+          "category": "benefits",
+          "audience": "employee-support",
+          "state": "LA",
+          "sourceUrl": "https://www.ochsner.org/form-1095-c-notice-of-availability/",
+          "sourceTitle": "Ochsner Form 1095-C notice",
+          "reviewedAt": "2026-10-25",
+          "sourcePeriod": "Undated current public page",
+          "confirmation": "Official source confirms role and published channel",
+          "email": {
+            "value": "myHR@ochsner.org",
+            "sourceUrl": "https://www.ochsner.org/form-1095-c-notice-of-availability/",
+            "sourceTitle": "Ochsner Form 1095-C notice",
+            "scope": "Ochsner HR Connect; published for current/former employee benefit and tax-form questions.",
+            "evidence": "The cited official publication lists this exact channel for the stated role and scope."
+          },
+          "phone": {
+            "value": "504-842-4748",
+            "sourceUrl": "https://www.ochsner.org/form-1095-c-notice-of-availability/",
+            "sourceTitle": "Ochsner Form 1095-C notice",
+            "scope": "Ochsner HR Connect; published for current/former employee benefit and tax-form questions.",
+            "evidence": "The cited official publication lists this exact channel for the stated role and scope."
+          },
+          "scope": "Ochsner HR Connect; published for current/former employee benefit and tax-form questions.",
+          "limitation": "Employee or applicant support route; this is not a confirmed external partnership or pilot approval contact."
+        }
+      ]
+    },
+    {
+      "id": "hawaiian-electric-state",
+      "hrContacts": [
+        {
+          "id": "heco-hr",
+          "name": "HR Service Center",
+          "role": "Human resources service center",
+          "category": "hr",
+          "audience": "recruitment-support",
+          "state": "HI",
+          "sourceUrl": "https://www.hawaiianelectric.com/customer-service/frequently-asked-questions?FAQFilter1=842&page=1",
+          "sourceTitle": "Hawaiian Electric careers FAQ",
+          "reviewedAt": "2026-10-25",
+          "sourcePeriod": "Undated current public page",
+          "confirmation": "Official source confirms role and published channel",
+          "email": {
+            "value": "HRServiceCenter@hawaiianelectric.com",
+            "sourceUrl": "https://www.hawaiianelectric.com/customer-service/frequently-asked-questions?FAQFilter1=842&page=1",
+            "sourceTitle": "Hawaiian Electric careers FAQ",
+            "scope": "Company HR service center for applicants; not a confirmed partnership owner.",
+            "evidence": "The cited official publication lists this exact channel for the stated role and scope."
+          },
+          "phone": {
+            "value": "808-543-4848",
+            "sourceUrl": "https://www.hawaiianelectric.com/customer-service/frequently-asked-questions?FAQFilter1=842&page=1",
+            "sourceTitle": "Hawaiian Electric careers FAQ",
+            "scope": "Company HR service center for applicants; not a confirmed partnership owner.",
+            "evidence": "The cited official publication lists this exact channel for the stated role and scope."
+          },
+          "scope": "Company HR service center for applicants; not a confirmed partnership owner.",
+          "limitation": "Employee or applicant support route; this is not a confirmed external partnership or pilot approval contact."
+        },
+        {
+          "id": "heco-benefits",
+          "name": "Open Enrollment Team",
+          "role": "Employee benefits enrollment team",
+          "category": "benefits",
+          "audience": "employee-support",
+          "state": "HI",
+          "sourceUrl": "https://www.hawaiianelectric.com/documents/careers/open_enrollment_team_contact_information.pdf",
+          "sourceTitle": "Hawaiian Electric open enrollment contacts",
+          "reviewedAt": "2026-10-25",
+          "sourcePeriod": "Undated public enrollment contact sheet",
+          "confirmation": "Official source confirms role and published channel",
+          "email": {
+            "value": "openenrollment@hawaiianelectric.com",
+            "sourceUrl": "https://www.hawaiianelectric.com/documents/careers/open_enrollment_team_contact_information.pdf",
+            "sourceTitle": "Hawaiian Electric open enrollment contacts",
+            "scope": "Published enrollment support; source is an undated PDF, not a 2026 staff appointment.",
+            "evidence": "The cited official publication lists this exact channel for the stated role and scope."
+          },
+          "phone": {
+            "value": "808-543-4848",
+            "sourceUrl": "https://www.hawaiianelectric.com/documents/careers/open_enrollment_team_contact_information.pdf",
+            "sourceTitle": "Hawaiian Electric open enrollment contacts",
+            "scope": "Published enrollment support; source is an undated PDF, not a 2026 staff appointment.",
+            "evidence": "The cited official publication lists this exact channel for the stated role and scope."
+          },
+          "scope": "Published enrollment support; source is an undated PDF, not a 2026 staff appointment.",
+          "limitation": "Employee or applicant support route; this is not a confirmed external partnership or pilot approval contact."
+        }
+      ]
+    },
+    {
+      "id": "sec-0000012927",
+      "hrContacts": [
+        {
+          "id": "boeing-worklife",
+          "name": "Worklife",
+          "role": "HR, pay and benefits service center",
+          "category": "benefits",
+          "audience": "employee-support",
+          "state": "US",
+          "sourceUrl": "https://www.boeing.com/employee-and-retiree",
+          "sourceTitle": "Boeing employee and retiree information",
+          "reviewedAt": "2026-10-25",
+          "sourcePeriod": "Undated current public page",
+          "confirmation": "Official source confirms role and published channel",
+          "email": null,
+          "phone": {
+            "value": "866-473-2016",
+            "sourceUrl": "https://www.boeing.com/employee-and-retiree",
+            "sourceTitle": "Boeing employee and retiree information",
+            "scope": "Shared employee and retiree support; no public direct benefits-owner email supplied.",
+            "evidence": "The cited official publication lists this exact channel for the stated role and scope."
+          },
+          "scope": "Shared employee and retiree support; no public direct benefits-owner email supplied.",
+          "limitation": "Employee or applicant support route; this is not a confirmed external partnership or pilot approval contact."
+        }
+      ]
+    },
+    {
+      "id": "sec-0002115436",
+      "hrContacts": [
+        {
+          "id": "exxon-benefits",
+          "name": "Benefits administration / Benefits Service Center",
+          "role": "Health and welfare benefits support",
+          "category": "benefits",
+          "audience": "employee-support",
+          "state": "US",
+          "sourceUrl": "https://www.exxonmobilfamily.com/en/resources/contact-us",
+          "sourceTitle": "ExxonMobil family benefits contacts",
+          "reviewedAt": "2026-10-25",
+          "sourcePeriod": "Undated current public page",
+          "confirmation": "Official source confirms role and published channel",
+          "email": {
+            "value": "hr.health.welfare@exxonmobil.com",
+            "sourceUrl": "https://www.exxonmobilfamily.com/en/resources/contact-us",
+            "sourceTitle": "ExxonMobil family benefits contacts",
+            "scope": "Email is ExxonMobil benefits administration; phone is its Alight-administered Benefits Service Center. Neither is a local partnership approval contact.",
+            "evidence": "The cited official publication lists this exact channel for the stated role and scope."
+          },
+          "phone": {
+            "value": "833-776-9966",
+            "sourceUrl": "https://www.exxonmobilfamily.com/en/resources/contact-us",
+            "sourceTitle": "ExxonMobil family benefits contacts",
+            "scope": "Email is ExxonMobil benefits administration; phone is its Alight-administered Benefits Service Center. Neither is a local partnership approval contact.",
+            "evidence": "The cited official publication lists this exact channel for the stated role and scope."
+          },
+          "scope": "Email is ExxonMobil benefits administration; phone is its Alight-administered Benefits Service Center. Neither is a local partnership approval contact.",
+          "limitation": "Employee or applicant support route; this is not a confirmed external partnership or pilot approval contact."
+        }
+      ],
+      "localEmployment": [
+        {
+          "city": "Baton Rouge",
+          "state": "LA",
+          "geography": "area",
+          "boundary": "Baton Rouge area operations; includes contractor jobs",
+          "display": "More than 5,000",
+          "lower": 5000,
+          "upper": null,
+          "relation": "more-than",
+          "measure": "Employee + contractor jobs",
+          "period": "2025",
+          "sourceUrl": "https://corporate.exxonmobil.com/-/media/global/files/locations/united-states-operations/baton-rouge/2025-exxonmobil-baton-rouge-community-report.pdf",
+          "sourceTitle": "ExxonMobil 2025 Baton Rouge Area Community Report, p. 3",
+          "reviewedAt": "2026-10-25",
+          "note": "Includes employees and contractors. This is an area total, not city-limit employees. The dated report takes precedence over the undated operations page’s 6,000 workforce statement."
+        }
+      ]
+    },
+    {
+      "id": "walmart",
+      "hrContacts": [
+        {
+          "id": "walmart-people",
+          "name": "People Services",
+          "role": "Employee benefits and People Services",
+          "category": "benefits",
+          "audience": "employee-support",
+          "state": "US",
+          "sourceUrl": "https://one.walmart.com/content/uswire/en_us/me/health/health-plans/claims_and_support/benefits-contacts.html?login=true",
+          "sourceTitle": "Walmart benefits contacts",
+          "reviewedAt": "2026-10-25",
+          "sourcePeriod": "Undated current public page",
+          "confirmation": "Official source confirms role and published channel",
+          "email": null,
+          "phone": {
+            "value": "800-421-1362",
+            "sourceUrl": "https://one.walmart.com/content/uswire/en_us/me/health/health-plans/claims_and_support/benefits-contacts.html?login=true",
+            "sourceTitle": "Walmart benefits contacts",
+            "scope": "Shared U.S. employee support; no public direct benefits-owner email supplied.",
+            "evidence": "The cited official publication lists this exact channel for the stated role and scope."
+          },
+          "scope": "Shared U.S. employee support; no public direct benefits-owner email supplied.",
+          "limitation": "Employee or applicant support route; this is not a confirmed external partnership or pilot approval contact."
+        }
+      ]
+    },
+    {
+      "id": "target",
+      "hrContacts": [
+        {
+          "id": "target-hr",
+          "name": "HR Operations Center",
+          "role": "HR operations / W-2 access support",
+          "category": "hr",
+          "audience": "employee-support",
+          "state": "US",
+          "sourceUrl": "https://www.target.com/c/team-member-services/-/N-4srq9?lnk=snav_rd_team_member_services",
+          "sourceTitle": "Target team member services",
+          "reviewedAt": "2026-10-25",
+          "sourcePeriod": "Undated current public page",
+          "confirmation": "Official source confirms role and published channel",
+          "email": null,
+          "phone": {
+            "value": "800-394-1885",
+            "sourceUrl": "https://www.target.com/c/team-member-services/-/N-4srq9?lnk=snav_rd_team_member_services",
+            "sourceTitle": "Target team member services",
+            "scope": "Published specifically for W-2 access assistance. Do not use it for unsolicited partnership pitches.",
+            "evidence": "The cited official publication lists this exact channel for the stated role and scope."
+          },
+          "scope": "Published specifically for W-2 access assistance. Do not use it for unsolicited partnership pitches.",
+          "limitation": "Employee or applicant support route; this is not a confirmed external partnership or pilot approval contact."
+        }
+      ]
+    },
+    {
+      "id": "ipeds-159391",
+      "hrContacts": [
+        {
+          "id": "lsu-benefits-director",
+          "name": "Sheantel Baker",
+          "role": "Director, Benefits and Retirement",
+          "category": "benefits",
+          "audience": "leadership",
+          "state": "LA",
+          "sourceUrl": "https://www.lsu.edu/hrm/benefits/index.php",
+          "sourceTitle": "LSU Benefits and Retirement staff directory",
+          "reviewedAt": "2026-10-25",
+          "sourcePeriod": "Undated current public page",
+          "confirmation": "Official source confirms role and published channel",
+          "email": {
+            "value": "sbaker6@lsu.edu",
+            "sourceUrl": "https://www.lsu.edu/hrm/benefits/index.php",
+            "sourceTitle": "LSU Benefits and Retirement staff directory",
+            "scope": "LSU A&M / Baton Rouge campus benefits and retirement plan administration.",
+            "evidence": "The cited official publication lists this exact channel for the stated role and scope."
+          },
+          "phone": {
+            "value": "225-578-8397",
+            "sourceUrl": "https://www.lsu.edu/hrm/benefits/index.php",
+            "sourceTitle": "LSU Benefits and Retirement staff directory",
+            "scope": "LSU A&M / Baton Rouge campus benefits and retirement plan administration.",
+            "evidence": "The cited official publication lists this exact channel for the stated role and scope."
+          },
+          "scope": "LSU A&M / Baton Rouge campus benefits and retirement plan administration.",
+          "limitation": "Published role and channel; authority to approve a Living Cities pilot and willingness to participate are unconfirmed."
+        },
+        {
+          "id": "lsu-benefits-office",
+          "name": "Benefits Office",
+          "role": "Benefits and retirement questions",
+          "category": "benefits",
+          "audience": "employee-support",
+          "state": "LA",
+          "sourceUrl": "https://www.lsu.edu/hrm/benefits/index.php",
+          "sourceTitle": "LSU Benefits and Retirement staff directory",
+          "reviewedAt": "2026-10-25",
+          "sourcePeriod": "Undated current public page",
+          "confirmation": "Official source confirms role and published channel",
+          "email": {
+            "value": "benefits@lsu.edu",
+            "sourceUrl": "https://www.lsu.edu/hrm/benefits/index.php",
+            "sourceTitle": "LSU Benefits and Retirement staff directory",
+            "scope": "LSU A&M benefits office; not a contact for every LSU system campus.",
+            "evidence": "The cited official publication lists this exact channel for the stated role and scope."
+          },
+          "phone": {
+            "value": "225-578-8200",
+            "sourceUrl": "https://www.lsu.edu/hrm/benefits/index.php",
+            "sourceTitle": "LSU Benefits and Retirement staff directory",
+            "scope": "LSU A&M benefits office; not a contact for every LSU system campus.",
+            "evidence": "The cited official publication lists this exact channel for the stated role and scope."
+          },
+          "scope": "LSU A&M benefits office; not a contact for every LSU system campus.",
+          "limitation": "Employee or applicant support route; this is not a confirmed external partnership or pilot approval contact."
+        }
+      ]
+    },
+    {
+      "id": "baton-rouge-city-parish",
+      "newProfile": {
+        "name": "City of Baton Rouge / Parish of East Baton Rouge",
+        "state": "LA",
+        "city": "Baton Rouge",
+        "sector": "Public sector employer",
+        "websiteUrl": "https://www.brla.gov",
+        "sourceUrl": "https://www.brla.gov/m/directory/employee?eid=65",
+        "sourceTitle": "City-Parish official HR director directory"
+      },
+      "hrContacts": [
+        {
+          "id": "br-hr-director",
+          "name": "LaToya Pierson",
+          "role": "Human Resources Director",
+          "category": "hr",
+          "audience": "leadership",
+          "state": "LA",
+          "sourceUrl": "https://www.brla.gov/m/directory/employee?eid=65",
+          "sourceTitle": "City-Parish official staff directory",
+          "reviewedAt": "2026-10-25",
+          "sourcePeriod": "Undated current public page",
+          "confirmation": "Official source confirms role and published channel",
+          "email": {
+            "value": "lpierson@brla.gov",
+            "sourceUrl": "https://www.brla.gov/m/directory/employee?eid=65",
+            "sourceTitle": "City-Parish official staff directory",
+            "scope": "City-Parish government employer; direct office extension published for the HR director.",
+            "evidence": "The cited official publication lists this exact channel for the stated role and scope."
+          },
+          "phone": {
+            "value": "225-389-3219 ext.6217",
+            "sourceUrl": "https://www.brla.gov/m/directory/employee?eid=65",
+            "sourceTitle": "City-Parish official staff directory",
+            "scope": "City-Parish government employer; direct office extension published for the HR director.",
+            "evidence": "The cited official publication lists this exact channel for the stated role and scope."
+          },
+          "scope": "City-Parish government employer; direct office extension published for the HR director.",
+          "limitation": "Published role and channel; authority to approve a Living Cities pilot and willingness to participate are unconfirmed."
+        }
+      ]
+    },
+    {
+      "id": "sec-0000789019",
+      "localEmployment": [
+        {
+          "city": "Redmond",
+          "state": "WA",
+          "geography": "city",
+          "boundary": "Redmond city limits",
+          "display": "Over 52,000",
+          "lower": 52000,
+          "upper": null,
+          "relation": "more-than",
+          "measure": "FTE jobs",
+          "period": "2025 (rolling 2024–25 hours)",
+          "sourceUrl": "https://www.redmond.gov/943/Largest-Employers",
+          "sourceTitle": "City of Redmond 2025 largest employers",
+          "reviewedAt": "2026-10-25",
+          "note": "City source defines FTE as 1,920 hours annually. Ranges and lower bounds are preserved; these are workplace jobs, not residents, households or eligible children."
+        }
+      ]
+    },
+    {
+      "id": "amazon-state",
+      "localEmployment": [
+        {
+          "city": "Redmond",
+          "state": "WA",
+          "geography": "city",
+          "boundary": "Redmond city limits",
+          "display": "3,000–3,500",
+          "lower": 3000,
+          "upper": 3500,
+          "relation": "range",
+          "measure": "FTE jobs",
+          "period": "2025 (rolling 2024–25 hours)",
+          "sourceUrl": "https://www.redmond.gov/943/Largest-Employers",
+          "sourceTitle": "City of Redmond 2025 largest employers",
+          "reviewedAt": "2026-10-25",
+          "note": "City source defines FTE as 1,920 hours annually. Ranges and lower bounds are preserved; these are workplace jobs, not residents, households or eligible children."
+        }
+      ]
+    },
+    {
+      "id": "sec-0001326801",
+      "localEmployment": [
+        {
+          "city": "Redmond",
+          "state": "WA",
+          "geography": "city",
+          "boundary": "Redmond city limits",
+          "display": "2,000–2,500",
+          "lower": 2000,
+          "upper": 2500,
+          "relation": "range",
+          "measure": "FTE jobs",
+          "period": "2025 (rolling 2024–25 hours)",
+          "sourceUrl": "https://www.redmond.gov/943/Largest-Employers",
+          "sourceTitle": "City of Redmond 2025 largest employers",
+          "reviewedAt": "2026-10-25",
+          "note": "City source defines FTE as 1,920 hours annually. Ranges and lower bounds are preserved; these are workplace jobs, not residents, households or eligible children."
+        }
+      ]
+    },
+    {
+      "id": "nintendo-redmond",
+      "localEmployment": [
+        {
+          "city": "Redmond",
+          "state": "WA",
+          "geography": "city",
+          "boundary": "Redmond city limits",
+          "display": "1,000–1,500",
+          "lower": 1000,
+          "upper": 1500,
+          "relation": "range",
+          "measure": "FTE jobs",
+          "period": "2025 (rolling 2024–25 hours)",
+          "sourceUrl": "https://www.redmond.gov/943/Largest-Employers",
+          "sourceTitle": "City of Redmond 2025 largest employers",
+          "reviewedAt": "2026-10-25",
+          "note": "City source defines FTE as 1,920 hours annually. Ranges and lower bounds are preserved; these are workplace jobs, not residents, households or eligible children."
+        }
+      ],
+      "newProfile": {
+        "name": "Nintendo",
+        "state": "WA",
+        "city": "Redmond",
+        "sector": "Technology & entertainment",
+        "websiteUrl": "https://www.nintendo.com",
+        "sourceUrl": "https://www.redmond.gov/943/Largest-Employers",
+        "sourceTitle": "City of Redmond 2025 largest employers"
+      }
+    },
+    {
+      "id": "eurest-redmond",
+      "localEmployment": [
+        {
+          "city": "Redmond",
+          "state": "WA",
+          "geography": "city",
+          "boundary": "Redmond city limits",
+          "display": "1,000–1,500",
+          "lower": 1000,
+          "upper": 1500,
+          "relation": "range",
+          "measure": "FTE jobs",
+          "period": "2025 (rolling 2024–25 hours)",
+          "sourceUrl": "https://www.redmond.gov/943/Largest-Employers",
+          "sourceTitle": "City of Redmond 2025 largest employers",
+          "reviewedAt": "2026-10-25",
+          "note": "City source defines FTE as 1,920 hours annually. Ranges and lower bounds are preserved; these are workplace jobs, not residents, households or eligible children."
+        }
+      ],
+      "newProfile": {
+        "name": "Eurest Dining Services (Compass One / Compass Group)",
+        "state": "WA",
+        "city": "Redmond",
+        "sector": "Food services",
+        "websiteUrl": "https://www.compass-usa.com",
+        "sourceUrl": "https://www.redmond.gov/943/Largest-Employers",
+        "sourceTitle": "City of Redmond 2025 largest employers"
+      }
+    },
+    {
+      "id": "sec-0000773840",
+      "localEmployment": [
+        {
+          "city": "Redmond",
+          "state": "WA",
+          "geography": "city",
+          "boundary": "Redmond city limits",
+          "display": "600–699",
+          "lower": 600,
+          "upper": 699,
+          "relation": "range",
+          "measure": "FTE jobs",
+          "period": "2025 (rolling 2024–25 hours)",
+          "sourceUrl": "https://www.redmond.gov/943/Largest-Employers",
+          "sourceTitle": "City of Redmond 2025 largest employers",
+          "reviewedAt": "2026-10-25",
+          "note": "City source defines FTE as 1,920 hours annually. Ranges and lower bounds are preserved; these are workplace jobs, not residents, households or eligible children."
+        }
+      ]
+    },
+    {
+      "id": "cbre-redmond",
+      "localEmployment": [
+        {
+          "city": "Redmond",
+          "state": "WA",
+          "geography": "city",
+          "boundary": "Redmond city limits",
+          "display": "500–599",
+          "lower": 500,
+          "upper": 599,
+          "relation": "range",
+          "measure": "FTE jobs",
+          "period": "2025 (rolling 2024–25 hours)",
+          "sourceUrl": "https://www.redmond.gov/943/Largest-Employers",
+          "sourceTitle": "City of Redmond 2025 largest employers",
+          "reviewedAt": "2026-10-25",
+          "note": "City source defines FTE as 1,920 hours annually. Ranges and lower bounds are preserved; these are workplace jobs, not residents, households or eligible children."
+        }
+      ],
+      "newProfile": {
+        "name": "CBRE, Inc.",
+        "state": "WA",
+        "city": "Redmond",
+        "sector": "Real estate services",
+        "websiteUrl": "https://www.cbre.com",
+        "sourceUrl": "https://www.redmond.gov/943/Largest-Employers",
+        "sourceTitle": "City of Redmond 2025 largest employers"
+      }
+    },
+    {
+      "id": "orlando-walt-disney-world",
+      "localEmployment": [
+        {
+          "city": "Orlando",
+          "state": "FL",
+          "geography": "metro",
+          "boundary": "Orlando-Kissimmee-Sanford MSA",
+          "display": "75,000",
+          "lower": 75000,
+          "upper": 75000,
+          "relation": "exact",
+          "measure": "Reported employees",
+          "period": "2025 report; employment reference date unspecified",
+          "sourceUrl": "https://www.orlando.gov/Our-Government/Records-and-Documents/Financial/Popular-Financial-Reports/2025-Popular-Annual-Financial-Report",
+          "sourceTitle": "City of Orlando 2025 Popular Annual Financial Report",
+          "reviewedAt": "2026-10-25",
+          "note": "MSA includes Orange, Seminole, Osceola and Lake counties. The 2025 report retains a column headed 2024 Rank; an exact employment reference date is not specified. This is a metro total, not city-limit headcount. Confirm current numbers before sizing a pilot.",
+          "reportingEntity": "Walt Disney World"
+        }
+      ],
+      "newProfile": {
+        "name": "Walt Disney World",
+        "state": "FL",
+        "city": "Orlando metro",
+        "sector": "Leisure & hospitality",
+        "sourceUrl": "https://www.orlando.gov/Our-Government/Records-and-Documents/Financial/Popular-Financial-Reports/2025-Popular-Annual-Financial-Report",
+        "sourceTitle": "City of Orlando 2025 principal employers"
+      }
+    },
+    {
+      "id": "orlando-adventhealth",
+      "localEmployment": [
+        {
+          "city": "Orlando",
+          "state": "FL",
+          "geography": "metro",
+          "boundary": "Orlando-Kissimmee-Sanford MSA",
+          "display": "37,672",
+          "lower": 37672,
+          "upper": 37672,
+          "relation": "exact",
+          "measure": "Reported employees",
+          "period": "2025 report; employment reference date unspecified",
+          "sourceUrl": "https://www.orlando.gov/Our-Government/Records-and-Documents/Financial/Popular-Financial-Reports/2025-Popular-Annual-Financial-Report",
+          "sourceTitle": "City of Orlando 2025 Popular Annual Financial Report",
+          "reviewedAt": "2026-10-25",
+          "note": "MSA includes Orange, Seminole, Osceola and Lake counties. The 2025 report retains a column headed 2024 Rank; an exact employment reference date is not specified. This is a metro total, not city-limit headcount. Confirm current numbers before sizing a pilot.",
+          "reportingEntity": "AdventHealth"
+        }
+      ],
+      "newProfile": {
+        "name": "AdventHealth",
+        "state": "FL",
+        "city": "Orlando metro",
+        "sector": "Healthcare",
+        "sourceUrl": "https://www.orlando.gov/Our-Government/Records-and-Documents/Financial/Popular-Financial-Reports/2025-Popular-Annual-Financial-Report",
+        "sourceTitle": "City of Orlando 2025 principal employers"
+      }
+    },
+    {
+      "id": "orlando-universal-orlando-resort",
+      "localEmployment": [
+        {
+          "city": "Orlando",
+          "state": "FL",
+          "geography": "metro",
+          "boundary": "Orlando-Kissimmee-Sanford MSA",
+          "display": "26,800",
+          "lower": 26800,
+          "upper": 26800,
+          "relation": "exact",
+          "measure": "Reported employees",
+          "period": "2025 report; employment reference date unspecified",
+          "sourceUrl": "https://www.orlando.gov/Our-Government/Records-and-Documents/Financial/Popular-Financial-Reports/2025-Popular-Annual-Financial-Report",
+          "sourceTitle": "City of Orlando 2025 Popular Annual Financial Report",
+          "reviewedAt": "2026-10-25",
+          "note": "MSA includes Orange, Seminole, Osceola and Lake counties. The 2025 report retains a column headed 2024 Rank; an exact employment reference date is not specified. This is a metro total, not city-limit headcount. Confirm current numbers before sizing a pilot.",
+          "reportingEntity": "Universal Orlando Resort"
+        }
+      ],
+      "newProfile": {
+        "name": "Universal Orlando Resort",
+        "state": "FL",
+        "city": "Orlando metro",
+        "sector": "Leisure & hospitality",
+        "sourceUrl": "https://www.orlando.gov/Our-Government/Records-and-Documents/Financial/Popular-Financial-Reports/2025-Popular-Annual-Financial-Report",
+        "sourceTitle": "City of Orlando 2025 principal employers"
+      }
+    },
+    {
+      "id": "orlando-orlando-health",
+      "localEmployment": [
+        {
+          "city": "Orlando",
+          "state": "FL",
+          "geography": "metro",
+          "boundary": "Orlando-Kissimmee-Sanford MSA",
+          "display": "24,978",
+          "lower": 24978,
+          "upper": 24978,
+          "relation": "exact",
+          "measure": "Reported employees",
+          "period": "2025 report; employment reference date unspecified",
+          "sourceUrl": "https://www.orlando.gov/Our-Government/Records-and-Documents/Financial/Popular-Financial-Reports/2025-Popular-Annual-Financial-Report",
+          "sourceTitle": "City of Orlando 2025 Popular Annual Financial Report",
+          "reviewedAt": "2026-10-25",
+          "note": "MSA includes Orange, Seminole, Osceola and Lake counties. The 2025 report retains a column headed 2024 Rank; an exact employment reference date is not specified. This is a metro total, not city-limit headcount. Confirm current numbers before sizing a pilot.",
+          "reportingEntity": "Orlando Health"
+        }
+      ],
+      "newProfile": {
+        "name": "Orlando Health",
+        "state": "FL",
+        "city": "Orlando metro",
+        "sector": "Healthcare",
+        "sourceUrl": "https://www.orlando.gov/Our-Government/Records-and-Documents/Financial/Popular-Financial-Reports/2025-Popular-Annual-Financial-Report",
+        "sourceTitle": "City of Orlando 2025 principal employers"
+      }
+    },
+    {
+      "id": "sec-0000860730",
+      "localEmployment": [
+        {
+          "city": "Orlando",
+          "state": "FL",
+          "geography": "metro",
+          "boundary": "Orlando-Kissimmee-Sanford MSA",
+          "display": "4,831",
+          "lower": 4831,
+          "upper": 4831,
+          "relation": "exact",
+          "measure": "Reported employees",
+          "period": "2025 report; employment reference date unspecified",
+          "sourceUrl": "https://www.orlando.gov/Our-Government/Records-and-Documents/Financial/Popular-Financial-Reports/2025-Popular-Annual-Financial-Report",
+          "sourceTitle": "City of Orlando 2025 Popular Annual Financial Report",
+          "reviewedAt": "2026-10-25",
+          "note": "MSA includes Orange, Seminole, Osceola and Lake counties. The 2025 report retains a column headed 2024 Rank; an exact employment reference date is not specified. This is a metro total, not city-limit headcount. Confirm current numbers before sizing a pilot.",
+          "reportingEntity": "HCA Health Care"
+        }
+      ]
+    },
+    {
+      "id": "sec-0000940944",
+      "localEmployment": [
+        {
+          "city": "Orlando",
+          "state": "FL",
+          "geography": "metro",
+          "boundary": "Orlando-Kissimmee-Sanford MSA",
+          "display": "5,127",
+          "lower": 5127,
+          "upper": 5127,
+          "relation": "exact",
+          "measure": "Reported employees",
+          "period": "2025 report; employment reference date unspecified",
+          "sourceUrl": "https://www.orlando.gov/Our-Government/Records-and-Documents/Financial/Popular-Financial-Reports/2025-Popular-Annual-Financial-Report",
+          "sourceTitle": "City of Orlando 2025 Popular Annual Financial Report",
+          "reviewedAt": "2026-10-25",
+          "note": "MSA includes Orange, Seminole, Osceola and Lake counties. The 2025 report retains a column headed 2024 Rank; an exact employment reference date is not specified. This is a metro total, not city-limit headcount. Confirm current numbers before sizing a pilot.",
+          "reportingEntity": "Darden Restaurants Inc."
+        }
+      ]
+    },
+    {
+      "id": "orlando-seaworld-parks-and-entertainment",
+      "localEmployment": [
+        {
+          "city": "Orlando",
+          "state": "FL",
+          "geography": "metro",
+          "boundary": "Orlando-Kissimmee-Sanford MSA",
+          "display": "5,192",
+          "lower": 5192,
+          "upper": 5192,
+          "relation": "exact",
+          "measure": "Reported employees",
+          "period": "2025 report; employment reference date unspecified",
+          "sourceUrl": "https://www.orlando.gov/Our-Government/Records-and-Documents/Financial/Popular-Financial-Reports/2025-Popular-Annual-Financial-Report",
+          "sourceTitle": "City of Orlando 2025 Popular Annual Financial Report",
+          "reviewedAt": "2026-10-25",
+          "note": "MSA includes Orange, Seminole, Osceola and Lake counties. The 2025 report retains a column headed 2024 Rank; an exact employment reference date is not specified. This is a metro total, not city-limit headcount. Confirm current numbers before sizing a pilot.",
+          "reportingEntity": "SeaWorld Parks and Entertainment"
+        }
+      ],
+      "newProfile": {
+        "name": "SeaWorld Parks and Entertainment",
+        "state": "FL",
+        "city": "Orlando metro",
+        "sector": "Leisure & hospitality",
+        "sourceUrl": "https://www.orlando.gov/Our-Government/Records-and-Documents/Financial/Popular-Financial-Reports/2025-Popular-Annual-Financial-Report",
+        "sourceTitle": "City of Orlando 2025 principal employers"
+      }
+    },
+    {
+      "id": "sec-0000936468",
+      "localEmployment": [
+        {
+          "city": "Orlando",
+          "state": "FL",
+          "geography": "metro",
+          "boundary": "Orlando-Kissimmee-Sanford MSA",
+          "display": "14,000",
+          "lower": 14000,
+          "upper": 14000,
+          "relation": "exact",
+          "measure": "Reported employees",
+          "period": "2025 report; employment reference date unspecified",
+          "sourceUrl": "https://www.orlando.gov/Our-Government/Records-and-Documents/Financial/Popular-Financial-Reports/2025-Popular-Annual-Financial-Report",
+          "sourceTitle": "City of Orlando 2025 Popular Annual Financial Report",
+          "reviewedAt": "2026-10-25",
+          "note": "MSA includes Orange, Seminole, Osceola and Lake counties. The 2025 report retains a column headed 2024 Rank; an exact employment reference date is not specified. This is a metro total, not city-limit headcount. Confirm current numbers before sizing a pilot.",
+          "reportingEntity": "Lockheed Martin Corp."
+        }
+      ]
+    }
+  ]
+}
