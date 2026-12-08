@@ -1,10 +1,12 @@
 # Living Cities Dashboard — GitHub Pages edition
 
-This is the **December 8, 2026** source-reviewed release. The dashboard opens at `index.html`; the equity simulator and opportunity planner are included in the same folder. The finished website needs no npm install, Python service or build command on GitHub Pages.
+This is **release 2026.12.08.2**, published December 8, 2026. Every page displays this release number and a bilingual overview linking to the contribution section, source review and simulator. Internal page links carry the release version to avoid reusing an older cached HTML page. The dashboard opens at `index.html`; the equity simulator and opportunity planner are included in the same folder. The finished website needs no npm install, Python service or build command on GitHub Pages.
 
 Publication target: **https://centerforwealthequity.github.io/trump-accounts-dashboard/**. The repository's Actions tab records the deployment status. Copying this folder alone does not publish a website.
 
 ## What changed in this release
+
+- **Visible release identity:** the dashboard, simulator and planner show the same release number, with English/Spanish release information and clear publication versus data-reporting dates. `dashboard-release.json` records the release identity. The saved financial data and source-review timestamps are unchanged from the preceding December 8 release.
 
 - **Updated public figures:** the December 1 White House report supports more than $9 billion in contributions, more than $1 billion from family and friends, and more than 100 companies committed. Each figure keeps its qualifier, source and reporting date. The October 7 funding-source breakdown remains a separate historical report.
 - **Contribution and payment timeline:** cash gifts, stock commitments and employer benefits show their eligibility, announcement/deposit dates and known payment status. A stock commitment is not converted into cash received. Missing aggregate commitments or paid amounts remain undisclosed rather than estimated.

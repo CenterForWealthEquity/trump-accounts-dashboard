@@ -1,0 +1,27 @@
+{
+  "version": "2026.12.08.2",
+  "releasedOn": "2026-12-08",
+  "sourceReviewAtRelease": "2026-12-08T16:28:13.042Z",
+  "latestNationalReportAtRelease": "2026-12-01",
+  "financialDataChanged": false,
+  "changes": [
+    {
+      "id": "figures",
+      "title": {"en": "Figures & donor gifts", "es": "Cifras y donaciones"},
+      "detail": {"en": "See the current figures, then open each donor's commitment, payment status and original source.", "es": "Consulta las cifras actuales y abre el compromiso, el estado del pago y la fuente original de cada donante."},
+      "link": {"en": "Explore contributions", "es": "Ver los aportes"}
+    },
+    {
+      "id": "sources",
+      "title": {"en": "Evidence you can inspect", "es": "Evidencia que puedes consultar"},
+      "detail": {"en": "Check which claims were confirmed, which reports were reviewed and which source could not be reached.", "es": "Comprueba qué cifras se confirmaron, qué informes se revisaron y qué fuente no se pudo consultar."},
+      "link": {"en": "Open source review", "es": "Abrir la revisión de fuentes"}
+    },
+    {
+      "id": "plans",
+      "title": {"en": "Your plan, before & after", "es": "Tu plan, antes y después"},
+      "detail": {"en": "Change who helps or an amount. Compare deposits, investment change and the projected balance per child or for the whole group.", "es": "Cambia quién ayuda o un monto. Compara los aportes, el cambio de inversión y el saldo proyectado por niño o para todo el grupo."},
+      "link": {"en": "Try your plan", "es": "Prueba tu plan"}
+    }
+  ]
+}
