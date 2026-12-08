@@ -1,10 +1,12 @@
 # Living Cities Dashboard — GitHub Pages edition
 
-This is **release 2026.12.08.2**, published December 8, 2026. Every page displays this release number and a bilingual overview linking to the contribution section, source review and simulator. Internal page links carry the release version to avoid reusing an older cached HTML page. The dashboard opens at `index.html`; the equity simulator and opportunity planner are included in the same folder. The finished website needs no npm install, Python service or build command on GitHub Pages.
+This is **release 2026.12.08.3**, published December 8, 2026. Every page displays this release number and a bilingual overview linking to the contribution section, source review and simulator. Internal page links carry the release version to avoid reusing an older cached HTML page. The dashboard opens at `index.html`; the equity simulator and opportunity planner are included in the same folder. The finished website needs no npm install, Python service or build command on GitHub Pages.
 
 Publication target: **https://centerforwealthequity.github.io/trump-accounts-dashboard/**. The repository's Actions tab records the deployment status. Copying this folder alone does not publish a website.
 
 ## What changed in this release
+
+- **Clear current family figure:** more than $1 billion, reported December 1, is displayed prominently. The complete October 7 chart, including its older $600 million family figure, is collapsed inside a clearly dated historical section. Its original figures are preserved.
 
 - **Visible release identity:** the dashboard, simulator and planner show the same release number, with English/Spanish release information and clear publication versus data-reporting dates. `dashboard-release.json` records the release identity. The saved financial data and source-review timestamps are unchanged from the preceding December 8 release.
 
