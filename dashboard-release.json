@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.08.3",
+  "version": "2026.12.08.4",
   "releasedOn": "2026-12-08",
   "sourceReviewAtRelease": "2026-12-08T16:28:13.042Z",
   "latestNationalReportAtRelease": "2026-12-01",
@@ -8,12 +8,12 @@
     {
       "id": "figures",
       "title": {
-        "en": "Current family & friends total",
-        "es": "Total actual de familiares y amigos"
+        "en": "Current funding information",
+        "es": "Información actual de los aportes"
       },
       "detail": {
-        "en": "More than $1 billion is the main family and friends figure. The earlier October 7 chart is kept in a collapsed historical section.",
-        "es": "Más de $1 mil millones es la cifra principal de familiares y amigos. El gráfico anterior del 7 de octubre se conserva en una sección histórica contraída."
+        "en": "Family and friends shows more than $1 billion. Updated federal and philanthropic national deposit totals are marked as undisclosed, with fiscal evidence and individual gifts clearly separated.",
+        "es": "Familiares y amigos muestra más de $1 mil millones. Los totales nacionales actualizados de depósitos federales y filantrópicos se indican como no divulgados, con la evidencia fiscal y las donaciones individuales separadas."
       },
       "link": {
         "en": "Explore contributions",

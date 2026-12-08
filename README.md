@@ -1,10 +1,12 @@
 # Living Cities Dashboard — GitHub Pages edition
 
-This is **release 2026.12.08.3**, published December 8, 2026. Every page displays this release number and a bilingual overview linking to the contribution section, source review and simulator. Internal page links carry the release version to avoid reusing an older cached HTML page. The dashboard opens at `index.html`; the equity simulator and opportunity planner are included in the same folder. The finished website needs no npm install, Python service or build command on GitHub Pages.
+This is **release 2026.12.08.4**, published December 8, 2026. Every page displays this release number and a bilingual overview linking to the contribution section, source review and simulator. Internal page links carry the release version to avoid reusing an older cached HTML page. The dashboard opens at `index.html`; the equity simulator and opportunity planner are included in the same folder. The finished website needs no npm install, Python service or build command on GitHub Pages.
 
 Publication target: **https://centerforwealthequity.github.io/trump-accounts-dashboard/**. The repository's Actions tab records the deployment status. Copying this folder alone does not publish a website.
 
 ## What changed in this release
+
+- **Current information for all three funding sources:** family and friends shows more than $1 billion (December 1). Updated national deposit aggregates for federal seed funding and philanthropy are explicitly undisclosed. Treasury fiscal-period evidence and the confirmed individual Dell payment are shown as separate context. The October 7 chart uses a dated historical table, replacing the old amount cards. The Treasury AFR citation now points to physical page 22, printed page 21.
 
 - **Clear current family figure:** more than $1 billion, reported December 1, is displayed prominently. The complete October 7 chart, including its older $600 million family figure, is collapsed inside a clearly dated historical section. Its original figures are preserved.
 
