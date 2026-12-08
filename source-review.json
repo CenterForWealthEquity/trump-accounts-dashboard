@@ -1,0 +1,249 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-08T16:28:13.042Z",
+  "status": "attention",
+  "mode": "review-required",
+  "summary": {
+    "pagesReached": 21,
+    "claimsVerified": 8,
+    "claimsExpected": 8,
+    "unverifiedClaims": 0,
+    "newReports": 1,
+    "fetchFailures": 1,
+    "ambiguousReports": 0,
+    "proposedChanges": 0
+  },
+  "unverifiedMetricIds": [],
+  "checks": [
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/news-releases-for-current-month",
+      "status": "page-reachable",
+      "publishedDate": null,
+      "detail": "Source index reached; 12 candidate reports found. Reachability does not verify a claim.",
+      "verifiedMetricIds": [],
+      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+    },
+    {
+      "name": "Treasury releases",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "status": "page-reachable",
+      "publishedDate": null,
+      "detail": "Source index reached; 0 candidate reports found. Reachability does not verify a claim.",
+      "verifiedMetricIds": [],
+      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+    },
+    {
+      "name": "White House releases",
+      "url": "https://www.whitehouse.gov/releases/",
+      "status": "page-reachable",
+      "publishedDate": null,
+      "detail": "Source index reached; 2 candidate reports found. Reachability does not verify a claim.",
+      "verifiedMetricIds": [],
+      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+    },
+    {
+      "name": "Trump Accounts news",
+      "url": "https://trumpaccounts.gov/",
+      "status": "page-reachable",
+      "publishedDate": null,
+      "detail": "Source index reached; 0 candidate reports found. Reachability does not verify a claim.",
+      "verifiedMetricIds": [],
+      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+    },
+    {
+      "name": "SpaceX investor updates",
+      "url": "https://ir.spacex.com/updates/default.aspx",
+      "status": "fetch-failed",
+      "publishedDate": null,
+      "detail": "Source returned HTTP 403",
+      "verifiedMetricIds": [],
+      "detailEs": "No se pudo consultar la fuente. Se conservan las cifras aprobadas. La fuente respondió con el código HTTP 403."
+    },
+    {
+      "name": "Program family milestone",
+      "url": "https://trumpaccounts.gov/news/friends-and-family-contributions-cross-one-billion/",
+      "status": "page-reachable",
+      "publishedDate": "2026-11-24",
+      "detail": "Dated candidate figures found; proposed changes require review.",
+      "verifiedMetricIds": [],
+      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+    },
+    {
+      "name": "Slootman announcement",
+      "url": "https://trumpaccounts.gov/news/trump-accounts-announces-slootman-family-donation-to-montana-children/",
+      "status": "page-reachable",
+      "publishedDate": "2026-11-19",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "verifiedMetricIds": [],
+      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+    },
+    {
+      "name": "SpaceX stock commitment",
+      "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx",
+      "status": "page-reachable",
+      "publishedDate": "2026-11-25",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "verifiedMetricIds": [],
+      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+    },
+    {
+      "name": "White House",
+      "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+      "status": "claim-verified",
+      "publishedDate": "2026-12-01",
+      "detail": "6 approved claims match this dated source.",
+      "verifiedMetricIds": [
+        "deposits",
+        "accounts",
+        "automatic",
+        "funded",
+        "family",
+        "companies"
+      ],
+      "detailEs": "6 afirmaciones aprobadas coinciden con esta fuente y su fecha."
+    },
+    {
+      "name": "White House",
+      "url": "https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/",
+      "status": "claim-verified",
+      "publishedDate": "2026-10-07",
+      "detail": "2 approved claims match this dated source.",
+      "verifiedMetricIds": [
+        "federal",
+        "philanthropy"
+      ],
+      "detailEs": "2 afirmaciones aprobadas coinciden con esta fuente y su fecha."
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/irs-reminder-get-ready-now-for-2027-filing-season",
+      "status": "new-report-found",
+      "publishedDate": "2026-12-07",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "verifiedMetricIds": [],
+      "detailEs": "Se encontró un informe nuevo. Revisa la fecha, las unidades y el estado del pago antes de publicar cambios."
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/irs-reminder-savers-match-begins-in-2027",
+      "status": "page-reachable",
+      "publishedDate": "2026-12-03",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "verifiedMetricIds": [],
+      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/irs-announces-new-resources-for-the-federal-scholarship-tax-credit",
+      "status": "page-reachable",
+      "publishedDate": "2026-12-02",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "verifiedMetricIds": [],
+      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/irs-marks-10-years-of-individual-online-account",
+      "status": "page-reachable",
+      "publishedDate": "2026-12-02",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "verifiedMetricIds": [],
+      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/irs-security-summit-urge-taxpayers-tax-pros-to-pause-verify-report",
+      "status": "page-reachable",
+      "publishedDate": "2026-11-30",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "verifiedMetricIds": [],
+      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/interest-rates-increase-for-the-first-quarter-of-2027",
+      "status": "page-reachable",
+      "publishedDate": "2026-11-24",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "verifiedMetricIds": [],
+      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/irs-announces-2027-tax-counseling-for-the-elderly-and-volunteer-income-tax-assistance-program-grants",
+      "status": "page-reachable",
+      "publishedDate": "2026-11-18",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "verifiedMetricIds": [],
+      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/irs-advisory-council-issues-annual-public-report",
+      "status": "page-reachable",
+      "publishedDate": "2026-11-18",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "verifiedMetricIds": [],
+      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/treasury-irs-issue-final-rules-to-help-hardworking-americans-build-a-financially-secure-retirement",
+      "status": "page-reachable",
+      "publishedDate": "2026-11-17",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "verifiedMetricIds": [],
+      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/irs-reminder-take-steps-now-to-make-tax-filing-in-2027-easier",
+      "status": "page-reachable",
+      "publishedDate": "2026-11-16",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "verifiedMetricIds": [],
+      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/irs-issues-frequently-asked-questions-about-the-low-income-communities-bonus-credit-amount-program",
+      "status": "page-reachable",
+      "publishedDate": "2026-11-13",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "verifiedMetricIds": [],
+      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/irs-appoints-10-new-members-to-electronic-tax-administration-advisory-committee",
+      "status": "page-reachable",
+      "publishedDate": "2026-11-13",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "verifiedMetricIds": [],
+      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+    }
+  ],
+  "proposals": [],
+  "announcements": [
+    {
+      "id": "https://www.irs.gov/newsroom/irs-reminder-get-ready-now-for-2027-filing-season",
+      "url": "https://www.irs.gov/newsroom/irs-reminder-get-ready-now-for-2027-filing-season",
+      "publishedDate": "2026-12-07",
+      "title": "IRS reminder: Get Ready now for 2027 filing season | Internal Revenue Service",
+      "kind": "unclassified",
+      "status": "reviewed-no-change",
+      "note": "Reviewed December 8, 2026: an eligibility reminder for the one-time $1,000 federal contribution. It publishes no new national account figures, contribution totals or donor payment totals.",
+      "noteEs": "Revisado el 8 de diciembre de 2026: recordatorio de elegibilidad para el aporte federal único de $1,000. No publica nuevas cifras nacionales de cuentas, totales de aportes ni totales de pagos de donantes."
+    }
+  ],
+  "allowedHosts": [
+    "www.irs.gov",
+    "home.treasury.gov",
+    "www.whitehouse.gov",
+    "trumpaccounts.gov",
+    "ir.spacex.com"
+  ],
+  "reviewId": "73fd738bd60548657034",
+  "instructions": "Changes are proposals. Review publication dates, qualifiers, source excerpts and donor payment status before merging. No live approved figure is rewritten by a check."
+}

@@ -5,10 +5,10 @@
       "label": "Total contributions received",
       "value": 9000000000,
       "unit": "USD",
-      "qualifier": "nearly",
-      "asOf": "2026-10-29",
-      "source": "https://www.irs.gov/newsroom/frank-bisignano-donates-to-trump-accounts-for-children-in-brooklyn-ny",
-      "sourceLabel": "IRS"
+      "qualifier": "over",
+      "asOf": "2026-12-01",
+      "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+      "sourceLabel": "White House"
     },
     {
       "id": "federal",
@@ -23,11 +23,11 @@
     {
       "id": "family",
       "label": "Family & friend contributions",
-      "value": 600000000,
+      "value": 1000000000,
       "unit": "USD",
       "qualifier": "over",
-      "asOf": "2026-10-07",
-      "source": "https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/",
+      "asOf": "2026-12-01",
+      "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
       "sourceLabel": "White House"
     },
     {
@@ -46,9 +46,9 @@
       "value": 70000000,
       "unit": "accounts",
       "qualifier": "nearly",
-      "asOf": "2026-10-29",
-      "source": "https://www.irs.gov/newsroom/irs-achieved-historic-performance-in-2026-for-american-taxpayers-efficiently-delivering-new-tax-benefits-to-working-families",
-      "sourceLabel": "IRS"
+      "asOf": "2026-12-01",
+      "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+      "sourceLabel": "White House"
     },
     {
       "id": "automatic",
@@ -56,18 +56,18 @@
       "value": 60000000,
       "unit": "accounts",
       "qualifier": "over",
-      "asOf": "2026-10-07",
-      "source": "https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/",
+      "asOf": "2026-12-01",
+      "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
       "sourceLabel": "White House"
     },
     {
       "id": "companies",
       "label": "Companies committed",
-      "value": 70,
+      "value": 100,
       "unit": "companies",
       "qualifier": "over",
-      "asOf": "2026-10-07",
-      "source": "https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/",
+      "asOf": "2026-12-01",
+      "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
       "sourceLabel": "White House"
     },
     {
@@ -76,9 +76,9 @@
       "value": 27000000,
       "unit": "accounts",
       "qualifier": "over",
-      "asOf": "2026-10-29",
-      "source": "https://www.irs.gov/newsroom/frank-bisignano-donates-to-trump-accounts-for-children-in-brooklyn-ny",
-      "sourceLabel": "IRS"
+      "asOf": "2026-12-01",
+      "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+      "sourceLabel": "White House"
     }
   ],
   "states": [
@@ -341,195 +341,195 @@
   "stateAsOf": "2026-07-30",
   "stateSource": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20026.htm",
   "statePublished": "2026-09-30",
-  "checkedAt": "2026-11-16T06:19:18.216Z",
-  "status": "success",
+  "checkedAt": "2026-12-08T16:28:13.042Z",
+  "status": "partial",
   "changes": 0,
   "checks": [
-    {
-      "name": "The White House",
-      "url": "https://www.whitehouse.gov/releases/",
-      "status": "ok",
-      "outcome": "discovered",
-      "detail": "Release index reached; 0 candidate reports found. This does not verify a figure."
-    },
-    {
-      "name": "U.S. Treasury",
-      "url": "https://home.treasury.gov/news/press-releases",
-      "status": "ok",
-      "outcome": "discovered",
-      "detail": "Release index reached; 0 candidate reports found. This does not verify a figure."
-    },
     {
       "name": "IRS news releases",
       "url": "https://www.irs.gov/newsroom/news-releases-for-current-month",
       "status": "ok",
-      "outcome": "discovered",
-      "detail": "Release index reached; 11 candidate reports found. This does not verify a figure."
+      "outcome": "unverified",
+      "detail": "Source index reached; 12 candidate reports found. Reachability does not verify a claim.",
+      "metrics": []
     },
     {
-      "name": "Internal Revenue Service",
-      "url": "https://www.irs.gov/trumpaccounts",
+      "name": "Treasury releases",
+      "url": "https://home.treasury.gov/news/press-releases",
       "status": "ok",
-      "outcome": "discovered",
-      "detail": "Release index reached; 1 candidate reports found. This does not verify a figure."
+      "outcome": "unverified",
+      "detail": "Source index reached; 0 candidate reports found. Reachability does not verify a claim.",
+      "metrics": []
     },
     {
-      "name": "IRS",
-      "url": "https://www.irs.gov/newsroom/frank-bisignano-donates-to-trump-accounts-for-children-in-brooklyn-ny",
+      "name": "White House releases",
+      "url": "https://www.whitehouse.gov/releases/",
+      "status": "ok",
+      "outcome": "unverified",
+      "detail": "Source index reached; 2 candidate reports found. Reachability does not verify a claim.",
+      "metrics": []
+    },
+    {
+      "name": "Trump Accounts news",
+      "url": "https://trumpaccounts.gov/",
+      "status": "ok",
+      "outcome": "unverified",
+      "detail": "Source index reached; 0 candidate reports found. Reachability does not verify a claim.",
+      "metrics": []
+    },
+    {
+      "name": "SpaceX investor updates",
+      "url": "https://ir.spacex.com/updates/default.aspx",
+      "status": "error",
+      "outcome": "unverified",
+      "detail": "Source returned HTTP 403",
+      "metrics": []
+    },
+    {
+      "name": "Program family milestone",
+      "url": "https://trumpaccounts.gov/news/friends-and-family-contributions-cross-one-billion/",
+      "status": "ok",
+      "outcome": "unverified",
+      "detail": "Dated candidate figures found; proposed changes require review.",
+      "metrics": []
+    },
+    {
+      "name": "Slootman announcement",
+      "url": "https://trumpaccounts.gov/news/trump-accounts-announces-slootman-family-donation-to-montana-children/",
+      "status": "ok",
+      "outcome": "unverified",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "metrics": []
+    },
+    {
+      "name": "SpaceX stock commitment",
+      "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx",
+      "status": "ok",
+      "outcome": "unverified",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "metrics": []
+    },
+    {
+      "name": "White House",
+      "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
       "status": "ok",
       "outcome": "verified",
+      "detail": "6 approved claims match this dated source.",
       "metrics": [
         "deposits",
         "accounts",
-        "funded"
-      ],
-      "detail": "Report dated 2026-10-29; 3 supported figures read: Total contributions received, Accounts created, Accounts with contributions."
+        "automatic",
+        "funded",
+        "family",
+        "companies"
+      ]
     },
     {
       "name": "White House",
       "url": "https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/",
       "status": "ok",
       "outcome": "verified",
+      "detail": "2 approved claims match this dated source.",
       "metrics": [
-        "accounts",
-        "automatic",
-        "deposits",
         "federal",
-        "family",
-        "philanthropy",
-        "companies"
-      ],
-      "detail": "Report dated 2026-10-07; 7 supported figures read: Accounts created, Created automatically, Total contributions received, Federal seed contributions, Family & friend contributions, Philanthropic gifts deposited, Companies committed."
+        "philanthropy"
+      ]
     },
     {
-      "name": "IRS",
-      "url": "https://www.irs.gov/newsroom/irs-achieved-historic-performance-in-2026-for-american-taxpayers-efficiently-delivering-new-tax-benefits-to-working-families",
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/irs-reminder-get-ready-now-for-2027-filing-season",
       "status": "ok",
-      "outcome": "verified",
-      "metrics": [
-        "accounts",
-        "funded"
-      ],
-      "detail": "Report dated 2026-10-29; 2 supported figures read: Accounts created, Accounts with contributions."
+      "outcome": "discovered",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "metrics": []
     },
     {
-      "name": "U.S. Treasury",
-      "url": "https://home.treasury.gov/news/press-releases/sb0642/",
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/irs-reminder-savers-match-begins-in-2027",
       "status": "ok",
-      "outcome": "no-figures",
-      "metrics": [],
-      "detail": "Page dated 2026-10-01 reached; no supported national figures extracted. This is not a figure verification."
+      "outcome": "unverified",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "metrics": []
     },
     {
-      "name": "IRS",
-      "url": "https://www.irs.gov/trumpaccounts",
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/irs-announces-new-resources-for-the-federal-scholarship-tax-credit",
       "status": "ok",
-      "outcome": "no-figures",
-      "metrics": [],
-      "detail": "Page dated 2025-12-04 reached; no supported national figures extracted. This is not a figure verification."
+      "outcome": "unverified",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "metrics": []
     },
     {
-      "name": "IRS",
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/irs-marks-10-years-of-individual-online-account",
+      "status": "ok",
+      "outcome": "unverified",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "metrics": []
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/irs-security-summit-urge-taxpayers-tax-pros-to-pause-verify-report",
+      "status": "ok",
+      "outcome": "unverified",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "metrics": []
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/interest-rates-increase-for-the-first-quarter-of-2027",
+      "status": "ok",
+      "outcome": "unverified",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "metrics": []
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/irs-announces-2027-tax-counseling-for-the-elderly-and-volunteer-income-tax-assistance-program-grants",
+      "status": "ok",
+      "outcome": "unverified",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "metrics": []
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/irs-advisory-council-issues-annual-public-report",
+      "status": "ok",
+      "outcome": "unverified",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "metrics": []
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/treasury-irs-issue-final-rules-to-help-hardworking-americans-build-a-financially-secure-retirement",
+      "status": "ok",
+      "outcome": "unverified",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "metrics": []
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/irs-reminder-take-steps-now-to-make-tax-filing-in-2027-easier",
+      "status": "ok",
+      "outcome": "unverified",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "metrics": []
+    },
+    {
+      "name": "IRS news releases",
       "url": "https://www.irs.gov/newsroom/irs-issues-frequently-asked-questions-about-the-low-income-communities-bonus-credit-amount-program",
       "status": "ok",
-      "outcome": "no-figures",
-      "metrics": [],
-      "detail": "Page dated 2026-11-13 reached; no supported national figures extracted. This is not a figure verification."
+      "outcome": "unverified",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "metrics": []
     },
     {
-      "name": "Internal Revenue Service",
-      "url": "https://www.irs.gov/faqs/trump-accounts-frequently-asked-questions",
-      "status": "ok",
-      "outcome": "no-figures",
-      "metrics": [],
-      "detail": "Page dated 2026-10-21 reached; no supported national figures extracted. This is not a figure verification."
-    },
-    {
-      "name": "IRS",
+      "name": "IRS news releases",
       "url": "https://www.irs.gov/newsroom/irs-appoints-10-new-members-to-electronic-tax-administration-advisory-committee",
       "status": "ok",
-      "outcome": "no-figures",
-      "metrics": [],
-      "detail": "Page dated 2026-11-13 reached; no supported national figures extracted. This is not a figure verification."
-    },
-    {
-      "name": "IRS",
-      "url": "https://www.irs.gov/newsroom/irs-shares-agency-financial-report-for-fiscal-year-2026",
-      "status": "ok",
-      "outcome": "no-figures",
-      "metrics": [],
-      "detail": "Page dated 2026-11-12 reached; no supported national figures extracted. This is not a figure verification."
-    },
-    {
-      "name": "IRS",
-      "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
-      "status": "ok",
-      "outcome": "no-figures",
-      "metrics": [],
-      "detail": "Page dated 2026-11-12 reached; no supported national figures extracted. This is not a figure verification."
-    },
-    {
-      "name": "IRS",
-      "url": "https://www.irs.gov/newsroom/irs-reminder-permanent-charitable-contribution-deduction-begins-for-returns-filed-next-year-for-taxpayers-who-do-not-itemize",
-      "status": "ok",
-      "outcome": "no-figures",
-      "metrics": [],
-      "detail": "Page dated 2026-11-10 reached; no supported national figures extracted. This is not a figure verification."
-    },
-    {
-      "name": "IRS",
-      "url": "https://www.irs.gov/newsroom/irs-expands-tax-pro-account-for-business-client-payments",
-      "status": "ok",
-      "outcome": "no-figures",
-      "metrics": [],
-      "detail": "Page dated 2026-11-06 reached; no supported national figures extracted. This is not a figure verification."
-    },
-    {
-      "name": "IRS",
-      "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
-      "status": "ok",
-      "outcome": "no-figures",
-      "metrics": [],
-      "detail": "Page dated 2026-11-05 reached; no supported national figures extracted. This is not a figure verification."
-    },
-    {
-      "name": "IRS",
-      "url": "https://www.irs.gov/newsroom/treasury-irs-announce-opportunity-zones-designations-for-over-6500-communities-across-america",
-      "status": "ok",
-      "outcome": "no-figures",
-      "metrics": [],
-      "detail": "Page dated 2026-11-05 reached; no supported national figures extracted. This is not a figure verification."
-    },
-    {
-      "name": "IRS",
-      "url": "https://www.irs.gov/newsroom/irs-nationwide-tax-forum-online-offers-new-2026-seminars",
-      "status": "ok",
-      "outcome": "no-figures",
-      "metrics": [],
-      "detail": "Page dated 2026-11-04 reached; no supported national figures extracted. This is not a figure verification."
-    },
-    {
-      "name": "IRS",
-      "url": "https://www.irs.gov/newsroom/irs-reminder-tax-professionals-should-renew-their-ptins-for-2027",
-      "status": "ok",
-      "outcome": "no-figures",
-      "metrics": [],
-      "detail": "Page dated 2026-11-04 reached; no supported national figures extracted. This is not a figure verification."
-    },
-    {
-      "name": "IRS",
-      "url": "https://www.irs.gov/newsroom/news-release-and-fact-sheet-archive",
-      "status": "ok",
-      "outcome": "no-figures",
-      "metrics": [],
-      "detail": "Page dated 2017-04-03 reached; no supported national figures extracted. This is not a figure verification."
-    },
-    {
-      "name": "State enrollment table",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20026.htm",
-      "status": "ok",
-      "outcome": "verified",
-      "detail": "Verified 51 jurisdictions in Table 2. Historical cutoff remains before 2026-07-30; published 2026-09-30."
+      "outcome": "unverified",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "metrics": []
     }
   ],
   "schedule": "Daily at 9:00 a.m. Eastern",
@@ -554,6 +554,6 @@
       "companies",
       "funded"
     ],
-    "stateVerified": true
+    "stateVerified": false
   }
 }

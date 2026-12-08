@@ -1,36 +1,69 @@
 # Living Cities Dashboard — GitHub Pages edition
 
-This folder is ready to host. It contains the finished website, not a server project. **No npm install, Python service or build command is needed on GitHub.**
+This is the **December 8, 2026** source-reviewed release. The dashboard opens at `index.html`; the equity simulator and opportunity planner are included in the same folder. The finished website needs no npm install, Python service or build command on GitHub Pages.
 
-The dashboard opens at `index.html`. Its internal folders also contain the equity simulator, opportunity planner, English/Spanish interface, illustrations, presentations and public reference datasets. Keep the folder contents together.
+Publication target: **https://centerforwealthequity.github.io/trump-accounts-dashboard/**. The repository's Actions tab records the deployment status. Copying this folder alone does not publish a website.
 
-## Publish in five steps
+## What changed in this release
+
+- **Updated public figures:** the December 1 White House report supports more than $9 billion in contributions, more than $1 billion from family and friends, and more than 100 companies committed. Each figure keeps its qualifier, source and reporting date. The October 7 funding-source breakdown remains a separate historical report.
+- **Contribution and payment timeline:** cash gifts, stock commitments and employer benefits show their eligibility, announcement/deposit dates and known payment status. A stock commitment is not converted into cash received. Missing aggregate commitments or paid amounts remain undisclosed rather than estimated.
+- **Source review with evidence:** the dashboard shows which claims were confirmed, which pages were only reached and which requests failed. The included GitHub Actions workflow can check approved official sources and propose changes for a maintainer to review.
+
+The existing design, illustrations, company directory, six simulator plans, English/Spanish interface, themes, presentations and browser-saved planner are retained.
+
+## Publish the folder when you are ready
 
 1. Create an empty repository on GitHub. Choose a public repository if you use GitHub Free.
-2. Open that repository in GitHub Desktop and clone it to your computer.
-3. Copy **all the contents of this folder** into the cloned repository. `index.html`, `assets`, `opportunity-data` and `.nojekyll` must be directly inside the repository. Keep `.nojekyll` even though its name starts with a dot. Do not put the ZIP file or an extra containing folder in the repository.
-4. In GitHub Desktop, commit the files to `main`, then click **Push origin**. This sends the whole project together; you do not need to upload files individually.
-5. On GitHub, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, then **main** and **/(root)**. Click **Save**. When deployment finishes, GitHub displays the website link on that page.
+2. Open it in GitHub Desktop and clone it to your computer.
+3. Copy **all the contents of this folder** into the cloned repository. `index.html`, `assets`, `opportunity-data`, `scripts`, `.github` and `.nojekyll` must be directly inside the repository. Keep the items whose names begin with a dot. Do not upload the ZIP or an extra containing folder as the website.
+4. Commit the files to `main`, then click **Push origin** in GitHub Desktop. All files are sent together.
+5. On GitHub, open **Settings → Pages**. Select **Deploy from a branch**, then **main** and **/(root)**. Save. GitHub displays the live website link after deployment finishes.
 
-This package uses relative asset paths and works under your chosen repository name. It also works at a user-site root or a custom domain. You do not need to change a repository name inside the JavaScript.
+The website uses relative asset paths, so your repository name does not need to be inserted into the JavaScript. It works under a repository path, a user-site root or a custom domain.
 
-GitHub instructions: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+GitHub Pages setup: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 
-## What works
+## What the December 8 checks establish
 
-- Public-data dashboard, sources, contribution graphics and company directory.
-- Interactive equity simulator, all six funding plans, editable amounts, projections and live explanations.
-- English and Spanish interface, themes and presentations.
-- Three recorded English videos with captions and posters.
-- Opportunity planner, state/directory filters, browser-saved shortlist, notes, follow-ups and exports.
+The source review ran on **December 8, 2026 at 11:28 a.m. Eastern**. All **eight national claims** remain supported by their original dated reports. The latest national contribution/account report remains December 1. The package includes **30 saved source checks**.
 
-## How this hosted edition handles data and audio
+The broader review reached **21 pages**, confirmed **8 of 8 national claims**, proposed **no metric changes**, found **one newer report**, and recorded **one failed request** to the SpaceX investor index. The SpaceX announcement article itself was reached. The December 7 IRS filing-season reminder was reviewed and reiterates eligibility without publishing new national figures or donor payment totals. The review remains marked **Some sources need attention** because a successful claim verification does not mean every additional request succeeded.
 
-**Public figures are a saved snapshot.** The snapshot was exported for this release on November 28, 2026. Its original saved source check is November 16, 2026. Individual metrics keep their own reporting dates; this release does not claim a new source review. The included history contains 29 saved checks. GitHub Pages does not run the original daily source collector. Use **View sources** to inspect the saved evidence.
+Donor benefits and payment statuses were rechecked on December 8. A review date does not imply a new donation or payment. No newer employer-wide paid aggregate or replacement state enrollment table was found. State figures remain historical Forms 4547 processed before July 30, 2026; the automated national-claims parser does not independently re-verify that table.
 
-**Live narration uses your browser's voices.** The spoken explanation is generated from the selected plan, amounts and language. Changes stop outdated narration. Your device must provide a voice in the selected language. If it does not, the page explains that and keeps the current written explanation available. The local app's Python/Piper voice service cannot run on GitHub Pages. Recorded video sound is included in the videos.
+These are saved checks, not a promise that all sources are reachable now. A report date belongs to the source publication; a check date records when the monitor examined it. Packaging or reloading the website does not make a figure newer.
 
-**Plans and notes are stored in the current browser.** They are not shared between devices. Use the app's exports to keep a backup. This edition has no shared team database, sign-in service or server API.
+## Optional daily source-review workflow
+
+`.github/workflows/source-review.yml` runs on GitHub Actions, independently of the static website. Its schedule is **14:23 UTC daily**: 9:23 a.m. Eastern during standard time and 10:23 a.m. during daylight time. It can also be started manually from the repository's Actions tab.
+
+The workflow uses Node 24 and the two included runtime scripts. It needs no npm installation or secret API key. GitHub supplies the job's temporary token. The job requests repository-content and pull-request write permissions so it can create a review branch and PR. Repository policy must allow Actions to create pull requests; the owner can configure that in **Settings → Actions → General → Workflow permissions**.
+
+The check reads `monitor-snapshot.json`, `funding-ledger.json`, `check-history.json` and `source-review.json` from the repository root. Proposed changes are written to a separate `codex/source-review-…` branch. A proposed snapshot and its history entry share the same check timestamp; the history retains up to 30 entries. A proposed family milestone is also kept consistent with the funding ledger. **No proposed figure is merged or published automatically.** A maintainer must inspect the source dates, excerpts, qualifiers and payment status, then merge the PR before GitHub Pages serves the approved update.
+
+When no metric changes or new reports are found, the workflow keeps its evidence in the run's **official-source-review** artifact. It does not commit a new timestamp to the live site just because a check ran. Failed or ambiguous requests retain the approved figures. Newly found donor or stock announcements require manual review; the parser does not infer a paid amount or stock valuation.
+
+To run an evidence-only check from the hosting repository root:
+
+```sh
+node scripts/source-review.mjs --site-dir .
+```
+
+This refreshes the review report and `.source-review` evidence locally while retaining approved figures. The `--prepare-pr` option is for a separate review branch. In the editable authoring project, public JSON files live under `public`, so use `--site-dir public` there.
+
+Two regression checks are included for maintainers:
+
+```sh
+node scripts/check-source-review.mjs
+node scripts/check-source-review-cli.mjs
+```
+
+## Audio, calculations and saved plans
+
+The simulator and live presentation use the current selected plan and edited amounts. Live English/Spanish narration uses voices available in the visitor's browser or device. Changing the plan, amounts or language stops outdated narration. If a matching voice is unavailable, the page explains that and retains the current written explanation. The original local app's Python/Piper service cannot run on GitHub Pages. Recorded English video sound, captions and posters are included.
+
+Personal shortlists, notes, follow-ups and pilot results stay in the current browser. They are not shared across devices; use the app's exports for a backup. This edition has no sign-in API or shared team database.
 
 ## Folder guide
 
@@ -40,21 +73,25 @@ GitHub instructions: https://docs.github.com/en/pages/getting-started-with-githu
 | `equity-simulator/` | Interactive simulator |
 | `opportunity-planner/` | Opportunity planner |
 | `program-monitor/` | Additional dashboard entry |
-| `assets/` | Finished JavaScript and styles |
-| `visuals/` | Dashboard illustrations |
-| `opportunity-data/` | Public planner datasets and audits |
-| `monitor-snapshot.json` | Saved public figures and source-check details |
+| `assets/` and `visuals/` | Finished styles, JavaScript and illustrations |
+| `opportunity-data/` | Public planner datasets and source audits |
+| `monitor-snapshot.json` | Approved public figures and saved check details |
 | `check-history.json` | Saved source-check history |
+| `funding-ledger.json` | Reviewed contribution/payment timeline and family milestone |
+| `source-review.json` | Latest included broader source review |
 | `equity-lesson-*` | Current recorded examples, posters and captions |
-| `.nojekyll` | Tells GitHub Pages to serve the finished files directly |
+| `scripts/` | Two source-review runtime scripts and two regression checks |
+| `.github/workflows/source-review.yml` | Review-only automation for GitHub Actions |
+| `.nojekyll` | Serves the finished website files directly |
 
-The ZIP is for transferring the folder. Extract it before copying its contents into your repository. Changing a saved public data file does not update compiled company copy or simulator code; design or code changes require rebuilding the separate authoring project.
+Keep the folder contents together. The ZIP is for transfer; extract it before adding the contents to your repository. Data-only updates read from the public JSON files do not require rebuilding the website. Design, simulator-code or compiled company-copy changes require rebuilding the separate authoring project.
 
 ## If something looks wrong
 
-- **GitHub displays this README instead of the app:** open the website link from Settings → Pages. A repository's Code tab displays source files and its README.
-- **The website shows 404:** confirm Pages uses `main` and `/(root)`, and that `index.html` is directly in the repository root. Wait for the Pages deployment to complete.
-- **The ZIP cannot upload through the browser:** extract it and use GitHub Desktop as described above. Do not upload the ZIP as the website.
-- **Audio is silent or no Spanish voice is listed:** select an available voice for the chosen language, or use the written explanation. Browser/device voice support varies.
+- **GitHub shows this README instead of the dashboard:** open the website link from Settings → Pages. The repository's Code tab displays files and its README.
+- **The website returns 404:** confirm `index.html` is directly in the repository root and Pages uses `main` and `/(root)`. Wait for deployment to finish.
+- **The ZIP will not upload in the browser:** extract it and use GitHub Desktop. Uploading the ZIP alone does not install its contents as the website.
+- **The automation cannot open a PR:** inspect the Actions log and repository workflow permissions. A rejected PR request does not merge or publish data.
+- **Audio is silent or no Spanish voice appears:** choose an available voice for that language, or use the written explanation. Device/browser support varies.
 
 This is an independent presentation of public data, not an official U.S. government website. Simulations are conditional scenarios, not forecasts or guaranteed investment returns.

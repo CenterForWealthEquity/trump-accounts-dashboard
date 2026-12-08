@@ -1,0 +1,68 @@
+name: Review official data sources
+on:
+  schedule:
+    - cron: '23 14 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: official-source-review
+  cancel-in-progress: false
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Check approved official sources
+        run: node scripts/source-review.mjs --site-dir . --prepare-pr
+      - name: Retain check evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: official-source-review
+          path: |
+            source-review.json
+            .source-review/
+          include-hidden-files: true
+      - name: Propose reviewed data update
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          REVIEW_ID=$(node -p "JSON.parse(require('fs').readFileSync('source-review.json','utf8')).reviewId")
+          METRIC_CHANGES=$(node -p "JSON.parse(require('fs').readFileSync('source-review.json','utf8')).summary.proposedChanges")
+          NEW_REPORTS=$(node -p "JSON.parse(require('fs').readFileSync('source-review.json','utf8')).summary.newReports")
+          if [ "$METRIC_CHANGES" = "0" ] && [ "$NEW_REPORTS" = "0" ]; then
+            echo 'No proposed metric changes or new reports. Evidence is available in the workflow artifact.'
+            exit 0
+          fi
+          BRANCH="codex/source-review-$REVIEW_ID"
+          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null 2>&1; then
+            EXISTING_PR=$(gh pr list --state all --head "$BRANCH" --json number --jq 'length')
+            if [ "$EXISTING_PR" != "0" ]; then
+              echo "This evidence set already has a review: $BRANCH"
+              exit 0
+            fi
+            echo "The branch exists but has no PR; retrying its review request."
+          else
+            git switch -c "$BRANCH"
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add source-review.json monitor-snapshot.json
+            if [ -f funding-ledger.json ]; then git add funding-ledger.json; fi
+            if [ -f check-history.json ]; then git add check-history.json; fi
+            git commit -m "Propose official-source updates ($REVIEW_ID)"
+            git push origin "$BRANCH"
+          fi
+          if ! gh pr create --base "${{ github.event.repository.default_branch }}" --head "$BRANCH" \
+            --title 'Review newly reported Trump Accounts data' --body-file .source-review/review.md; then
+            echo '::error::The review branch and evidence were retained, but GitHub blocked PR creation. An administrator may need to allow GitHub Actions to create pull requests in Settings → Actions → General → Workflow permissions. No data was merged or published.'
+            exit 1
+          fi

@@ -1,0 +1,408 @@
+{
+  "version": 1,
+  "reviewedOn": "2026-12-08",
+  "familyMilestone": {
+    "value": 1000000000,
+    "qualifier": "over",
+    "asOf": "2026-12-01",
+    "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/"
+  },
+  "records": [
+    {
+      "id": "dell",
+      "name": "Michael & Susan Dell",
+      "kind": "philanthropy",
+      "asset": "cash",
+      "status": "deposits-reported",
+      "benefit": {
+        "en": "$250 per eligible child",
+        "es": "$250 por niño elegible"
+      },
+      "eligibility": {
+        "en": "Selected children born in 2016–2024, using the administrator’s ZIP-code rules.",
+        "es": "Niños seleccionados nacidos en 2016–2024, según las reglas de códigos postales del administrador."
+      },
+      "detail": {
+        "en": "The December 1 White House report explicitly states $6.25 billion already deposited for 25 million children. This is a reported aggregate, not an independently audited account-by-account reconciliation. The administrator separately describes reserved foster-care funds.",
+        "es": "El informe de la Casa Blanca del 1 de diciembre afirma expresamente que ya se depositaron $6.25 mil millones para 25 millones de niños. Es un total publicado, no una conciliación auditada cuenta por cuenta. El administrador describe por separado fondos de crianza reservados."
+      },
+      "aggregateCommitment": {
+        "amount": 6250000000,
+        "unit": "USD",
+        "qualifier": "exact"
+      },
+      "actualPaid": {
+        "amount": 6250000000,
+        "unit": "USD",
+        "qualifier": "exact"
+      },
+      "events": [
+        {
+          "date": null,
+          "type": "commitment",
+          "title": {
+            "en": "Commitment published",
+            "es": "Compromiso publicado"
+          },
+          "detail": {
+            "en": "$6.25 billion committed for the $250-per-child program.",
+            "es": "$6.25 mil millones comprometidos para el programa de $250 por niño."
+          },
+          "sourceUrl": "https://investamerica.org/check-dell-250-eligibility/"
+        },
+        {
+          "date": "2026-10-09",
+          "type": "deposit-report",
+          "title": {
+            "en": "Deposits reported by this date",
+            "es": "Depósitos informados para esta fecha"
+          },
+          "detail": {
+            "en": "Program deposits reported complete for selected children; reserved foster-care funding has separate timing.",
+            "es": "Se informan depósitos realizados para los niños seleccionados; los fondos de crianza reservados tienen un calendario separado."
+          },
+          "sourceUrl": "https://investamerica.org/check-dell-250-eligibility/"
+        },
+        {
+          "date": "2026-12-01",
+          "type": "deposit-report",
+          "title": {
+            "en": "Reported paid total reaffirmed",
+            "es": "Total pagado publicado reafirmado"
+          },
+          "detail": {
+            "en": "The White House states $250 already deposited for 25 million children, totaling $6.25 billion. This is the report date, not a new payment date.",
+            "es": "La Casa Blanca informa $250 ya depositados para 25 millones de niños, por un total de $6.25 mil millones. Es la fecha del informe, no una nueva fecha de pago."
+          },
+          "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Dell gift administrator report",
+            "es": "Informe del administrador del aporte Dell"
+          },
+          "url": "https://investamerica.org/check-dell-250-eligibility/",
+          "publishedDate": null
+        },
+        {
+          "label": {
+            "en": "White House December 1 program report",
+            "es": "Informe del programa de la Casa Blanca del 1 de diciembre"
+          },
+          "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+          "publishedDate": "2026-12-01"
+        }
+      ],
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "id": "shotwell",
+      "name": "Gwynne & Robert Shotwell",
+      "kind": "personal-stock",
+      "asset": "shares",
+      "status": "committed",
+      "benefit": {
+        "en": "One SpaceX share per selected child",
+        "es": "Una acción de SpaceX por niño seleccionado"
+      },
+      "eligibility": {
+        "en": "Selected children born in 2009–2015; the administrator publishes ZIP-code eligibility.",
+        "es": "Niños seleccionados nacidos en 2009–2015; el administrador publica la elegibilidad por código postal."
+      },
+      "detail": {
+        "en": "SpaceX’s November 25 release describes Gwynne Shotwell’s separate personal gift of over 2 million shares. The administrator says eligibility notifications do not mean shares have arrived. No dollar valuation or completed aggregate payment is disclosed.",
+        "es": "El comunicado de SpaceX del 25 de noviembre describe el aporte personal separado de Gwynne Shotwell de más de 2 millones de acciones. El administrador aclara que una notificación de elegibilidad no confirma la entrega. No se publica una valoración en dólares ni un pago agregado completado."
+      },
+      "aggregateCommitment": {
+        "amount": 2000000,
+        "unit": "shares",
+        "qualifier": "over"
+      },
+      "actualPaid": null,
+      "events": [
+        {
+          "date": "2026-10-30",
+          "type": "announcement",
+          "title": {
+            "en": "Eligibility notifications reported",
+            "es": "Notificaciones de elegibilidad informadas"
+          },
+          "detail": {
+            "en": "The notification identifies eligibility; it is not a share-delivery confirmation.",
+            "es": "La notificación identifica la elegibilidad; no confirma la entrega de acciones."
+          },
+          "sourceUrl": "https://investamerica.org/check-shotwell-spacex-share-eligibility/"
+        },
+        {
+          "date": "2026-11-25",
+          "type": "commitment",
+          "title": {
+            "en": "Personal share gift reaffirmed",
+            "es": "Aporte personal de acciones reafirmado"
+          },
+          "detail": {
+            "en": "The company release states over 2 million shares, separate from SpaceX and Musk commitments.",
+            "es": "La empresa menciona más de 2 millones de acciones, separadas de los compromisos de SpaceX y Musk."
+          },
+          "sourceUrl": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx"
+        },
+        {
+          "date": "2026-12-31",
+          "type": "deadline",
+          "title": {
+            "en": "Administrator’s delivery deadline",
+            "es": "Plazo de entrega del administrador"
+          },
+          "detail": {
+            "en": "The administrator expects delivery by year end; completion remains unconfirmed in the reviewed sources.",
+            "es": "El administrador prevé la entrega antes de finalizar el año; las fuentes revisadas no confirman su finalización."
+          },
+          "sourceUrl": "https://investamerica.org/check-shotwell-spacex-share-eligibility/"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "SpaceX release",
+            "es": "Comunicado de SpaceX"
+          },
+          "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx",
+          "publishedDate": "2026-11-25"
+        },
+        {
+          "label": {
+            "en": "Shotwell gift administrator report",
+            "es": "Informe del administrador del aporte Shotwell"
+          },
+          "url": "https://investamerica.org/check-shotwell-spacex-share-eligibility/",
+          "publishedDate": null
+        }
+      ],
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "id": "bisignano",
+      "name": "Bisignano Family Fund",
+      "kind": "philanthropy",
+      "asset": "cash",
+      "status": "deposits-reported",
+      "benefit": {
+        "en": "$250 per eligible child",
+        "es": "$250 por niño elegible"
+      },
+      "eligibility": {
+        "en": "Children aged 2–8 in Brooklyn ZIP code 11234.",
+        "es": "Niños de 2 a 8 años del código postal 11234 de Brooklyn."
+      },
+      "detail": {
+        "en": "The IRS explicitly reports the donations in children’s accounts on October 29. It does not publish the number of recipients or an aggregate gift amount.",
+        "es": "El IRS informa expresamente que los aportes estaban en las cuentas el 29 de octubre. No publica el número de beneficiarios ni el monto agregado del aporte."
+      },
+      "aggregateCommitment": null,
+      "actualPaid": null,
+      "events": [
+        {
+          "date": "2026-10-29",
+          "type": "announcement",
+          "title": {
+            "en": "Donation announced",
+            "es": "Donación anunciada"
+          },
+          "detail": {
+            "en": "$250 for each child meeting the stated age and ZIP-code criteria.",
+            "es": "$250 para cada niño que cumpla los criterios de edad y código postal."
+          },
+          "sourceUrl": "https://www.irs.gov/newsroom/frank-bisignano-donates-to-trump-accounts-for-children-in-brooklyn-ny"
+        },
+        {
+          "date": "2026-10-29",
+          "type": "deposit-report",
+          "title": {
+            "en": "Deposits confirmed by the IRS",
+            "es": "Depósitos confirmados por el IRS"
+          },
+          "detail": {
+            "en": "The IRS says the donations were already invested in the children’s accounts.",
+            "es": "El IRS indica que las donaciones ya estaban invertidas en las cuentas de los niños."
+          },
+          "sourceUrl": "https://www.irs.gov/newsroom/frank-bisignano-donates-to-trump-accounts-for-children-in-brooklyn-ny"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "IRS donation announcement",
+            "es": "Anuncio de donación del IRS"
+          },
+          "url": "https://www.irs.gov/newsroom/frank-bisignano-donates-to-trump-accounts-for-children-in-brooklyn-ny",
+          "publishedDate": "2026-10-29"
+        }
+      ],
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "id": "slootman",
+      "name": "Brenda & Frank Slootman",
+      "kind": "philanthropy",
+      "asset": "cash",
+      "status": "announced",
+      "benefit": {
+        "en": "$1,000 per eligible Montana child",
+        "es": "$1,000 por niño elegible de Montana"
+      },
+      "eligibility": {
+        "en": "Montana children born in 2023 or 2024; the announcement covers over 22,000 children.",
+        "es": "Niños de Montana nacidos en 2023 o 2024; el anuncio abarca a más de 22,000 niños."
+      },
+      "detail": {
+        "en": "The official program announces the donation and beneficiary group. It does not separately publish a total actually paid or a completion date for every individual deposit.",
+        "es": "El programa oficial anuncia la donación y el grupo de beneficiarios. No publica por separado un total efectivamente pagado ni una fecha de finalización de todos los depósitos."
+      },
+      "aggregateCommitment": null,
+      "actualPaid": null,
+      "events": [
+        {
+          "date": "2026-11-19",
+          "type": "announcement",
+          "title": {
+            "en": "Montana donation announced",
+            "es": "Donación de Montana anunciada"
+          },
+          "detail": {
+            "en": "$1,000 per eligible child. Do not infer an exact $22 million paid total from a lower-bound child count.",
+            "es": "$1,000 por niño elegible. El número aproximado de niños no establece un total exacto de $22 millones pagados."
+          },
+          "sourceUrl": "https://trumpaccounts.gov/news/trump-accounts-announces-slootman-family-donation-to-montana-children/"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Official program donation announcement",
+            "es": "Anuncio de donación del programa oficial"
+          },
+          "url": "https://trumpaccounts.gov/news/trump-accounts-announces-slootman-family-donation-to-montana-children/",
+          "publishedDate": "2026-11-19"
+        }
+      ],
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "id": "spacex",
+      "name": "SpaceX",
+      "kind": "corporate-stock",
+      "asset": "shares",
+      "status": "committed",
+      "benefit": {
+        "en": "One Class A share per currently active account",
+        "es": "Una acción Clase A por cuenta actualmente activa"
+      },
+      "eligibility": {
+        "en": "Currently active Trump Accounts, as described in the company’s November 25 release.",
+        "es": "Cuentas Trump actualmente activas, según el comunicado de la empresa del 25 de noviembre."
+      },
+      "detail": {
+        "en": "This is a corporate stock commitment, not an employee benefit or cash deposit. Final account count, total shares, dollar value and completed transfers are not disclosed. The company describes approval and other contingencies.",
+        "es": "Es un compromiso corporativo de acciones, no un beneficio laboral ni un depósito en efectivo. No se publican el número final de cuentas, el total de acciones, el valor en dólares ni transferencias completadas. La empresa señala aprobaciones y otras condiciones."
+      },
+      "aggregateCommitment": null,
+      "actualPaid": null,
+      "events": [
+        {
+          "date": "2026-11-25",
+          "type": "commitment",
+          "title": {
+            "en": "Corporate stock commitment announced",
+            "es": "Compromiso corporativo de acciones anunciado"
+          },
+          "detail": {
+            "en": "One newly issued Class A share for each currently active account, subject to the stated contingencies.",
+            "es": "Una acción Clase A de nueva emisión para cada cuenta actualmente activa, sujeta a las condiciones indicadas."
+          },
+          "sourceUrl": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "SpaceX investor-relations release",
+            "es": "Comunicado de relaciones con inversionistas de SpaceX"
+          },
+          "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx",
+          "publishedDate": "2026-11-25"
+        }
+      ],
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "id": "musk",
+      "name": "Elon Musk",
+      "kind": "personal-stock",
+      "asset": "shares",
+      "status": "committed",
+      "benefit": {
+        "en": "Initial matching share + annual share pledge",
+        "es": "Acción inicial de igualación + promesa anual de acciones"
+      },
+      "eligibility": {
+        "en": "Personal matching commitment linked to the company’s share donation.",
+        "es": "Compromiso personal vinculado a la donación de acciones de la empresa."
+      },
+      "detail": {
+        "en": "The November 25 release describes the initial match of SpaceX’s share count. The December 1 White House report adds a pledge of one further share every year. Neither source confirms completed transfers, a dollar total or the duration of the annual pledge.",
+        "es": "El comunicado del 25 de noviembre describe la igualación inicial del número de acciones de SpaceX. El informe de la Casa Blanca del 1 de diciembre añade la promesa de una acción adicional cada año. Ninguna fuente confirma transferencias completadas, un total en dólares ni la duración de la promesa anual."
+      },
+      "aggregateCommitment": null,
+      "actualPaid": null,
+      "events": [
+        {
+          "date": "2026-11-25",
+          "type": "commitment",
+          "title": {
+            "en": "Personal matching commitment announced",
+            "es": "Compromiso personal de igualación anunciado"
+          },
+          "detail": {
+            "en": "The release states that Musk will match the number of shares SpaceX donates; delivery is not confirmed.",
+            "es": "El comunicado indica que Musk igualará el número de acciones que done SpaceX; no confirma su entrega."
+          },
+          "sourceUrl": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx"
+        },
+        {
+          "date": "2026-12-01",
+          "type": "commitment",
+          "title": {
+            "en": "Additional annual share pledge reported",
+            "es": "Promesa anual adicional de acciones informada"
+          },
+          "detail": {
+            "en": "One additional share every year is pledged. The duration, delivery schedule, aggregate share total and value are not published. Do not count this as a completed deposit.",
+            "es": "Se promete una acción adicional cada año. No se publican la duración, el calendario de entrega, el total de acciones ni su valor. No se cuenta como depósito completado."
+          },
+          "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "SpaceX release describing the personal match",
+            "es": "Comunicado de SpaceX sobre la igualación personal"
+          },
+          "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx",
+          "publishedDate": "2026-11-25"
+        },
+        {
+          "label": {
+            "en": "White House December 1 program report",
+            "es": "Informe del programa de la Casa Blanca del 1 de diciembre"
+          },
+          "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+          "publishedDate": "2026-12-01"
+        }
+      ],
+      "reviewedOn": "2026-12-08"
+    }
+  ]
+}
