@@ -1,13 +1,15 @@
 # Living Cities Dashboard — GitHub Pages edition
 
-This is **release 2026.12.11.1**, published December 11, 2026. Every page displays this release number and a bilingual overview linking to the contribution section, source review and simulator. Internal page links carry the release version to avoid reusing an older cached HTML page. The dashboard opens at `index.html`; the equity simulator and opportunity planner are included in the same folder. The finished website needs no npm install, Python service or build command on GitHub Pages.
+This is **release 2026.12.11.2**, published December 11, 2026. Every page displays this release number and a bilingual overview linking to the contribution section, source review and simulator. Internal page links carry the release version to avoid reusing an older cached HTML page. The dashboard opens at `index.html`; the equity simulator and opportunity planner are included in the same folder. The finished website needs no npm install, Python service or build command on GitHub Pages.
 
 Publication target: **https://centerforwealthequity.github.io/trump-accounts-dashboard/**. The repository's Actions tab records the deployment status. Copying this folder alone does not publish a website.
 
 ## What changed in this release
 
 - **December 11 source review:** eight of eight national claims remain supported. No new national figures, funding-source split or employer paid aggregate were found. Each value keeps its original reporting date; December 11 is the check date.
-- **A previously missing donor record:** the Neil and Jash Mehta gift provides $100 per eligible San Francisco child. The administrator says it was funded November 11, 2026. The total commitment and total paid are not publicly disclosed. It is not added to the national contribution total again.
+- **Ten donor records:** Slootman now shows deposits reported on November 19. Added the previously omitted Gerstner and Dalio gifts and Tom and Michelle Brown's December 11 Anthropic-stock announcement. Musk's conditional June 2027 personal-match timing is recorded. Unknown aggregate amounts and unconfirmed deliveries stay unknown; gifts are not added to national totals again.
+- **All thirteen participating companies reviewed:** Robinhood's employee match and Vanguard's alternate-fund role are now included. Benefits, aggregate commitments and amounts actually paid remain distinct.
+- **Census release status corrected:** 2025 SAIPE was released December 10. The planner retains its labeled 2024 dataset pending a validated import that reconciles district boundaries and identifiers. ACS one-year and five-year release statuses are shown separately.
 - **Current funding cards:** family and friends remains more than $1 billion (December 1). Updated federal deposit and nationwide philanthropic aggregates remain undisclosed. Treasury fiscal-period evidence and the individual Dell payment stay separate. October 7 figures remain in the collapsed historical table/chart.
 - **Clear release identity:** the dashboard, simulator and planner show this release number, and navigation keeps the current release version. Release dates, check dates and publication dates are distinct.
 
@@ -27,13 +29,15 @@ GitHub Pages setup: https://docs.github.com/en/pages/getting-started-with-github
 
 ## What the December 11 checks establish
 
-The automated review ran on **December 11, 2026 at 10:44 a.m. Eastern**. It reached **20 of 22 requested pages**, confirmed **8 of 8 national claims**, and proposed **no numeric changes**. The latest national contribution/account report remains **December 1**. The package includes **30 saved checks** and matching snapshot/history timestamps.
+The automated review ran on **December 11, 2026 at 11:07 a.m. Eastern**. It reached **21 of 22 requested pages**, confirmed **8 of 8 national claims**, and proposed **no numeric changes**. The latest national contribution/account report remains **December 1**. The package includes **30 saved checks** and matching snapshot/history timestamps. The expanded primary-source review is included in `source-audit.json` and linked from the source panel.
 
-Two requests failed: the SpaceX investor index returned HTTP 403 and the Slootman announcement request failed. The saved review remains marked **Some sources need attention**, and prior supported records are retained. An article being reachable is not itself a claim verification. Donor records include their own review and event dates.
+The SpaceX investor index returned HTTP 403. The previously failed Slootman announcement now loads. The saved review remains marked **Some sources need attention**. An article being reachable is not itself a claim verification. Specific SpaceX and donor primary statements were reviewed separately, including the original Brown and Musk posts.
 
-A manual review also added the older Mehta gift from its administrator's primary eligibility page. An undated administrator page does not establish an announcement date; the recorded November 11 date is its stated funding date. Per-child gifts do not establish an aggregate paid amount. No new stock-delivery confirmation was found.
+A manual review checked ten donor records against twelve distinct primary sources and thirteen company records against eighteen distinct sources. Undated administrator pages do not establish publication dates. Gerstner's stated October 13 completion date has no explicit year, so a full event date is not inferred. Per-child gifts do not establish aggregate amounts. No new stock-delivery confirmation was found.
 
-No newer employer-wide paid aggregate or replacement state enrollment table was found. State figures remain historical electronic Forms 4547 processed before July 30, 2026. The automated national-claims parser does not independently re-verify that table.
+No newer employer-wide paid aggregate or replacement state enrollment table was found. All 51 saved jurisdiction rows were compared with the freshly retrieved Federal Register table and matched. They remain historical electronic Forms 4547 processed before July 30, 2026. This manual comparison is recorded separately from the automated national-claims scan.
+
+All six simulator evidence descriptions and the withdrawal summary remain supported. The FDIC audit matched all 288 stored bank FTE figures to their original June 30 quarter; September 30 is now available but is not silently substituted. NCES source downloads are available. CareerOneStop download and WDB/AJC endpoints failed DNS resolution, so existing dated directory snapshots are retained. Individual directory contacts, school websites, inbox delivery and phone response were not recertified.
 
 A report date belongs to the source publication; a check date records when it was examined. Packaging or reloading the website does not make a figure newer.
 

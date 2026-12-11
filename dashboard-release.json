@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.11.1",
+  "version": "2026.12.11.2",
   "releasedOn": "2026-12-11",
-  "sourceReviewAtRelease": "2026-12-11T15:44:45.726Z",
+  "sourceReviewAtRelease": "2026-12-11T16:07:25.972Z",
   "latestNationalReportAtRelease": "2026-12-01",
   "financialDataChanged": true,
   "changes": [
@@ -12,8 +12,8 @@
         "es": "Cifras y donaciones"
       },
       "detail": {
-        "en": "The December 11 review confirms the existing national figures. The donor timeline adds the Mehta $100-per-child San Francisco gift, funded November 11; its aggregate total is not disclosed.",
-        "es": "La revisión del 11 de diciembre confirma las cifras nacionales existentes. La cronología añade la donación Mehta de $100 por niño en San Francisco, financiada el 11 de noviembre; no se divulga su total agregado."
+        "en": "The expanded December 11 review corrects Slootman’s funded status and adds Gerstner, Dalio and the new Brown stock announcement. National totals retain their December 1 report dates.",
+        "es": "La revisión ampliada del 11 de diciembre corrige el estado financiado de Slootman y añade a Gerstner, Dalio y el nuevo anuncio de acciones de Brown. Los totales nacionales conservan las fechas del informe del 1 de diciembre."
       },
       "link": {
         "en": "Explore contributions",
@@ -27,8 +27,8 @@
         "es": "Evidencia que puedes consultar"
       },
       "detail": {
-        "en": "Inspect the December 11 evidence: eight national claims confirmed, with source failures retained transparently. Each figure keeps its original report date.",
-        "es": "Consulta la evidencia del 11 de diciembre: ocho cifras nacionales confirmadas, con los fallos de consulta indicados de forma transparente. Cada cifra conserva la fecha de su informe original."
+        "en": "Review ten donor records, thirteen participating companies and all 51 historical state rows. Company roles and Census release status are corrected; source access failures remain visible.",
+        "es": "Consulta diez registros de donantes, trece empresas participantes y las 51 filas estatales históricas. Se corrigen funciones de empresas y publicaciones del Censo; los fallos de acceso siguen indicados."
       },
       "link": {
         "en": "Open source review",

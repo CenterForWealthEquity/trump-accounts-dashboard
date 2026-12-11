@@ -1,0 +1,1220 @@
+{
+  "version": 1,
+  "reviewedOn": "2026-12-11",
+  "completedAt": "2026-12-11T16:14:00.116Z",
+  "scope": "National figures, fiscal reports, donor announcements, participating-company claims, the historical 51-jurisdiction table, withdrawal rules, simulator evidence and underlying statistical release status. Individual directory contacts and school websites are not recertified by this review.",
+  "automatedNationalScan": {
+    "checkedAt": "2026-12-11T16:07:25.972Z",
+    "pagesReached": 21,
+    "claimsVerified": 8,
+    "claimsExpected": 8,
+    "unverifiedClaims": 0,
+    "newReports": 0,
+    "fetchFailures": 1,
+    "ambiguousReports": 0,
+    "proposedChanges": 0,
+    "requests": 22,
+    "limitations": [
+      {
+        "name": "SpaceX investor updates",
+        "url": "https://ir.spacex.com/updates/default.aspx",
+        "status": "fetch-failed",
+        "detail": "Source returned HTTP 403"
+      }
+    ]
+  },
+  "national": {
+    "latestSupportedReport": "2026-12-01",
+    "newerSupportedNationalTotalsFound": false,
+    "currentFigures": [
+      {
+        "id": "deposits",
+        "label": "Total contributions received",
+        "value": 9000000000,
+        "unit": "USD",
+        "qualifier": "over",
+        "asOf": "2026-12-01",
+        "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+        "sourceLabel": "White House"
+      },
+      {
+        "id": "family",
+        "label": "Family & friend contributions",
+        "value": 1000000000,
+        "unit": "USD",
+        "qualifier": "over",
+        "asOf": "2026-12-01",
+        "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+        "sourceLabel": "White House"
+      },
+      {
+        "id": "accounts",
+        "label": "Accounts created",
+        "value": 70000000,
+        "unit": "accounts",
+        "qualifier": "nearly",
+        "asOf": "2026-12-01",
+        "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+        "sourceLabel": "White House"
+      },
+      {
+        "id": "automatic",
+        "label": "Created automatically",
+        "value": 60000000,
+        "unit": "accounts",
+        "qualifier": "over",
+        "asOf": "2026-12-01",
+        "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+        "sourceLabel": "White House"
+      },
+      {
+        "id": "companies",
+        "label": "Companies committed",
+        "value": 100,
+        "unit": "companies",
+        "qualifier": "over",
+        "asOf": "2026-12-01",
+        "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+        "sourceLabel": "White House"
+      },
+      {
+        "id": "funded",
+        "label": "Accounts with contributions",
+        "value": 27000000,
+        "unit": "accounts",
+        "qualifier": "over",
+        "asOf": "2026-12-01",
+        "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+        "sourceLabel": "White House"
+      }
+    ],
+    "currentFederalDepositAggregate": null,
+    "currentPhilanthropicDepositAggregate": null,
+    "currentEmployerPaidAggregate": null,
+    "historicalBreakdown": {
+      "asOf": "2026-10-07",
+      "federal": 1300000000,
+      "familyLowerBound": 600000000,
+      "philanthropy": 2600000000,
+      "source": "https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/"
+    },
+    "fiscalReports": [
+      {
+        "publisher": "IRS",
+        "publishedOn": "2026-11-12",
+        "amount": 1985000000,
+        "scope": "FY2026 pilot-program outlays; year ended September 30",
+        "printedPage": 126,
+        "url": "https://www.irs.gov/pub/irs-pdf/p5456.pdf#page=134"
+      },
+      {
+        "publisher": "Treasury",
+        "publishedOn": "2026-11-16",
+        "amount": 2000000000,
+        "qualifier": "approximately",
+        "scope": "Contributions issued through September 30",
+        "printedPage": 21,
+        "url": "https://home.treasury.gov/system/files/266/Treasury-FY-2026-AFR.pdf#page=22"
+      }
+    ],
+    "interpretation": "Fiscal-period issuance/outlays, individual gifts and commitments do not establish a current nationwide funding-source split. No mixed-date remainder or exact increase is calculated."
+  },
+  "donors": {
+    "recordsReviewed": 10,
+    "uniquePrimarySources": 12,
+    "findings": [
+      "Slootman: administrator reports funded November 19, 2026; aggregate amounts remain unknown.",
+      "Added Gerstner: $250 per eligible Indiana child; deposits reported by October 13 with no year stated, so no full event date is inferred.",
+      "Added Dalio: $250 per eligible Connecticut child announced December 17, 2025; completed delivery not confirmed.",
+      "Added Brown: original December 11 statement announces personal Anthropic stock for children born 2022–2026; exact share quantity, dollar value and delivery remain unknown.",
+      "Musk/SpaceX: December 6 distribution expectations added; personal matching share conditional on lockup expiry in June 2027. No payment completion inferred."
+    ],
+    "records": [
+      {
+        "id": "dell",
+        "name": "Michael & Susan Dell",
+        "benefit": {
+          "en": "$250 per eligible child",
+          "es": "$250 por niño elegible"
+        },
+        "status": "deposits-reported",
+        "aggregateCommitment": {
+          "amount": 6250000000,
+          "unit": "USD",
+          "qualifier": "exact"
+        },
+        "actualPaid": {
+          "amount": 6250000000,
+          "unit": "USD",
+          "qualifier": "exact"
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "Dell gift administrator report",
+              "es": "Informe del administrador del aporte Dell"
+            },
+            "url": "https://investamerica.org/check-dell-250-eligibility/",
+            "publishedDate": null
+          },
+          {
+            "label": {
+              "en": "White House December 1 program report",
+              "es": "Informe del programa de la Casa Blanca del 1 de diciembre"
+            },
+            "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+            "publishedDate": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "id": "shotwell",
+        "name": "Gwynne & Robert Shotwell",
+        "benefit": {
+          "en": "One SpaceX share per selected child",
+          "es": "Una acción de SpaceX por niño seleccionado"
+        },
+        "status": "committed",
+        "aggregateCommitment": {
+          "amount": 2000000,
+          "unit": "shares",
+          "qualifier": "over"
+        },
+        "actualPaid": null,
+        "sources": [
+          {
+            "label": {
+              "en": "SpaceX release",
+              "es": "Comunicado de SpaceX"
+            },
+            "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx",
+            "publishedDate": "2026-11-25"
+          },
+          {
+            "label": {
+              "en": "Shotwell gift administrator report",
+              "es": "Informe del administrador del aporte Shotwell"
+            },
+            "url": "https://investamerica.org/check-shotwell-spacex-share-eligibility/",
+            "publishedDate": null
+          }
+        ]
+      },
+      {
+        "id": "bisignano",
+        "name": "Bisignano Family Fund",
+        "benefit": {
+          "en": "$250 per eligible child",
+          "es": "$250 por niño elegible"
+        },
+        "status": "deposits-reported",
+        "aggregateCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "label": {
+              "en": "IRS donation announcement",
+              "es": "Anuncio de donación del IRS"
+            },
+            "url": "https://www.irs.gov/newsroom/frank-bisignano-donates-to-trump-accounts-for-children-in-brooklyn-ny",
+            "publishedDate": "2026-10-29"
+          }
+        ]
+      },
+      {
+        "id": "slootman",
+        "name": "Brenda & Frank Slootman",
+        "benefit": {
+          "en": "$1,000 per eligible Montana child",
+          "es": "$1,000 por niño elegible de Montana"
+        },
+        "status": "deposits-reported",
+        "aggregateCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "label": {
+              "en": "Official program donation announcement",
+              "es": "Anuncio de donación del programa oficial"
+            },
+            "url": "https://trumpaccounts.gov/news/trump-accounts-announces-slootman-family-donation-to-montana-children/",
+            "publishedDate": "2026-11-19"
+          },
+          {
+            "label": {
+              "en": "Slootman gift administrator eligibility report",
+              "es": "Informe de elegibilidad del administrador del aporte Slootman"
+            },
+            "url": "https://investamerica.org/slootman-montana-gift-eligibility/",
+            "publishedDate": null
+          }
+        ]
+      },
+      {
+        "id": "spacex",
+        "name": "SpaceX",
+        "benefit": {
+          "en": "One Class A share per currently active account",
+          "es": "Una acción Clase A por cuenta actualmente activa"
+        },
+        "status": "committed",
+        "aggregateCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "label": {
+              "en": "SpaceX investor-relations release",
+              "es": "Comunicado de relaciones con inversionistas de SpaceX"
+            },
+            "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx",
+            "publishedDate": "2026-11-25"
+          },
+          {
+            "label": {
+              "en": "Elon Musk’s December 6 timing update",
+              "es": "Actualización de plazos de Elon Musk del 6 de diciembre"
+            },
+            "url": "https://x.com/elonmusk/status/2129706654359036267",
+            "publishedDate": "2026-12-06"
+          }
+        ]
+      },
+      {
+        "id": "musk",
+        "name": "Elon Musk",
+        "benefit": {
+          "en": "Initial matching share + annual share pledge",
+          "es": "Acción inicial de igualación + promesa anual de acciones"
+        },
+        "status": "committed",
+        "aggregateCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "label": {
+              "en": "SpaceX release describing the personal match",
+              "es": "Comunicado de SpaceX sobre la igualación personal"
+            },
+            "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx",
+            "publishedDate": "2026-11-25"
+          },
+          {
+            "label": {
+              "en": "White House December 1 program report",
+              "es": "Informe del programa de la Casa Blanca del 1 de diciembre"
+            },
+            "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+            "publishedDate": "2026-12-01"
+          },
+          {
+            "label": {
+              "en": "Elon Musk’s December 6 timing update",
+              "es": "Actualización de plazos de Elon Musk del 6 de diciembre"
+            },
+            "url": "https://x.com/elonmusk/status/2129706654359036267",
+            "publishedDate": "2026-12-06"
+          }
+        ]
+      },
+      {
+        "id": "mehta",
+        "name": "Neil & Jash Mehta",
+        "benefit": {
+          "en": "$100 per eligible child",
+          "es": "$100 por niño elegible"
+        },
+        "status": "deposits-reported",
+        "aggregateCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "label": {
+              "en": "Mehta gift administrator eligibility report",
+              "es": "Informe de elegibilidad del administrador del aporte Mehta"
+            },
+            "url": "https://investamerica.org/mehta-san-francisco-gift-eligibility/",
+            "publishedDate": null
+          }
+        ]
+      },
+      {
+        "id": "gerstner",
+        "name": "Brad Gerstner Family Foundation",
+        "benefit": {
+          "en": "$250 per eligible child",
+          "es": "$250 por niño elegible"
+        },
+        "status": "deposits-reported",
+        "aggregateCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "label": {
+              "en": "Gerstner gift administrator eligibility report",
+              "es": "Informe de elegibilidad del administrador del aporte Gerstner"
+            },
+            "url": "https://investamerica.org/brad-gerstner-indiana-gift-eligibility/",
+            "publishedDate": null
+          }
+        ]
+      },
+      {
+        "id": "dalio",
+        "name": "Ray & Barbara Dalio",
+        "benefit": {
+          "en": "$250 additional per eligible child",
+          "es": "$250 adicionales por niño elegible"
+        },
+        "status": "announced",
+        "aggregateCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "label": {
+              "en": "Dalio Philanthropies original gift announcement",
+              "es": "Anuncio original del aporte de Dalio Philanthropies"
+            },
+            "url": "https://www.daliophilanthropies.org/2025/12/17/dalios-connecticut-trump-account/",
+            "publishedDate": "2025-12-17"
+          }
+        ]
+      },
+      {
+        "id": "brown",
+        "name": "Tom & Michelle Brown",
+        "benefit": {
+          "en": "Gift share of personal Anthropic stock",
+          "es": "Aporte de acciones personales de Anthropic"
+        },
+        "status": "announced",
+        "aggregateCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "label": {
+              "en": "Tom Brown’s original gift announcement",
+              "es": "Anuncio original del aporte de Tom Brown"
+            },
+            "url": "https://x.com/NotTomBrown/status/2131402783832056235",
+            "publishedDate": "2026-12-11"
+          }
+        ]
+      }
+    ]
+  },
+  "companies": {
+    "recordsReviewed": 13,
+    "uniquePrimarySources": 18,
+    "findings": [
+      "Robinhood employee federal-seed match added alongside its provider role.",
+      "Vanguard alternate VTI investment-option role added; planned rollover support remains conditional.",
+      "No aggregate completed employer payments found. Micron’s $250 million is an announced commitment; its Idaho allocation is included, not additional."
+    ],
+    "records": [
+      {
+        "id": "blackrock",
+        "name": "BlackRock",
+        "roles": [
+          "employer",
+          "provider"
+        ],
+        "offer": "Matches the $1,000 federal contribution for eligible employees’ children.",
+        "totalCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "title": "BlackRock Foundation’s separate awareness and enrollment grant",
+            "url": "https://www.blackrock.com/corporate/newsroom/announcement/blackrock-foundation-grant-to-invest-america",
+            "date": null
+          },
+          {
+            "title": "BlackRock’s support for early wealth building",
+            "url": "https://www.blackrock.com/corporate/newsroom/announcement/blackrocks-continued-support-for-early-wealth-building-initatives",
+            "date": null
+          },
+          {
+            "title": "BlackRock funds selected for Trump Accounts",
+            "url": "https://www.blackrock.com/corporate/newsroom/media/press-releases/us-treasury-selects-blackrock-funds-for-trump-accounts",
+            "date": null
+          }
+        ]
+      },
+      {
+        "id": "bny",
+        "name": "BNY",
+        "roles": [
+          "employer",
+          "provider"
+        ],
+        "offer": "Matches the $1,000 federal contribution for eligible newborns of eligible U.S. employees.",
+        "totalCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "title": "BNY named financial agent for Trump Accounts",
+            "url": "https://www.bny.com/corporate/global/en/about-us/newsroom/press-release/bny-named-financial-agent-for-trump-accounts.html",
+            "date": "2026-04-06"
+          }
+        ]
+      },
+      {
+        "id": "crowdstrike",
+        "name": "CrowdStrike",
+        "roles": [
+          "employer"
+        ],
+        "offer": "Contributes $1,000 per family. This is not a per-child amount.",
+        "totalCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "title": "CrowdStrike contributes to Trump Accounts for employee families",
+            "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-contributes-to-trump-accounts-for-employee-families/",
+            "date": "2026-06-24"
+          }
+        ]
+      },
+      {
+        "id": "dell-technologies",
+        "name": "Dell Technologies",
+        "roles": [
+          "employer"
+        ],
+        "offer": "Matches the $1,000 Treasury seed deposit for each eligible child of U.S.-based team members.",
+        "totalCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "title": "Dell article confirming the employee-family match",
+            "url": "https://www.dell.com/en-us/blog/leading-the-charge-in-ai-supercomputing-innovation-and-initiatives/",
+            "date": "2026-01-30"
+          }
+        ]
+      },
+      {
+        "id": "fox-corporation",
+        "name": "Fox Corporation",
+        "roles": [
+          "employer"
+        ],
+        "offer": "Matches the U.S. government’s one-time $1,000 contribution.",
+        "totalCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "title": "Fox announces its $1,000 contribution match",
+            "url": "https://www.prnewswire.com/news-releases/fox-corporation-announces-it-will-match-us-governments-1-000-contribution-to-trump-accounts-childrens-retirement-program-302692134.html",
+            "date": "2026-02-19"
+          }
+        ]
+      },
+      {
+        "id": "intel",
+        "name": "Intel",
+        "roles": [
+          "employer"
+        ],
+        "offer": "Matches the $1,000 federal contribution for eligible children of U.S. employees.",
+        "totalCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "title": "Intel to match federal contributions for employees’ families",
+            "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-to-match-federal-contributions-under-trump-accounts-program-for-employees-families.html",
+            "date": "2026-01-27"
+          }
+        ]
+      },
+      {
+        "id": "jpmorganchase",
+        "name": "JPMorganChase",
+        "roles": [
+          "employer"
+        ],
+        "offer": "Matches the government’s $1,000 pilot contribution for each eligible child.",
+        "totalCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "title": "JPMorganChase announces the federal-contribution match",
+            "url": "https://www.businesswire.com/news/home/20260128170608/en/",
+            "date": "2026-01-28"
+          }
+        ]
+      },
+      {
+        "id": "micron",
+        "name": "Micron Technology",
+        "roles": [
+          "employer"
+        ],
+        "offer": "Matches employee contributions up to $1,000 per child.",
+        "totalCommitment": {
+          "amount": 250000000,
+          "sourceUrl": "https://investors.micron.com/news/press-release/2026/Micron-Announces-250-Million-Investment-in-Trump-Accounts-Reaching-1-Million-Children-Families-and-the-Future-Workforce/default.aspx",
+          "note": "Announced funding for employee matching and community seed deposits."
+        },
+        "actualPaid": null,
+        "sources": [
+          {
+            "title": "Micron’s Idaho allocation within its overall commitment",
+            "url": "https://investors.micron.com/news/press-release/2026/Micron-Announces-Over-67-Million-in-New-Idaho-Community-Investments-for-Transportation-Housing-and-Children/default.aspx",
+            "date": "2026-10-27"
+          },
+          {
+            "title": "Micron’s employee match and $250 million community commitment",
+            "url": "https://investors.micron.com/news/press-release/2026/Micron-Announces-250-Million-Investment-in-Trump-Accounts-Reaching-1-Million-Children-Families-and-the-Future-Workforce/default.aspx",
+            "date": "2026-06-30"
+          }
+        ]
+      },
+      {
+        "id": "novelis",
+        "name": "Novelis",
+        "roles": [
+          "employer"
+        ],
+        "offer": "Matches eligible employee contributions up to $1,000.",
+        "totalCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "title": "Novelis supports the new U.S. child-savings program",
+            "url": "https://investors.novelis.com/news-events/press-releases/detail/1419/novelis-to-support-new-u-s-government-child-savings-accounts-program",
+            "date": "2026-05-15"
+          }
+        ]
+      },
+      {
+        "id": "robinhood",
+        "name": "Robinhood",
+        "roles": [
+          "employer",
+          "provider"
+        ],
+        "offer": "Matches the $1,000 federal pilot contribution for eligible children of employees.",
+        "totalCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "title": "Robinhood confirms its employee match and initial program role",
+            "url": "https://robinhood.com/newsroom/robinhood-tapped-as-brokerage-for-trump-accounts-together-with-bny/",
+            "date": "2026-04-06"
+          },
+          {
+            "title": "Trump Accounts officially launch",
+            "url": "https://robinhood.com/newsroom/trump-accounts-officially-launch/",
+            "date": "2026-07-06"
+          }
+        ]
+      },
+      {
+        "id": "state-street",
+        "name": "State Street",
+        "roles": [
+          "employer",
+          "provider"
+        ],
+        "offer": "Matches the $1,000 federal contribution for eligible employees’ children.",
+        "totalCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "title": "State Street’s SPYM selected as default ETF",
+            "url": "https://investors.statestreet.com/investor-news-events/press-releases/news-details/2026/State-Street-Investment-Managements-SPYM-Selected-as-Exclusive-Default-ETF-for-Trump-Accounts/default.aspx",
+            "date": "2026-07-01"
+          }
+        ]
+      },
+      {
+        "id": "vanguard",
+        "name": "Vanguard",
+        "roles": [
+          "employer",
+          "provider"
+        ],
+        "offer": "Lets crew members direct an existing $1,500 well-being/lifestyle benefit to an eligible Trump Account.",
+        "totalCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "title": "Vanguard selected as alternate fund partner",
+            "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/press-release-vanguard-to-serve-as-alternate-fund-partner-for-trump-accounts-070126.html",
+            "date": "2026-07-01"
+          },
+          {
+            "title": "Vanguard outlines corporate support for Trump Accounts",
+            "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/vanguard-outlines-corporate-support-trump-accounts.html",
+            "date": "2026-04-06"
+          },
+          {
+            "title": "Treasury confirms Vanguard’s 2027 start",
+            "url": "https://home.treasury.gov/news/press-releases/sb0602",
+            "date": "2026-08-11"
+          }
+        ]
+      },
+      {
+        "id": "visa",
+        "name": "Visa",
+        "roles": [
+          "employer"
+        ],
+        "offer": "Matches the government’s one-time $1,000 contribution.",
+        "totalCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "title": "Treasury confirms Visa’s employer contribution",
+            "url": "https://home.treasury.gov/news/press-releases/sb0602",
+            "date": "2026-08-11"
+          }
+        ]
+      }
+    ]
+  },
+  "stateTable": {
+    "checkedAt": "2026-12-11T16:07:43.437Z",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20026.htm",
+    "status": 200,
+    "publicationDate": "2026-09-30",
+    "scope": "Approximate electronic Forms 4547 processed prior to July 30, 2026, not funded or claimed accounts",
+    "rowsMatched": 51,
+    "rowCount": 51,
+    "rows": [
+      {
+        "code": "AL",
+        "name": "Alabama",
+        "publishedForms": 80000,
+        "savedForms": 80000,
+        "match": true
+      },
+      {
+        "code": "AK",
+        "name": "Alaska",
+        "publishedForms": 20000,
+        "savedForms": 20000,
+        "match": true
+      },
+      {
+        "code": "AZ",
+        "name": "Arizona",
+        "publishedForms": 130000,
+        "savedForms": 130000,
+        "match": true
+      },
+      {
+        "code": "AR",
+        "name": "Arkansas",
+        "publishedForms": 60000,
+        "savedForms": 60000,
+        "match": true
+      },
+      {
+        "code": "CA",
+        "name": "California",
+        "publishedForms": 450000,
+        "savedForms": 450000,
+        "match": true
+      },
+      {
+        "code": "CO",
+        "name": "Colorado",
+        "publishedForms": 110000,
+        "savedForms": 110000,
+        "match": true
+      },
+      {
+        "code": "CT",
+        "name": "Connecticut",
+        "publishedForms": 50000,
+        "savedForms": 50000,
+        "match": true
+      },
+      {
+        "code": "DE",
+        "name": "Delaware",
+        "publishedForms": 20000,
+        "savedForms": 20000,
+        "match": true
+      },
+      {
+        "code": "DC",
+        "name": "District of Columbia",
+        "publishedForms": 10000,
+        "savedForms": 10000,
+        "match": true
+      },
+      {
+        "code": "FL",
+        "name": "Florida",
+        "publishedForms": 330000,
+        "savedForms": 330000,
+        "match": true
+      },
+      {
+        "code": "GA",
+        "name": "Georgia",
+        "publishedForms": 180000,
+        "savedForms": 180000,
+        "match": true
+      },
+      {
+        "code": "HI",
+        "name": "Hawaii",
+        "publishedForms": 20000,
+        "savedForms": 20000,
+        "match": true
+      },
+      {
+        "code": "ID",
+        "name": "Idaho",
+        "publishedForms": 50000,
+        "savedForms": 50000,
+        "match": true
+      },
+      {
+        "code": "IL",
+        "name": "Illinois",
+        "publishedForms": 180000,
+        "savedForms": 180000,
+        "match": true
+      },
+      {
+        "code": "IN",
+        "name": "Indiana",
+        "publishedForms": 150000,
+        "savedForms": 150000,
+        "match": true
+      },
+      {
+        "code": "IA",
+        "name": "Iowa",
+        "publishedForms": 70000,
+        "savedForms": 70000,
+        "match": true
+      },
+      {
+        "code": "KS",
+        "name": "Kansas",
+        "publishedForms": 70000,
+        "savedForms": 70000,
+        "match": true
+      },
+      {
+        "code": "KY",
+        "name": "Kentucky",
+        "publishedForms": 100000,
+        "savedForms": 100000,
+        "match": true
+      },
+      {
+        "code": "LA",
+        "name": "Louisiana",
+        "publishedForms": 70000,
+        "savedForms": 70000,
+        "match": true
+      },
+      {
+        "code": "ME",
+        "name": "Maine",
+        "publishedForms": 20000,
+        "savedForms": 20000,
+        "match": true
+      },
+      {
+        "code": "MD",
+        "name": "Maryland",
+        "publishedForms": 90000,
+        "savedForms": 90000,
+        "match": true
+      },
+      {
+        "code": "MA",
+        "name": "Massachusetts",
+        "publishedForms": 90000,
+        "savedForms": 90000,
+        "match": true
+      },
+      {
+        "code": "MI",
+        "name": "Michigan",
+        "publishedForms": 170000,
+        "savedForms": 170000,
+        "match": true
+      },
+      {
+        "code": "MN",
+        "name": "Minnesota",
+        "publishedForms": 110000,
+        "savedForms": 110000,
+        "match": true
+      },
+      {
+        "code": "MS",
+        "name": "Mississippi",
+        "publishedForms": 50000,
+        "savedForms": 50000,
+        "match": true
+      },
+      {
+        "code": "MO",
+        "name": "Missouri",
+        "publishedForms": 130000,
+        "savedForms": 130000,
+        "match": true
+      },
+      {
+        "code": "MT",
+        "name": "Montana",
+        "publishedForms": 30000,
+        "savedForms": 30000,
+        "match": true
+      },
+      {
+        "code": "NE",
+        "name": "Nebraska",
+        "publishedForms": 40000,
+        "savedForms": 40000,
+        "match": true
+      },
+      {
+        "code": "NV",
+        "name": "Nevada",
+        "publishedForms": 50000,
+        "savedForms": 50000,
+        "match": true
+      },
+      {
+        "code": "NH",
+        "name": "New Hampshire",
+        "publishedForms": 30000,
+        "savedForms": 30000,
+        "match": true
+      },
+      {
+        "code": "NJ",
+        "name": "New Jersey",
+        "publishedForms": 130000,
+        "savedForms": 130000,
+        "match": true
+      },
+      {
+        "code": "NM",
+        "name": "New Mexico",
+        "publishedForms": 40000,
+        "savedForms": 40000,
+        "match": true
+      },
+      {
+        "code": "NY",
+        "name": "New York",
+        "publishedForms": 250000,
+        "savedForms": 250000,
+        "match": true
+      },
+      {
+        "code": "NC",
+        "name": "North Carolina",
+        "publishedForms": 200000,
+        "savedForms": 200000,
+        "match": true
+      },
+      {
+        "code": "ND",
+        "name": "North Dakota",
+        "publishedForms": 20000,
+        "savedForms": 20000,
+        "match": true
+      },
+      {
+        "code": "OH",
+        "name": "Ohio",
+        "publishedForms": 230000,
+        "savedForms": 230000,
+        "match": true
+      },
+      {
+        "code": "OK",
+        "name": "Oklahoma",
+        "publishedForms": 90000,
+        "savedForms": 90000,
+        "match": true
+      },
+      {
+        "code": "OR",
+        "name": "Oregon",
+        "publishedForms": 70000,
+        "savedForms": 70000,
+        "match": true
+      },
+      {
+        "code": "PA",
+        "name": "Pennsylvania",
+        "publishedForms": 220000,
+        "savedForms": 220000,
+        "match": true
+      },
+      {
+        "code": "RI",
+        "name": "Rhode Island",
+        "publishedForms": 20000,
+        "savedForms": 20000,
+        "match": true
+      },
+      {
+        "code": "SC",
+        "name": "South Carolina",
+        "publishedForms": 100000,
+        "savedForms": 100000,
+        "match": true
+      },
+      {
+        "code": "SD",
+        "name": "South Dakota",
+        "publishedForms": 20000,
+        "savedForms": 20000,
+        "match": true
+      },
+      {
+        "code": "TN",
+        "name": "Tennessee",
+        "publishedForms": 160000,
+        "savedForms": 160000,
+        "match": true
+      },
+      {
+        "code": "TX",
+        "name": "Texas",
+        "publishedForms": 540000,
+        "savedForms": 540000,
+        "match": true
+      },
+      {
+        "code": "UT",
+        "name": "Utah",
+        "publishedForms": 80000,
+        "savedForms": 80000,
+        "match": true
+      },
+      {
+        "code": "VT",
+        "name": "Vermont",
+        "publishedForms": 10000,
+        "savedForms": 10000,
+        "match": true
+      },
+      {
+        "code": "VA",
+        "name": "Virginia",
+        "publishedForms": 160000,
+        "savedForms": 160000,
+        "match": true
+      },
+      {
+        "code": "WA",
+        "name": "Washington",
+        "publishedForms": 160000,
+        "savedForms": 160000,
+        "match": true
+      },
+      {
+        "code": "WV",
+        "name": "West Virginia",
+        "publishedForms": 40000,
+        "savedForms": 40000,
+        "match": true
+      },
+      {
+        "code": "WI",
+        "name": "Wisconsin",
+        "publishedForms": 110000,
+        "savedForms": 110000,
+        "match": true
+      },
+      {
+        "code": "WY",
+        "name": "Wyoming",
+        "publishedForms": 20000,
+        "savedForms": 20000,
+        "match": true
+      }
+    ],
+    "interpretation": "Historical approximate electronic Forms 4547 processed before July 30, 2026. Reverification does not make the reporting cutoff current."
+  },
+  "withdrawalRules": {
+    "result": "Existing summary supported; no rule changes identified.",
+    "sources": [
+      "https://www.irs.gov/instructions/i4547",
+      "https://www.irs.gov/publications/p590b",
+      "https://www.irs.gov/irb/2025-52_IRB"
+    ]
+  },
+  "simulatorEvidence": {
+    "recordsReviewed": 6,
+    "result": "Existing descriptions supported; modeled returns and participation remain assumptions.",
+    "sources": [
+      {
+        "name": "Federal child investment accounts",
+        "url": "https://www.irs.gov/trumpaccounts"
+      },
+      {
+        "name": "Employer contributions",
+        "url": "https://www.irs.gov/irb/2025-52_IRB"
+      },
+      {
+        "name": "CT Baby Bonds",
+        "url": "https://portal.ct.gov/ott/ct-baby-bonds/faq"
+      },
+      {
+        "name": "NYC Kids RISE",
+        "url": "https://nyckidsrise.org/frequently-asked-questions/"
+      },
+      {
+        "name": "CalKIDS",
+        "url": "https://calkids.org/"
+      },
+      {
+        "name": "SEED for Oklahoma Kids",
+        "url": "https://csd.wustl.edu/items/seed-for-oklahoma-kids-seed-ok-2/"
+      }
+    ]
+  },
+  "statisticalReleases": {
+    "loadedSaipeYear": 2024,
+    "newSaipeYearAvailable": 2025,
+    "newSaipeReleasedOn": "2026-12-10",
+    "source": "https://www.census.gov/newsroom/press-releases/2026/2025-saipe-states-counties-school-districts.html",
+    "action": "Release-status note corrected. Saved 2024 values and scores are preserved pending validation of newer district boundaries and identifiers.",
+    "acsOneYear2025ReleasedOn": "2026-10-29",
+    "acsFiveYear2021to2025Target": "January 2027; no firm release day",
+    "acsSource": "https://www.census.gov/newsroom/press-releases/2026/statement-on-2021-2025-acs-5-year.html"
+  },
+  "workforce": {
+    "checkedAt": "2026-12-11T16:09:10.624Z",
+    "profilesChecked": 288,
+    "matched": 288,
+    "storedPeriod": "2026-06-30",
+    "latestAvailablePeriod": "2026-09-30",
+    "scope": "Institution-wide bank full-time equivalent employees, not parent-company, state or city headcount.",
+    "latestPeriodUrl": "https://api.fdic.gov/banks/financials?fields=REPDTE&sort_by=REPDTE&sort_order=DESC&limit=1",
+    "sources": [
+      {
+        "period": "2026-06-30",
+        "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20260630&fields=CERT%2CNAME%2CNUMEMP%2CREPDTE&limit=10000"
+      }
+    ],
+    "limitations": "Original-period FTE values verified, not refreshed to the newer quarter. Local employment reports, contacts, email delivery and phone response were not reverified."
+  },
+  "referenceEndpointChecks": {
+    "results": [
+      {
+        "id": "seed-project",
+        "url": "https://csd.wustl.edu/items/seed-for-oklahoma-kids-seed-ok-2/",
+        "finalUrl": "https://csd.wustl.edu/items/seed-for-oklahoma-kids-seed-ok-2/",
+        "checkedAt": "2026-12-11T16:11:52.158Z",
+        "status": 200,
+        "contentType": "text/html; charset=UTF-8",
+        "contentLength": null,
+        "lastModified": null,
+        "bytesRead": 144507,
+        "signatureHex": "3c21444f43545950",
+        "title": "SEED for Oklahoma Kids (SEED OK) | Center for Social Development | Washington University in St. Louis",
+        "blocked": false
+      },
+      {
+        "id": "seed-primary-report",
+        "url": "https://repository.library.washu.edu/csd_research/919/",
+        "finalUrl": "https://repository.library.washu.edu/csd_research/919/",
+        "checkedAt": "2026-12-11T16:11:52.422Z",
+        "status": 200,
+        "contentType": "text/html; charset=UTF-8",
+        "contentLength": null,
+        "lastModified": null,
+        "bytesRead": 38405,
+        "signatureHex": "0a3c21444f435459",
+        "title": "\"A Long-Term Experiment on Child Development Accounts: Update and Impac\" by Jin Huang, Sondra G. Beverly et al.",
+        "blocked": false
+      },
+      {
+        "id": "nces-catalog",
+        "url": "https://catalog.data.gov/dataset/public-school-locations-current",
+        "finalUrl": "https://catalog.data.gov/dataset/public-school-locations-current",
+        "checkedAt": "2026-12-11T16:11:52.429Z",
+        "status": 206,
+        "contentType": "text/html; charset=utf-8",
+        "contentLength": "65536",
+        "lastModified": null,
+        "bytesRead": 65536,
+        "signatureHex": "3c21444f43545950",
+        "title": null,
+        "blocked": false
+      },
+      {
+        "id": "nces-school-zip",
+        "url": "https://nces.ed.gov/ccd/Data/zip/ccd_sch_029_2425_w_0a_051425.zip",
+        "finalUrl": "https://nces.ed.gov/ccd/Data/zip/ccd_sch_029_2425_w_0a_051425.zip",
+        "checkedAt": "2026-12-11T16:11:53.042Z",
+        "status": 206,
+        "contentType": "application/x-zip-compressed",
+        "contentLength": "65536",
+        "lastModified": "Mon, 05 Jan 2026 22:36:48 GMT",
+        "bytesRead": 65536,
+        "signatureHex": "504b030414000000",
+        "title": null,
+        "blocked": false
+      },
+      {
+        "id": "nces-district-zip",
+        "url": "https://nces.ed.gov/ccd/Data/zip/ccd_lea_029_2425_w_0a_051425.zip",
+        "finalUrl": "https://nces.ed.gov/ccd/Data/zip/ccd_lea_029_2425_w_0a_051425.zip",
+        "checkedAt": "2026-12-11T16:11:53.048Z",
+        "status": 206,
+        "contentType": "application/x-zip-compressed",
+        "contentLength": "65536",
+        "lastModified": "Mon, 05 Jan 2026 22:36:19 GMT",
+        "bytesRead": 65536,
+        "signatureHex": "504b030414000000",
+        "title": null,
+        "blocked": false
+      },
+      {
+        "id": "nces-current-geoservice",
+        "url": "https://services1.arcgis.com/Ua5sjt3LWTPigjyD/arcgis/rest/services/Public_School_Locations_Current/FeatureServer/0?f=pjson",
+        "finalUrl": "https://services1.arcgis.com/Ua5sjt3LWTPigjyD/arcgis/rest/services/Public_School_Locations_Current/FeatureServer/0?f=pjson",
+        "checkedAt": "2026-12-11T16:11:53.053Z",
+        "status": 206,
+        "contentType": "application/json; charset=utf-8",
+        "contentLength": "20437",
+        "lastModified": "Tue, 02 Jun 2026 18:19:12 GMT",
+        "bytesRead": 20437,
+        "signatureHex": "7b0d0a2020226375",
+        "title": null,
+        "blocked": false
+      },
+      {
+        "id": "career-downloads",
+        "url": "https://cloudfront.careeronestop.org/Developers/Data/data-downloads.aspx",
+        "checkedAt": "2026-12-11T16:11:53.755Z",
+        "error": "TypeError: fetch failed"
+      },
+      {
+        "id": "workforce-boards-xlsx",
+        "url": "https://cloudfront.careeronestop.org/TridionMultimedia/tcm24-54603_XLS_Local_WDB_ACC.xlsx",
+        "checkedAt": "2026-12-11T16:11:53.760Z",
+        "error": "TypeError: fetch failed"
+      },
+      {
+        "id": "american-job-centers-xlsx",
+        "url": "https://cloudfront.careeronestop.org/TridionMultimedia/tcm24-51446_XLS_AJC_Data_ACC.xlsx",
+        "checkedAt": "2026-12-11T16:11:53.765Z",
+        "error": "TypeError: fetch failed"
+      }
+    ]
+  },
+  "remainingLimitations": [
+    "SpaceX dynamic updates index remains unavailable to the automated collector; its specific announcement and original donor posts were reviewed separately.",
+    "CareerOneStop download and WDB/AJC source requests failed DNS resolution. Existing dated directory snapshots and contact-review dates are retained.",
+    "Bounded searches cannot establish the absence of every additional donor announcement. Financial records use primary evidence only."
+  ]
+}

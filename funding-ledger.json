@@ -247,18 +247,18 @@
       "name": "Brenda & Frank Slootman",
       "kind": "philanthropy",
       "asset": "cash",
-      "status": "announced",
+      "status": "deposits-reported",
       "benefit": {
         "en": "$1,000 per eligible Montana child",
         "es": "$1,000 por niño elegible de Montana"
       },
       "eligibility": {
-        "en": "Montana children born in 2023 or 2024; the announcement covers over 22,000 children.",
-        "es": "Niños de Montana nacidos en 2023 o 2024; el anuncio abarca a más de 22,000 niños."
+        "en": "Children born in 2023 or 2024 in Montana ZIP codes, using the auto-enrollment address from 2024 and 2025 IRS tax returns and Social Security records. App address changes after November 17, 2026 were not used.",
+        "es": "Niños nacidos en 2023 o 2024 en códigos postales de Montana, según la dirección de inscripción automática obtenida de las declaraciones del IRS de 2024 y 2025 y los registros del Seguro Social. No se usaron cambios de dirección en la aplicación posteriores al 17 de noviembre de 2026."
       },
       "detail": {
-        "en": "The official program announces the donation and beneficiary group. It does not separately publish a total actually paid or a completion date for every individual deposit.",
-        "es": "El programa oficial anuncia la donación y el grupo de beneficiarios. No publica por separado un total efectivamente pagado ni una fecha de finalización de todos los depósitos."
+        "en": "The gift administrator reports funding on November 19, 2026. The official announcement describes over 22,000 eligible children, but neither source publishes an aggregate amount actually paid. The $1,000 per-child benefit is not an exact total payment.",
+        "es": "El administrador del aporte informa que se financió el 19 de noviembre de 2026. El anuncio oficial describe a más de 22,000 niños elegibles, pero ninguna fuente publica el monto total efectivamente pagado. El beneficio de $1,000 por niño no es un pago total exacto."
       },
       "aggregateCommitment": null,
       "actualPaid": null,
@@ -275,6 +275,19 @@
             "es": "$1,000 por niño elegible. El número aproximado de niños no establece un total exacto de $22 millones pagados."
           },
           "sourceUrl": "https://trumpaccounts.gov/news/trump-accounts-announces-slootman-family-donation-to-montana-children/"
+        },
+        {
+          "date": "2026-11-19",
+          "type": "deposit-report",
+          "title": {
+            "en": "Gift funding reported",
+            "es": "Financiación del aporte informada"
+          },
+          "detail": {
+            "en": "The administrator explicitly reports funding on November 19, 2026. The undated page does not publish an aggregate paid amount.",
+            "es": "El administrador informa expresamente que se financió el 19 de noviembre de 2026. La página sin fecha de publicación no publica un monto total pagado."
+          },
+          "sourceUrl": "https://investamerica.org/slootman-montana-gift-eligibility/"
         }
       ],
       "sources": [
@@ -285,6 +298,14 @@
           },
           "url": "https://trumpaccounts.gov/news/trump-accounts-announces-slootman-family-donation-to-montana-children/",
           "publishedDate": "2026-11-19"
+        },
+        {
+          "label": {
+            "en": "Slootman gift administrator eligibility report",
+            "es": "Informe de elegibilidad del administrador del aporte Slootman"
+          },
+          "url": "https://investamerica.org/slootman-montana-gift-eligibility/",
+          "publishedDate": null
         }
       ],
       "reviewedOn": "2026-12-11"
@@ -304,8 +325,8 @@
         "es": "Cuentas Trump actualmente activas, según el comunicado de la empresa del 25 de noviembre."
       },
       "detail": {
-        "en": "This is a corporate stock commitment, not an employee benefit or cash deposit. Final account count, total shares, dollar value and completed transfers are not disclosed. The company describes approval and other contingencies.",
-        "es": "Es un compromiso corporativo de acciones, no un beneficio laboral ni un depósito en efectivo. No se publican el número final de cuentas, el total de acciones, el valor en dólares ni transferencias completadas. La empresa señala aprobaciones y otras condiciones."
+        "en": "This is a corporate stock commitment, not an employee benefit or cash deposit. Final account count, total shares, dollar value and completed transfers are not disclosed. The company describes approval and other contingencies. On December 6, Musk said he hoped the first corporate shares could be distributed within about a week. This was an expectation, not confirmation of delivery or a firm deadline.",
+        "es": "Es un compromiso corporativo de acciones, no un beneficio laboral ni un depósito en efectivo. No se publican el número final de cuentas, el total de acciones, el valor en dólares ni transferencias completadas. La empresa señala aprobaciones y otras condiciones. El 6 de diciembre, Musk dijo que esperaba que las primeras acciones corporativas pudieran distribuirse en aproximadamente una semana. Era una expectativa, no una confirmación de entrega ni un plazo firme."
       },
       "aggregateCommitment": null,
       "actualPaid": null,
@@ -322,6 +343,19 @@
             "es": "Una acción Clase A de nueva emisión para cada cuenta actualmente activa, sujeta a las condiciones indicadas."
           },
           "sourceUrl": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx"
+        },
+        {
+          "date": "2026-12-06",
+          "type": "commitment",
+          "title": {
+            "en": "Corporate-share timing expectation",
+            "es": "Previsión de entrega de las acciones corporativas"
+          },
+          "detail": {
+            "en": "Musk hoped the first SpaceX shares could be distributed within about a week of this post. This is not a firm deadline or evidence that the shares were delivered.",
+            "es": "Musk esperaba que las primeras acciones de SpaceX pudieran distribuirse en aproximadamente una semana desde esta publicación. No es un plazo firme ni prueba de que las acciones se hayan entregado."
+          },
+          "sourceUrl": "https://x.com/elonmusk/status/2129706654359036267"
         }
       ],
       "sources": [
@@ -332,6 +366,14 @@
           },
           "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx",
           "publishedDate": "2026-11-25"
+        },
+        {
+          "label": {
+            "en": "Elon Musk’s December 6 timing update",
+            "es": "Actualización de plazos de Elon Musk del 6 de diciembre"
+          },
+          "url": "https://x.com/elonmusk/status/2129706654359036267",
+          "publishedDate": "2026-12-06"
         }
       ],
       "reviewedOn": "2026-12-11"
@@ -351,8 +393,8 @@
         "es": "Compromiso personal vinculado a la donación de acciones de la empresa."
       },
       "detail": {
-        "en": "The November 25 release describes the initial match of SpaceX’s share count. The December 1 White House report adds a pledge of one further share every year. Neither source confirms completed transfers, a dollar total or the duration of the annual pledge.",
-        "es": "El comunicado del 25 de noviembre describe la igualación inicial del número de acciones de SpaceX. El informe de la Casa Blanca del 1 de diciembre añade la promesa de una acción adicional cada año. Ninguna fuente confirma transferencias completadas, un total en dólares ni la duración de la promesa anual."
+        "en": "The November 25 release describes the initial personal match of SpaceX’s share count. The December 1 White House report adds a pledge of one further share every year. On December 6, Musk said he expected his personal matching share when his lockup expires in June 2027. This is conditional expected timing, not a completed transfer or a firm delivery day. The aggregate share total, dollar value and duration of the annual pledge remain undisclosed.",
+        "es": "El comunicado del 25 de noviembre describe la igualación personal inicial del número de acciones de SpaceX. El informe de la Casa Blanca del 1 de diciembre añade la promesa de una acción adicional cada año. El 6 de diciembre, Musk dijo que esperaba aportar su acción personal de igualación cuando venza su período de bloqueo en junio de 2027. Es una previsión condicionada, no una transferencia completada ni un día firme de entrega. El total de acciones, su valor en dólares y la duración de la promesa anual siguen sin divulgarse."
       },
       "aggregateCommitment": null,
       "actualPaid": null,
@@ -382,6 +424,19 @@
             "es": "Se promete una acción adicional cada año. No se publican la duración, el calendario de entrega, el total de acciones ni su valor. No se cuenta como depósito completado."
           },
           "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/"
+        },
+        {
+          "date": "2026-12-06",
+          "type": "commitment",
+          "title": {
+            "en": "Conditional personal-share timing update",
+            "es": "Previsión condicionada para la acción personal"
+          },
+          "detail": {
+            "en": "Musk expected his personal matching share when his lockup expires in June 2027. No delivery day or completed transfer is confirmed.",
+            "es": "Musk esperaba aportar su acción personal de igualación cuando venza su período de bloqueo en junio de 2027. No se confirma un día de entrega ni una transferencia completada."
+          },
+          "sourceUrl": "https://x.com/elonmusk/status/2129706654359036267"
         }
       ],
       "sources": [
@@ -400,6 +455,14 @@
           },
           "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
           "publishedDate": "2026-12-01"
+        },
+        {
+          "label": {
+            "en": "Elon Musk’s December 6 timing update",
+            "es": "Actualización de plazos de Elon Musk del 6 de diciembre"
+          },
+          "url": "https://x.com/elonmusk/status/2129706654359036267",
+          "publishedDate": "2026-12-06"
         }
       ],
       "reviewedOn": "2026-12-11"
@@ -447,6 +510,147 @@
           },
           "url": "https://investamerica.org/mehta-san-francisco-gift-eligibility/",
           "publishedDate": null
+        }
+      ],
+      "reviewedOn": "2026-12-11"
+    },
+    {
+      "id": "gerstner",
+      "name": "Brad Gerstner Family Foundation",
+      "kind": "philanthropy",
+      "asset": "cash",
+      "status": "deposits-reported",
+      "benefit": {
+        "en": "$250 per eligible child",
+        "es": "$250 por niño elegible"
+      },
+      "eligibility": {
+        "en": "Children born in 2023 or 2024 in Indiana ZIP codes with median family income of $150,000 or less, or no reported median family income.",
+        "es": "Niños nacidos en 2023 o 2024 en códigos postales de Indiana con ingresos familiares medianos de $150,000 o menos, o sin ingresos familiares medianos publicados."
+      },
+      "detail": {
+        "en": "The gift administrator reports all deposits made by October 13. The page does not state a publication date or a year for that funding date, so the timeline does not assign one. No recipient count, aggregate commitment or aggregate paid amount is published.",
+        "es": "El administrador del aporte informa que todos los depósitos se realizaron a más tardar el 13 de octubre. La página no indica una fecha de publicación ni el año de esa fecha de financiación, por lo que la cronología no le asigna uno. No se publican el número de beneficiarios, el compromiso total ni el monto total pagado."
+      },
+      "aggregateCommitment": null,
+      "actualPaid": null,
+      "events": [
+        {
+          "date": null,
+          "type": "deposit-report",
+          "title": {
+            "en": "Deposits reported complete",
+            "es": "Depósitos informados como realizados"
+          },
+          "detail": {
+            "en": "The administrator states all deposits were made by October 13, without explicitly stating a year. The per-child benefit is $250; the aggregate paid total is not publicly disclosed.",
+            "es": "El administrador indica que todos los depósitos se realizaron a más tardar el 13 de octubre, sin indicar expresamente el año. El beneficio es de $250 por niño; el total pagado no se ha divulgado públicamente."
+          },
+          "sourceUrl": "https://investamerica.org/brad-gerstner-indiana-gift-eligibility/"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Gerstner gift administrator eligibility report",
+            "es": "Informe de elegibilidad del administrador del aporte Gerstner"
+          },
+          "url": "https://investamerica.org/brad-gerstner-indiana-gift-eligibility/",
+          "publishedDate": null
+        }
+      ],
+      "reviewedOn": "2026-12-11"
+    },
+    {
+      "id": "dalio",
+      "name": "Ray & Barbara Dalio",
+      "kind": "philanthropy",
+      "asset": "cash",
+      "status": "announced",
+      "benefit": {
+        "en": "$250 additional per eligible child",
+        "es": "$250 adicionales por niño elegible"
+      },
+      "eligibility": {
+        "en": "The original announcement initially targets approximately 300,000 Connecticut children under 10 in ZIP codes with median income below $150,000, following the Dell model. These are the announcement’s eligibility terms, not a current deposit confirmation.",
+        "es": "El anuncio original se dirige inicialmente a aproximadamente 300,000 niños de Connecticut menores de 10 años en códigos postales con ingresos medianos inferiores a $150,000, siguiendo el modelo de Dell. Son los términos de elegibilidad del anuncio, no una confirmación actual de depósitos."
+      },
+      "detail": {
+        "en": "Dalio Philanthropies announced the additional $250-per-child gift on December 17, 2025. The source gives approximate reach, but does not separately publish an aggregate commitment or a completed paid amount. Multiplying an approximate child count does not establish an exact total.",
+        "es": "Dalio Philanthropies anunció el aporte adicional de $250 por niño el 17 de diciembre de 2025. La fuente indica un alcance aproximado, pero no publica por separado un compromiso total ni un monto pagado completado. Multiplicar una cantidad aproximada de niños no establece un total exacto."
+      },
+      "aggregateCommitment": null,
+      "actualPaid": null,
+      "events": [
+        {
+          "date": "2025-12-17",
+          "type": "announcement",
+          "title": {
+            "en": "Connecticut gift announced",
+            "es": "Aporte para Connecticut anunciado"
+          },
+          "detail": {
+            "en": "An additional $250 per eligible child was announced. Approximate reach is not an exact aggregate commitment or evidence that all deposits are complete.",
+            "es": "Se anunciaron $250 adicionales por niño elegible. El alcance aproximado no es un compromiso total exacto ni prueba de que todos los depósitos se hayan completado."
+          },
+          "sourceUrl": "https://www.daliophilanthropies.org/2025/12/17/dalios-connecticut-trump-account/"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Dalio Philanthropies original gift announcement",
+            "es": "Anuncio original del aporte de Dalio Philanthropies"
+          },
+          "url": "https://www.daliophilanthropies.org/2025/12/17/dalios-connecticut-trump-account/",
+          "publishedDate": "2025-12-17"
+        }
+      ],
+      "reviewedOn": "2026-12-11"
+    },
+    {
+      "id": "brown",
+      "name": "Tom & Michelle Brown",
+      "kind": "personal-stock",
+      "asset": "shares",
+      "status": "announced",
+      "benefit": {
+        "en": "Gift share of personal Anthropic stock",
+        "es": "Aporte de acciones personales de Anthropic"
+      },
+      "eligibility": {
+        "en": "Children born in 2022–2026, as described in the announcement, with an announced reach of nearly 20 million children.",
+        "es": "Niños nacidos entre 2022 y 2026, según el anuncio, con un alcance anunciado de casi 20 millones de niños."
+      },
+      "detail": {
+        "en": "Tom Brown announced on December 11 that he and his wife Michelle would give personal Anthropic shares through Trump Accounts. The statement describes a gift share for each child in the announced birth-year group. It does not establish an exact aggregate share count, the size of each gift share, a dollar valuation or completed transfers. The announced child count is not an aggregate share total.",
+        "es": "Tom Brown anunció el 11 de diciembre que él y su esposa Michelle aportarían acciones personales de Anthropic a través de las cuentas Trump. La declaración describe un aporte de acciones para cada niño del grupo de años de nacimiento anunciado. No establece un total exacto de acciones, el tamaño de cada aporte, una valoración en dólares ni transferencias completadas. La cantidad de niños anunciada no es un total de acciones."
+      },
+      "aggregateCommitment": null,
+      "actualPaid": null,
+      "events": [
+        {
+          "date": "2026-12-11",
+          "type": "announcement",
+          "title": {
+            "en": "Personal Anthropic stock gift announced",
+            "es": "Aporte personal de acciones de Anthropic anunciado"
+          },
+          "detail": {
+            "en": "The donor’s December 11 statement announces the gift for children born in 2022–2026. Delivery, an exact aggregate share count and a dollar value remain unconfirmed.",
+            "es": "La declaración del donante del 11 de diciembre anuncia el aporte para niños nacidos entre 2022 y 2026. La entrega, el total exacto de acciones y el valor en dólares siguen sin confirmarse."
+          },
+          "sourceUrl": "https://x.com/NotTomBrown/status/2131402783832056235"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Tom Brown’s original gift announcement",
+            "es": "Anuncio original del aporte de Tom Brown"
+          },
+          "url": "https://x.com/NotTomBrown/status/2131402783832056235",
+          "publishedDate": "2026-12-11"
         }
       ],
       "reviewedOn": "2026-12-11"

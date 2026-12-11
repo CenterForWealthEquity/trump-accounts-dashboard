@@ -1,6 +1,98 @@
 {
   "entries": [
     {
+      "id": "source-review-2026-12-11T16:07:25.972Z",
+      "checkedAt": "2026-12-11T16:07:25.972Z",
+      "status": "partial",
+      "sourceOk": 21,
+      "sourceTotal": 22,
+      "changesReported": 0,
+      "metrics": [
+        {
+          "id": "deposits",
+          "label": "Total contributions received",
+          "value": 9000000000,
+          "unit": "USD",
+          "qualifier": "over",
+          "asOf": "2026-12-01",
+          "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+          "sourceLabel": "White House"
+        },
+        {
+          "id": "federal",
+          "label": "Federal seed contributions",
+          "value": 1300000000,
+          "unit": "USD",
+          "qualifier": "rounded",
+          "asOf": "2026-10-07",
+          "source": "https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/",
+          "sourceLabel": "White House"
+        },
+        {
+          "id": "family",
+          "label": "Family & friend contributions",
+          "value": 1000000000,
+          "unit": "USD",
+          "qualifier": "over",
+          "asOf": "2026-12-01",
+          "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+          "sourceLabel": "White House"
+        },
+        {
+          "id": "philanthropy",
+          "label": "Philanthropic gifts deposited",
+          "value": 2600000000,
+          "unit": "USD",
+          "qualifier": "rounded",
+          "asOf": "2026-10-07",
+          "source": "https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/",
+          "sourceLabel": "White House"
+        },
+        {
+          "id": "accounts",
+          "label": "Accounts created",
+          "value": 70000000,
+          "unit": "accounts",
+          "qualifier": "nearly",
+          "asOf": "2026-12-01",
+          "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+          "sourceLabel": "White House"
+        },
+        {
+          "id": "automatic",
+          "label": "Created automatically",
+          "value": 60000000,
+          "unit": "accounts",
+          "qualifier": "over",
+          "asOf": "2026-12-01",
+          "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+          "sourceLabel": "White House"
+        },
+        {
+          "id": "companies",
+          "label": "Companies committed",
+          "value": 100,
+          "unit": "companies",
+          "qualifier": "over",
+          "asOf": "2026-12-01",
+          "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+          "sourceLabel": "White House"
+        },
+        {
+          "id": "funded",
+          "label": "Accounts with contributions",
+          "value": 27000000,
+          "unit": "accounts",
+          "qualifier": "over",
+          "asOf": "2026-12-01",
+          "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+          "sourceLabel": "White House"
+        }
+      ],
+      "reportChanges": [],
+      "hasPrevious": true
+    },
+    {
       "id": "source-review-2026-12-11T15:44:45.726Z",
       "checkedAt": "2026-12-11T15:44:45.726Z",
       "status": "partial",
@@ -2695,88 +2787,6 @@
     {
       "id": "5f9484b4-12be-4aa3-b581-aebc5beb68e9",
       "checkedAt": "2026-10-20T21:48:49.545Z",
-      "status": "success",
-      "sourceOk": 8,
-      "sourceTotal": 8,
-      "changesReported": 0,
-      "metrics": [
-        {
-          "id": "deposits",
-          "label": "Total deposited",
-          "value": 4500000000,
-          "unit": "USD",
-          "qualifier": "over",
-          "asOf": "2026-10-07",
-          "source": "https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/",
-          "sourceLabel": "White House"
-        },
-        {
-          "id": "federal",
-          "label": "Federal seed contributions",
-          "value": 1300000000,
-          "unit": "USD",
-          "qualifier": "rounded",
-          "asOf": "2026-10-07",
-          "source": "https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/",
-          "sourceLabel": "White House"
-        },
-        {
-          "id": "family",
-          "label": "Family & friend contributions",
-          "value": 600000000,
-          "unit": "USD",
-          "qualifier": "over",
-          "asOf": "2026-10-07",
-          "source": "https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/",
-          "sourceLabel": "White House"
-        },
-        {
-          "id": "philanthropy",
-          "label": "Philanthropic gifts deposited",
-          "value": 2600000000,
-          "unit": "USD",
-          "qualifier": "rounded",
-          "asOf": "2026-10-07",
-          "source": "https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/",
-          "sourceLabel": "White House"
-        },
-        {
-          "id": "accounts",
-          "label": "Accounts created",
-          "value": 70000000,
-          "unit": "accounts",
-          "qualifier": "nearly",
-          "asOf": "2026-10-07",
-          "source": "https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/",
-          "sourceLabel": "White House"
-        },
-        {
-          "id": "automatic",
-          "label": "Created automatically",
-          "value": 60000000,
-          "unit": "accounts",
-          "qualifier": "over",
-          "asOf": "2026-10-07",
-          "source": "https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/",
-          "sourceLabel": "White House"
-        },
-        {
-          "id": "companies",
-          "label": "Companies committed",
-          "value": 70,
-          "unit": "companies",
-          "qualifier": "over",
-          "asOf": "2026-10-07",
-          "source": "https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/",
-          "sourceLabel": "White House"
-        }
-      ],
-      "reportChanges": [],
-      "hasPrevious": true
-    },
-    {
-      "id": "a2d1c007-8220-47bc-827c-927e0a80e63b",
-      "checkedAt": "2026-10-20T18:16:05.594Z",
       "status": "success",
       "sourceOk": 8,
       "sourceTotal": 8,

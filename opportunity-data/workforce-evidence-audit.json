@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-11-03T16:50:12.974Z",
+  "checkedAt": "2026-12-11T16:09:10.624Z",
   "coverage": {
     "profiles": 586,
     "overall": 288,
     "city": 7,
     "widerArea": 9
   },
-  "latestAvailablePeriod": "2026-06-30",
+  "latestAvailablePeriod": "2026-09-30",
   "latestPeriodUrl": "https://api.fdic.gov/banks/financials?fields=REPDTE&sort_by=REPDTE&sort_order=DESC&limit=1",
   "profilesChecked": 288,
   "matched": 288,

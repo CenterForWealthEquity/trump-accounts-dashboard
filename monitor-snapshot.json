@@ -341,7 +341,7 @@
   "stateAsOf": "2026-07-30",
   "stateSource": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20026.htm",
   "statePublished": "2026-09-30",
-  "checkedAt": "2026-12-11T15:44:45.726Z",
+  "checkedAt": "2026-12-11T16:07:25.972Z",
   "status": "partial",
   "changes": 0,
   "checks": [
@@ -396,9 +396,9 @@
     {
       "name": "Slootman announcement",
       "url": "https://trumpaccounts.gov/news/trump-accounts-announces-slootman-family-donation-to-montana-children/",
-      "status": "error",
+      "status": "ok",
       "outcome": "unverified",
-      "detail": "fetch failed",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
       "metrics": []
     },
     {
@@ -554,6 +554,8 @@
       "companies",
       "funded"
     ],
-    "stateVerified": false
+    "stateVerified": true,
+    "stateVerifiedAt": "2026-12-11T16:07:43.437Z",
+    "stateEvidence": "/source-audit.json"
   }
 }

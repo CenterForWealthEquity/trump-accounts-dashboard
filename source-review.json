@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-11T15:44:45.726Z",
+  "checkedAt": "2026-12-11T16:07:25.972Z",
   "status": "attention",
   "mode": "review-required",
   "summary": {
-    "pagesReached": 20,
+    "pagesReached": 21,
     "claimsVerified": 8,
     "claimsExpected": 8,
     "unverifiedClaims": 0,
     "newReports": 0,
-    "fetchFailures": 2,
+    "fetchFailures": 1,
     "ambiguousReports": 0,
     "proposedChanges": 0
   },
@@ -72,11 +72,11 @@
     {
       "name": "Slootman announcement",
       "url": "https://trumpaccounts.gov/news/trump-accounts-announces-slootman-family-donation-to-montana-children/",
-      "status": "fetch-failed",
-      "publishedDate": null,
-      "detail": "fetch failed",
+      "status": "page-reachable",
+      "publishedDate": "2026-11-19",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
       "verifiedMetricIds": [],
-      "detailEs": "No se pudo consultar la fuente. Se conservan las cifras aprobadas. No fue posible establecer la conexión con la fuente."
+      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
     },
     {
       "name": "SpaceX stock commitment",
