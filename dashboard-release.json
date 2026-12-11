@@ -1,19 +1,19 @@
 {
-  "version": "2026.12.08.4",
-  "releasedOn": "2026-12-08",
-  "sourceReviewAtRelease": "2026-12-08T16:28:13.042Z",
+  "version": "2026.12.11.1",
+  "releasedOn": "2026-12-11",
+  "sourceReviewAtRelease": "2026-12-11T15:44:45.726Z",
   "latestNationalReportAtRelease": "2026-12-01",
-  "financialDataChanged": false,
+  "financialDataChanged": true,
   "changes": [
     {
       "id": "figures",
       "title": {
-        "en": "Current funding information",
-        "es": "Información actual de los aportes"
+        "en": "Figures & donor gifts",
+        "es": "Cifras y donaciones"
       },
       "detail": {
-        "en": "Family and friends shows more than $1 billion. Updated federal and philanthropic national deposit totals are marked as undisclosed, with fiscal evidence and individual gifts clearly separated.",
-        "es": "Familiares y amigos muestra más de $1 mil millones. Los totales nacionales actualizados de depósitos federales y filantrópicos se indican como no divulgados, con la evidencia fiscal y las donaciones individuales separadas."
+        "en": "The December 11 review confirms the existing national figures. The donor timeline adds the Mehta $100-per-child San Francisco gift, funded November 11; its aggregate total is not disclosed.",
+        "es": "La revisión del 11 de diciembre confirma las cifras nacionales existentes. La cronología añade la donación Mehta de $100 por niño en San Francisco, financiada el 11 de noviembre; no se divulga su total agregado."
       },
       "link": {
         "en": "Explore contributions",
@@ -27,8 +27,8 @@
         "es": "Evidencia que puedes consultar"
       },
       "detail": {
-        "en": "Check which claims were confirmed, which reports were reviewed and which source could not be reached.",
-        "es": "Comprueba qué cifras se confirmaron, qué informes se revisaron y qué fuente no se pudo consultar."
+        "en": "Inspect the December 11 evidence: eight national claims confirmed, with source failures retained transparently. Each figure keeps its original report date.",
+        "es": "Consulta la evidencia del 11 de diciembre: ocho cifras nacionales confirmadas, con los fallos de consulta indicados de forma transparente. Cada cifra conserva la fecha de su informe original."
       },
       "link": {
         "en": "Open source review",
@@ -50,5 +50,6 @@
         "es": "Prueba tu plan"
       }
     }
-  ]
+  ],
+  "nationalFiguresChanged": false
 }

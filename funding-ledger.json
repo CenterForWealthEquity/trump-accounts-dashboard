@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedOn": "2026-12-08",
+  "reviewedOn": "2026-12-11",
   "familyMilestone": {
     "value": 1000000000,
     "qualifier": "over",
@@ -95,7 +95,7 @@
           "publishedDate": "2026-12-01"
         }
       ],
-      "reviewedOn": "2026-12-08"
+      "reviewedOn": "2026-12-11"
     },
     {
       "id": "shotwell",
@@ -180,7 +180,7 @@
           "publishedDate": null
         }
       ],
-      "reviewedOn": "2026-12-08"
+      "reviewedOn": "2026-12-11"
     },
     {
       "id": "bisignano",
@@ -240,7 +240,7 @@
           "publishedDate": "2026-10-29"
         }
       ],
-      "reviewedOn": "2026-12-08"
+      "reviewedOn": "2026-12-11"
     },
     {
       "id": "slootman",
@@ -287,7 +287,7 @@
           "publishedDate": "2026-11-19"
         }
       ],
-      "reviewedOn": "2026-12-08"
+      "reviewedOn": "2026-12-11"
     },
     {
       "id": "spacex",
@@ -334,7 +334,7 @@
           "publishedDate": "2026-11-25"
         }
       ],
-      "reviewedOn": "2026-12-08"
+      "reviewedOn": "2026-12-11"
     },
     {
       "id": "musk",
@@ -402,7 +402,54 @@
           "publishedDate": "2026-12-01"
         }
       ],
-      "reviewedOn": "2026-12-08"
+      "reviewedOn": "2026-12-11"
+    },
+    {
+      "id": "mehta",
+      "name": "Neil & Jash Mehta",
+      "kind": "philanthropy",
+      "asset": "cash",
+      "status": "deposits-reported",
+      "benefit": {
+        "en": "$100 per eligible child",
+        "es": "$100 por niño elegible"
+      },
+      "eligibility": {
+        "en": "Children born in 2016–2024 in San Francisco ZIP codes, using the auto-enrollment address from 2024 and 2025 IRS tax returns and Social Security records. App address changes after November 11, 2026 were not used.",
+        "es": "Niños nacidos en 2016–2024 en códigos postales de San Francisco, según la dirección de inscripción automática obtenida de las declaraciones de impuestos del IRS de 2024 y 2025 y los registros del Seguro Social. No se usaron cambios de dirección en la aplicación posteriores al 11 de noviembre de 2026."
+      },
+      "detail": {
+        "en": "The gift administrator explicitly states the $100-per-child gift was funded on November 11, 2026. This is the reported funding date, not the publication date of the undated eligibility page. The page does not publish a recipient count, aggregate commitment or aggregate amount paid.",
+        "es": "El administrador del aporte afirma expresamente que se financió el aporte de $100 por niño el 11 de noviembre de 2026. Es la fecha de financiación informada, no la fecha de publicación de la página de elegibilidad sin fecha. La página no publica el número de beneficiarios, el compromiso total ni el monto total pagado."
+      },
+      "aggregateCommitment": null,
+      "actualPaid": null,
+      "events": [
+        {
+          "date": "2026-11-11",
+          "type": "deposit-report",
+          "title": {
+            "en": "Gift funding reported",
+            "es": "Financiación del aporte informada"
+          },
+          "detail": {
+            "en": "The administrator reports the gift was funded on this date. The per-child benefit is $100; the aggregate paid total is not publicly disclosed.",
+            "es": "El administrador informa que se financió el aporte en esta fecha. El beneficio es de $100 por niño; el total pagado no se ha divulgado públicamente."
+          },
+          "sourceUrl": "https://investamerica.org/mehta-san-francisco-gift-eligibility/"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Mehta gift administrator eligibility report",
+            "es": "Informe de elegibilidad del administrador del aporte Mehta"
+          },
+          "url": "https://investamerica.org/mehta-san-francisco-gift-eligibility/",
+          "publishedDate": null
+        }
+      ],
+      "reviewedOn": "2026-12-11"
     }
   ]
 }

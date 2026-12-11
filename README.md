@@ -1,22 +1,17 @@
 # Living Cities Dashboard — GitHub Pages edition
 
-This is **release 2026.12.08.4**, published December 8, 2026. Every page displays this release number and a bilingual overview linking to the contribution section, source review and simulator. Internal page links carry the release version to avoid reusing an older cached HTML page. The dashboard opens at `index.html`; the equity simulator and opportunity planner are included in the same folder. The finished website needs no npm install, Python service or build command on GitHub Pages.
+This is **release 2026.12.11.1**, published December 11, 2026. Every page displays this release number and a bilingual overview linking to the contribution section, source review and simulator. Internal page links carry the release version to avoid reusing an older cached HTML page. The dashboard opens at `index.html`; the equity simulator and opportunity planner are included in the same folder. The finished website needs no npm install, Python service or build command on GitHub Pages.
 
 Publication target: **https://centerforwealthequity.github.io/trump-accounts-dashboard/**. The repository's Actions tab records the deployment status. Copying this folder alone does not publish a website.
 
 ## What changed in this release
 
-- **Current information for all three funding sources:** family and friends shows more than $1 billion (December 1). Updated national deposit aggregates for federal seed funding and philanthropy are explicitly undisclosed. Treasury fiscal-period evidence and the confirmed individual Dell payment are shown as separate context. The October 7 chart uses a dated historical table, replacing the old amount cards. The Treasury AFR citation now points to physical page 22, printed page 21.
+- **December 11 source review:** eight of eight national claims remain supported. No new national figures, funding-source split or employer paid aggregate were found. Each value keeps its original reporting date; December 11 is the check date.
+- **A previously missing donor record:** the Neil and Jash Mehta gift provides $100 per eligible San Francisco child. The administrator says it was funded November 11, 2026. The total commitment and total paid are not publicly disclosed. It is not added to the national contribution total again.
+- **Current funding cards:** family and friends remains more than $1 billion (December 1). Updated federal deposit and nationwide philanthropic aggregates remain undisclosed. Treasury fiscal-period evidence and the individual Dell payment stay separate. October 7 figures remain in the collapsed historical table/chart.
+- **Clear release identity:** the dashboard, simulator and planner show this release number, and navigation keeps the current release version. Release dates, check dates and publication dates are distinct.
 
-- **Clear current family figure:** more than $1 billion, reported December 1, is displayed prominently. The complete October 7 chart, including its older $600 million family figure, is collapsed inside a clearly dated historical section. Its original figures are preserved.
-
-- **Visible release identity:** the dashboard, simulator and planner show the same release number, with English/Spanish release information and clear publication versus data-reporting dates. `dashboard-release.json` records the release identity. The saved financial data and source-review timestamps are unchanged from the preceding December 8 release.
-
-- **Updated public figures:** the December 1 White House report supports more than $9 billion in contributions, more than $1 billion from family and friends, and more than 100 companies committed. Each figure keeps its qualifier, source and reporting date. The October 7 funding-source breakdown remains a separate historical report.
-- **Contribution and payment timeline:** cash gifts, stock commitments and employer benefits show their eligibility, announcement/deposit dates and known payment status. A stock commitment is not converted into cash received. Missing aggregate commitments or paid amounts remain undisclosed rather than estimated.
-- **Source review with evidence:** the dashboard shows which claims were confirmed, which pages were only reached and which requests failed. The included GitHub Actions workflow can check approved official sources and propose changes for a maintainer to review.
-
-The existing design, illustrations, company directory, six simulator plans, English/Spanish interface, themes, presentations and browser-saved planner are retained.
+The established design, illustrations, company directory, six simulator plans, English/Spanish interface, themes, presentations and browser-saved planner are retained.
 
 ## Publish the folder when you are ready
 
@@ -30,15 +25,17 @@ The website uses relative asset paths, so your repository name does not need to 
 
 GitHub Pages setup: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 
-## What the December 8 checks establish
+## What the December 11 checks establish
 
-The source review ran on **December 8, 2026 at 11:28 a.m. Eastern**. All **eight national claims** remain supported by their original dated reports. The latest national contribution/account report remains December 1. The package includes **30 saved source checks**.
+The automated review ran on **December 11, 2026 at 10:44 a.m. Eastern**. It reached **20 of 22 requested pages**, confirmed **8 of 8 national claims**, and proposed **no numeric changes**. The latest national contribution/account report remains **December 1**. The package includes **30 saved checks** and matching snapshot/history timestamps.
 
-The broader review reached **21 pages**, confirmed **8 of 8 national claims**, proposed **no metric changes**, found **one newer report**, and recorded **one failed request** to the SpaceX investor index. The SpaceX announcement article itself was reached. The December 7 IRS filing-season reminder was reviewed and reiterates eligibility without publishing new national figures or donor payment totals. The review remains marked **Some sources need attention** because a successful claim verification does not mean every additional request succeeded.
+Two requests failed: the SpaceX investor index returned HTTP 403 and the Slootman announcement request failed. The saved review remains marked **Some sources need attention**, and prior supported records are retained. An article being reachable is not itself a claim verification. Donor records include their own review and event dates.
 
-Donor benefits and payment statuses were rechecked on December 8. A review date does not imply a new donation or payment. No newer employer-wide paid aggregate or replacement state enrollment table was found. State figures remain historical Forms 4547 processed before July 30, 2026; the automated national-claims parser does not independently re-verify that table.
+A manual review also added the older Mehta gift from its administrator's primary eligibility page. An undated administrator page does not establish an announcement date; the recorded November 11 date is its stated funding date. Per-child gifts do not establish an aggregate paid amount. No new stock-delivery confirmation was found.
 
-These are saved checks, not a promise that all sources are reachable now. A report date belongs to the source publication; a check date records when the monitor examined it. Packaging or reloading the website does not make a figure newer.
+No newer employer-wide paid aggregate or replacement state enrollment table was found. State figures remain historical electronic Forms 4547 processed before July 30, 2026. The automated national-claims parser does not independently re-verify that table.
+
+A report date belongs to the source publication; a check date records when it was examined. Packaging or reloading the website does not make a figure newer.
 
 ## Optional daily source-review workflow
 

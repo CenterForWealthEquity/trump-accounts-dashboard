@@ -341,7 +341,7 @@
   "stateAsOf": "2026-07-30",
   "stateSource": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20026.htm",
   "statePublished": "2026-09-30",
-  "checkedAt": "2026-12-08T16:28:13.042Z",
+  "checkedAt": "2026-12-11T15:44:45.726Z",
   "status": "partial",
   "changes": 0,
   "checks": [
@@ -366,7 +366,7 @@
       "url": "https://www.whitehouse.gov/releases/",
       "status": "ok",
       "outcome": "unverified",
-      "detail": "Source index reached; 2 candidate reports found. Reachability does not verify a claim.",
+      "detail": "Source index reached; 1 candidate reports found. Reachability does not verify a claim.",
       "metrics": []
     },
     {
@@ -396,9 +396,9 @@
     {
       "name": "Slootman announcement",
       "url": "https://trumpaccounts.gov/news/trump-accounts-announces-slootman-family-donation-to-montana-children/",
-      "status": "ok",
+      "status": "error",
       "outcome": "unverified",
-      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "detail": "fetch failed",
       "metrics": []
     },
     {
@@ -437,9 +437,25 @@
     },
     {
       "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/irs-reminder-taxpayers-can-correct-digital-asset-reporting-errors",
+      "status": "ok",
+      "outcome": "unverified",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "metrics": []
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/irs-updates-the-form-exempt-organizations-use-to-report-activities-outside-the-us-to-improve-transparency",
+      "status": "ok",
+      "outcome": "unverified",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "metrics": []
+    },
+    {
+      "name": "IRS news releases",
       "url": "https://www.irs.gov/newsroom/irs-reminder-get-ready-now-for-2027-filing-season",
       "status": "ok",
-      "outcome": "discovered",
+      "outcome": "unverified",
       "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
       "metrics": []
     },
@@ -510,22 +526,6 @@
     {
       "name": "IRS news releases",
       "url": "https://www.irs.gov/newsroom/irs-reminder-take-steps-now-to-make-tax-filing-in-2027-easier",
-      "status": "ok",
-      "outcome": "unverified",
-      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
-      "metrics": []
-    },
-    {
-      "name": "IRS news releases",
-      "url": "https://www.irs.gov/newsroom/irs-issues-frequently-asked-questions-about-the-low-income-communities-bonus-credit-amount-program",
-      "status": "ok",
-      "outcome": "unverified",
-      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
-      "metrics": []
-    },
-    {
-      "name": "IRS news releases",
-      "url": "https://www.irs.gov/newsroom/irs-appoints-10-new-members-to-electronic-tax-administration-advisory-committee",
       "status": "ok",
       "outcome": "unverified",
       "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
