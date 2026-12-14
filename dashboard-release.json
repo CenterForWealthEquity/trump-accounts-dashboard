@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.14.3",
+  "version": "2026.12.14.4",
   "releasedOn": "2026-12-14",
   "sourceReviewAtRelease": "2026-12-14T05:59:57.210Z",
   "latestNationalReportAtRelease": "2026-12-01",
@@ -38,16 +38,16 @@
     {
       "id": "plans",
       "title": {
-        "en": "Your plan, before & after",
-        "es": "Tu plan, antes y después"
+        "en": "Play the account journey",
+        "es": "Reproduce el recorrido de la cuenta"
       },
       "detail": {
-        "en": "Change who helps or an amount. Compare deposits, investment change and the projected balance per child or for the whole group.",
-        "es": "Cambia quién ayuda o un monto. Compara los aportes, el cambio de inversión y el saldo proyectado por niño o para todo el grupo."
+        "en": "Follow the balance year by year. Pause at any age, change who contributes, or replay the timeline. With reduced motion, the figures advance without visual effects.",
+        "es": "Sigue el saldo año a año. Puedes pausar a cualquier edad, cambiar quién aporta o repetir el recorrido. Con movimiento reducido, las cifras avanzan sin efectos visuales."
       },
       "link": {
-        "en": "Try your plan",
-        "es": "Prueba tu plan"
+        "en": "Watch the money change",
+        "es": "Mira cómo cambia el dinero"
       }
     }
   ],
