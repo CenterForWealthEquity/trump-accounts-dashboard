@@ -1,17 +1,19 @@
 # Living Cities Dashboard — GitHub Pages edition
 
-This is **release 2026.12.14.1**, published December 14, 2026. Every page displays this release number and a bilingual overview linking to the contribution section, source review and simulator. Internal page links carry the release version to avoid reusing an older cached HTML page. The dashboard opens at `index.html`; the equity simulator and opportunity planner are included in the same folder. The finished website needs no npm install, Python service or build command on GitHub Pages.
+This is **release 2026.12.14.2**, published December 14, 2026. Every page displays this release number and a bilingual overview linking to the contribution section, source review and simulator. Internal page links carry the release version to avoid reusing an older cached HTML page. The dashboard opens at `index.html`; the equity simulator and opportunity planner are included in the same folder. The finished website needs no npm install, Python service or build command on GitHub Pages.
 
 Publication target: **https://centerforwealthequity.github.io/trump-accounts-dashboard/**. The repository's Actions tab records the deployment status. Copying this folder alone does not publish a website.
 
 ## What changed on December 14
 
-[Open the contribution timeline](https://centerforwealthequity.github.io/trump-accounts-dashboard/?release=2026.12.14.1#funding-payment-timeline) to see all **11 gifts** in English or Spanish. The timeline opens automatically from this link. It stays collapsed on a regular visit.
+[Open the contribution timeline](https://centerforwealthequity.github.io/trump-accounts-dashboard/?release=2026.12.14.2#funding-payment-timeline) to see all **11 gifts** in English or Spanish. The timeline opens automatically from this link. It stays collapsed on a regular visit.
 
 - [Daniel Loeb](https://x.com/DanielSLoeb1/status/2128932971625226620) reported that his family foundation deposited **$1 million** across children’s accounts in Brooklyn ZIP code 11213. He reported the total on December 4. The per-child amount and transfer date remain unknown.
 - [Gwynne Shotwell](https://x.com/Gwynne_Shotwell/status/2131174571458146524) reported on December 10 that she and Robert had begun transferring their SpaceX shares. The timeline shows **Share transfers underway**. The final delivery count remains unknown. SpaceX and Elon Musk made separate pledges.
 - [Tom Brown and Michelle Valentine](https://x.com/NotTomBrown/status/2131402783832056235) announced one Anthropic share per eligible child. [Brown clarified](https://x.com/NotTomBrown/status/2131451785198141859) that the gift covers American children born from 2022 through 2026 regardless of ZIP code. The announcement does not confirm delivery.
 - The company directory now includes publication dates for BlackRock’s employee match, enrollment grant and fund selection. The review covered 13 profiles and 18 distinct sources. No company-wide payment total was identified in those sources.
+
+The state links now carry the selected state into the opportunity planner and back to the dashboard. The release number and state code travel as separate parameters.
 
 The dashboard keeps individual gifts separate from national figures to avoid double counting. The [December 1 national report](https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/) still supports more than $9 billion in deposits, including more than $1 billion from friends and family. The October 7 funding breakdown remains available as a historical reference.
 
