@@ -1,23 +1,23 @@
 {
-  "version": "2026.12.14.2",
+  "version": "2026.12.14.3",
   "releasedOn": "2026-12-14",
   "sourceReviewAtRelease": "2026-12-14T05:59:57.210Z",
   "latestNationalReportAtRelease": "2026-12-01",
-  "financialDataChanged": true,
+  "financialDataChanged": false,
   "changes": [
     {
       "id": "figures",
       "title": {
-        "en": "Donor updates",
-        "es": "Novedades de los donantes"
+        "en": "Funding by source",
+        "es": "Aportes por fuente"
       },
       "detail": {
-        "en": "Daniel Loeb reported $1 million in Brooklyn deposits. The Shotwells began transferring shares. Tom Brown and Michelle Valentine clarified who qualifies for their gift.",
-        "es": "Daniel Loeb informó de depósitos por $1 millón en Brooklyn. Los Shotwell empezaron a transferir acciones. Tom Brown y Michelle Valentine aclararon quiénes pueden recibir su donación."
+        "en": "See what Treasury issued, what family and friends contributed nationwide and what the Dells deposited for children. Each figure links to its source.",
+        "es": "Consulta los pagos del Tesoro, los aportes de familiares y amigos en todo el país y los depósitos de los Dell. Cada cifra enlaza a su fuente."
       },
       "link": {
-        "en": "Open the donor timeline",
-        "es": "Ver la cronología de donaciones"
+        "en": "See the three amounts",
+        "es": "Ver los tres montos"
       }
     },
     {
