@@ -341,7 +341,7 @@
   "stateAsOf": "2026-07-30",
   "stateSource": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20026.htm",
   "statePublished": "2026-09-30",
-  "checkedAt": "2026-12-11T16:07:25.972Z",
+  "checkedAt": "2026-12-14T05:59:57.210Z",
   "status": "partial",
   "changes": 0,
   "checks": [
@@ -555,7 +555,7 @@
       "funded"
     ],
     "stateVerified": true,
-    "stateVerifiedAt": "2026-12-11T16:07:43.437Z",
+    "stateVerifiedAt": "2026-12-14T06:00:05.811Z",
     "stateEvidence": "/source-audit.json"
   }
 }

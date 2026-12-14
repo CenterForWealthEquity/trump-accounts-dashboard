@@ -1,19 +1,19 @@
 # Living Cities Dashboard — GitHub Pages edition
 
-This is **release 2026.12.11.2**, published December 11, 2026. Every page displays this release number and a bilingual overview linking to the contribution section, source review and simulator. Internal page links carry the release version to avoid reusing an older cached HTML page. The dashboard opens at `index.html`; the equity simulator and opportunity planner are included in the same folder. The finished website needs no npm install, Python service or build command on GitHub Pages.
+This is **release 2026.12.14.1**, published December 14, 2026. Every page displays this release number and a bilingual overview linking to the contribution section, source review and simulator. Internal page links carry the release version to avoid reusing an older cached HTML page. The dashboard opens at `index.html`; the equity simulator and opportunity planner are included in the same folder. The finished website needs no npm install, Python service or build command on GitHub Pages.
 
 Publication target: **https://centerforwealthequity.github.io/trump-accounts-dashboard/**. The repository's Actions tab records the deployment status. Copying this folder alone does not publish a website.
 
-## What changed in this release
+## What changed on December 14
 
-- **December 11 source review:** eight of eight national claims remain supported. No new national figures, funding-source split or employer paid aggregate were found. Each value keeps its original reporting date; December 11 is the check date.
-- **Ten donor records:** Slootman now shows deposits reported on November 19. Added the previously omitted Gerstner and Dalio gifts and Tom and Michelle Brown's December 11 Anthropic-stock announcement. Musk's conditional June 2027 personal-match timing is recorded. Unknown aggregate amounts and unconfirmed deliveries stay unknown; gifts are not added to national totals again.
-- **All thirteen participating companies reviewed:** Robinhood's employee match and Vanguard's alternate-fund role are now included. Benefits, aggregate commitments and amounts actually paid remain distinct.
-- **Census release status corrected:** 2025 SAIPE was released December 10. The planner retains its labeled 2024 dataset pending a validated import that reconciles district boundaries and identifiers. ACS one-year and five-year release statuses are shown separately.
-- **Current funding cards:** family and friends remains more than $1 billion (December 1). Updated federal deposit and nationwide philanthropic aggregates remain undisclosed. Treasury fiscal-period evidence and the individual Dell payment stay separate. October 7 figures remain in the collapsed historical table/chart.
-- **Clear release identity:** the dashboard, simulator and planner show this release number, and navigation keeps the current release version. Release dates, check dates and publication dates are distinct.
+[Open the contribution timeline](https://centerforwealthequity.github.io/trump-accounts-dashboard/?release=2026.12.14.1#funding-payment-timeline) to see all **11 gifts** in English or Spanish. The timeline opens automatically from this link. It stays collapsed on a regular visit.
 
-The established design, illustrations, company directory, six simulator plans, English/Spanish interface, themes, presentations and browser-saved planner are retained.
+- [Daniel Loeb](https://x.com/DanielSLoeb1/status/2128932971625226620) reported that his family foundation deposited **$1 million** across children’s accounts in Brooklyn ZIP code 11213. He reported the total on December 4. The per-child amount and transfer date remain unknown.
+- [Gwynne Shotwell](https://x.com/Gwynne_Shotwell/status/2131174571458146524) reported on December 10 that she and Robert had begun transferring their SpaceX shares. The timeline shows **Share transfers underway**. The final delivery count remains unknown. SpaceX and Elon Musk made separate pledges.
+- [Tom Brown and Michelle Valentine](https://x.com/NotTomBrown/status/2131402783832056235) announced one Anthropic share per eligible child. [Brown clarified](https://x.com/NotTomBrown/status/2131451785198141859) that the gift covers American children born from 2022 through 2026 regardless of ZIP code. The announcement does not confirm delivery.
+- The company directory now includes publication dates for BlackRock’s employee match, enrollment grant and fund selection. The review covered 13 profiles and 18 distinct sources. No company-wide payment total was identified in those sources.
+
+The dashboard keeps individual gifts separate from national figures to avoid double counting. The [December 1 national report](https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/) still supports more than $9 billion in deposits, including more than $1 billion from friends and family. The October 7 funding breakdown remains available as a historical reference.
 
 ## Publish the folder when you are ready
 
@@ -27,19 +27,13 @@ The website uses relative asset paths, so your repository name does not need to 
 
 GitHub Pages setup: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 
-## What the December 11 checks establish
+## Scope of the December 14 review
 
-The automated review ran on **December 11, 2026 at 11:07 a.m. Eastern**. It reached **21 of 22 requested pages**, confirmed **8 of 8 national claims**, and proposed **no numeric changes**. The latest national contribution/account report remains **December 1**. The package includes **30 saved checks** and matching snapshot/history timestamps. The expanded primary-source review is included in `source-audit.json` and linked from the source panel.
+The automated review reached **21 of 22 requested pages** and confirmed all **eight tracked national figures**. Six come from the December 1 report and two describe the October 7 breakdown. No numeric changes were proposed. The SpaceX investor news index returned HTTP 403. Its specific corporate announcement and the separate donor statements were readable. The source review panel records that limitation.
 
-The SpaceX investor index returned HTTP 403. The previously failed Slootman announcement now loads. The saved review remains marked **Some sources need attention**. An article being reachable is not itself a claim verification. Specific SpaceX and donor primary statements were reviewed separately, including the original Brown and Musk posts.
+All **51 historical entries** matched the [Federal Register table](https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20026.htm). These are approximate electronic Forms 4547 processed before July 30, 2026. Watch the cutoff date when using the table.
 
-A manual review checked ten donor records against twelve distinct primary sources and thirteen company records against eighteen distinct sources. Undated administrator pages do not establish publication dates. Gerstner's stated October 13 completion date has no explicit year, so a full event date is not inferred. Per-child gifts do not establish aggregate amounts. No new stock-delivery confirmation was found.
-
-No newer employer-wide paid aggregate or replacement state enrollment table was found. All 51 saved jurisdiction rows were compared with the freshly retrieved Federal Register table and matched. They remain historical electronic Forms 4547 processed before July 30, 2026. This manual comparison is recorded separately from the automated national-claims scan.
-
-All six simulator evidence descriptions and the withdrawal summary remain supported. The FDIC audit matched all 288 stored bank FTE figures to their original June 30 quarter; September 30 is now available but is not silently substituted. NCES source downloads are available. CareerOneStop download and WDB/AJC endpoints failed DNS resolution, so existing dated directory snapshots are retained. Individual directory contacts, school websites, inbox delivery and phone response were not recertified.
-
-A report date belongs to the source publication; a check date records when it was examined. Packaging or reloading the website does not make a figure newer.
+The detailed review in [source-audit.json](source-audit.json) identifies the sources and dates. The simulator, tax guidance, financial reports, Census and directory reviews retain their earlier dates. The planner still uses its labeled 2024 Census data. No individual school or employer contact information was recertified.
 
 ## Optional daily source-review workflow
 
@@ -85,7 +79,8 @@ Personal shortlists, notes, follow-ups and pilot results stay in the current bro
 | `monitor-snapshot.json` | Approved public figures and saved check details |
 | `check-history.json` | Saved source-check history |
 | `funding-ledger.json` | Reviewed contribution/payment timeline and family milestone |
-| `source-review.json` | Latest included broader source review |
+| `source-review.json` | Automated national source review |
+| `source-audit.json` | Dated evidence for donors, company profiles, state figures and related references |
 | `equity-lesson-*` | Current recorded examples, posters and captions |
 | `scripts/` | Two source-review runtime scripts and two regression checks |
 | `.github/workflows/source-review.yml` | Review-only automation for GitHub Actions |

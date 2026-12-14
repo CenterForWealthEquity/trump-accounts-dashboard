@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "reviewedOn": "2026-12-11",
-  "completedAt": "2026-12-11T16:14:00.116Z",
-  "scope": "National figures, fiscal reports, donor announcements, participating-company claims, the historical 51-jurisdiction table, withdrawal rules, simulator evidence and underlying statistical release status. Individual directory contacts and school websites are not recertified by this review.",
+  "reviewedOn": "2026-12-14",
+  "completedAt": "2026-12-14T06:03:19.622Z",
+  "scope": "December 14 review of tracked national figures, the historical state and D.C. table, individual gifts and participating companies. The fiscal, statistical, simulator, withdrawal and directory reviews retain their earlier dates.",
   "automatedNationalScan": {
-    "checkedAt": "2026-12-11T16:07:25.972Z",
+    "checkedAt": "2026-12-14T05:59:57.210Z",
     "pagesReached": 21,
     "claimsVerified": 8,
     "claimsExpected": 8,
@@ -117,22 +117,28 @@
         "url": "https://home.treasury.gov/system/files/266/Treasury-FY-2026-AFR.pdf#page=22"
       }
     ],
-    "interpretation": "Fiscal-period issuance/outlays, individual gifts and commitments do not establish a current nationwide funding-source split. No mixed-date remainder or exact increase is calculated."
+    "interpretation": "Fiscal-period issuance/outlays, individual gifts and commitments do not establish a current nationwide funding-source split. No mixed-date remainder or exact increase is calculated.",
+    "reviewedOn": "2026-12-14",
+    "fiscalReportsReviewedOn": "2026-12-11"
   },
   "donors": {
-    "recordsReviewed": 10,
-    "uniquePrimarySources": 12,
+    "reviewedOn": "2026-12-14",
+    "recordsReviewed": 11,
+    "uniquePrimarySources": 15,
     "findings": [
+      "Daniel Loeb reported $1 million deposited across Brooklyn ZIP code 11213 on December 4. The report does not give a per-child amount or a transfer date.",
+      "Gwynne Shotwell reported on December 10 that distribution of the couple’s own SpaceX shares had begun. The total delivered remains unknown. The company and Elon Musk pledges are separate.",
+      "Tom Brown and Michelle Valentine announced one Anthropic share per American child born in 2022–2026. Brown confirmed on December 11 that eligibility has no ZIP code restriction. No total valuation or completed distribution was reported.",
       "Slootman: administrator reports funded November 19, 2026; aggregate amounts remain unknown.",
       "Added Gerstner: $250 per eligible Indiana child; deposits reported by October 13 with no year stated, so no full event date is inferred.",
       "Added Dalio: $250 per eligible Connecticut child announced December 17, 2025; completed delivery not confirmed.",
-      "Added Brown: original December 11 statement announces personal Anthropic stock for children born 2022–2026; exact share quantity, dollar value and delivery remain unknown.",
       "Musk/SpaceX: December 6 distribution expectations added; personal matching share conditional on lockup expiry in June 2027. No payment completion inferred."
     ],
     "records": [
       {
         "id": "dell",
         "name": "Michael & Susan Dell",
+        "reviewedOn": "2026-12-11",
         "benefit": {
           "en": "$250 per eligible child",
           "es": "$250 por niño elegible"
@@ -170,11 +176,12 @@
       {
         "id": "shotwell",
         "name": "Gwynne & Robert Shotwell",
+        "reviewedOn": "2026-12-14",
         "benefit": {
           "en": "One SpaceX share per selected child",
           "es": "Una acción de SpaceX por niño seleccionado"
         },
-        "status": "committed",
+        "status": "distribution-started",
         "aggregateCommitment": {
           "amount": 2000000,
           "unit": "shares",
@@ -197,12 +204,21 @@
             },
             "url": "https://investamerica.org/check-shotwell-spacex-share-eligibility/",
             "publishedDate": null
+          },
+          {
+            "label": {
+              "en": "Gwynne Shotwell’s update on share transfers",
+              "es": "Informe de Gwynne Shotwell sobre la entrega de acciones"
+            },
+            "url": "https://x.com/Gwynne_Shotwell/status/2131174571458146524",
+            "publishedDate": "2026-12-10"
           }
         ]
       },
       {
         "id": "bisignano",
         "name": "Bisignano Family Fund",
+        "reviewedOn": "2026-12-11",
         "benefit": {
           "en": "$250 per eligible child",
           "es": "$250 por niño elegible"
@@ -224,6 +240,7 @@
       {
         "id": "slootman",
         "name": "Brenda & Frank Slootman",
+        "reviewedOn": "2026-12-11",
         "benefit": {
           "en": "$1,000 per eligible Montana child",
           "es": "$1,000 por niño elegible de Montana"
@@ -253,6 +270,7 @@
       {
         "id": "spacex",
         "name": "SpaceX",
+        "reviewedOn": "2026-12-11",
         "benefit": {
           "en": "One Class A share per currently active account",
           "es": "Una acción Clase A por cuenta actualmente activa"
@@ -282,6 +300,7 @@
       {
         "id": "musk",
         "name": "Elon Musk",
+        "reviewedOn": "2026-12-11",
         "benefit": {
           "en": "Initial matching share + annual share pledge",
           "es": "Acción inicial de igualación + promesa anual de acciones"
@@ -319,6 +338,7 @@
       {
         "id": "mehta",
         "name": "Neil & Jash Mehta",
+        "reviewedOn": "2026-12-11",
         "benefit": {
           "en": "$100 per eligible child",
           "es": "$100 por niño elegible"
@@ -340,6 +360,7 @@
       {
         "id": "gerstner",
         "name": "Brad Gerstner Family Foundation",
+        "reviewedOn": "2026-12-11",
         "benefit": {
           "en": "$250 per eligible child",
           "es": "$250 por niño elegible"
@@ -361,6 +382,7 @@
       {
         "id": "dalio",
         "name": "Ray & Barbara Dalio",
+        "reviewedOn": "2026-12-11",
         "benefit": {
           "en": "$250 additional per eligible child",
           "es": "$250 adicionales por niño elegible"
@@ -381,10 +403,11 @@
       },
       {
         "id": "brown",
-        "name": "Tom & Michelle Brown",
+        "name": "Tom Brown & Michelle Valentine",
+        "reviewedOn": "2026-12-14",
         "benefit": {
-          "en": "Gift share of personal Anthropic stock",
-          "es": "Aporte de acciones personales de Anthropic"
+          "en": "One Anthropic share per eligible child",
+          "es": "Una acción de Anthropic por niño elegible"
         },
         "status": "announced",
         "aggregateCommitment": null,
@@ -397,6 +420,40 @@
             },
             "url": "https://x.com/NotTomBrown/status/2131402783832056235",
             "publishedDate": "2026-12-11"
+          },
+          {
+            "label": {
+              "en": "Tom Brown’s clarification on ZIP codes and shares per child",
+              "es": "Aclaración de Tom Brown sobre el código postal y las acciones por niño"
+            },
+            "url": "https://x.com/NotTomBrown/status/2131451785198141859",
+            "publishedDate": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "id": "loeb",
+        "name": "Margaret and Daniel Loeb Foundation",
+        "reviewedOn": "2026-12-14",
+        "benefit": {
+          "en": "$1 million across Brooklyn ZIP code 11213",
+          "es": "$1 millón en total para el código postal 11213 de Brooklyn"
+        },
+        "status": "deposits-reported",
+        "aggregateCommitment": null,
+        "actualPaid": {
+          "amount": 1000000,
+          "unit": "USD",
+          "qualifier": "exact"
+        },
+        "sources": [
+          {
+            "label": {
+              "en": "Daniel Loeb’s report on the Brooklyn deposits",
+              "es": "Informe de Daniel Loeb sobre los depósitos en Brooklyn"
+            },
+            "url": "https://x.com/DanielSLoeb1/status/2128932971625226620",
+            "publishedDate": "2026-12-04"
           }
         ]
       }
@@ -406,6 +463,7 @@
     "recordsReviewed": 13,
     "uniquePrimarySources": 18,
     "findings": [
+      "Added publication dates from BlackRock’s employee match, foundation grant and investment fund announcements. The grant supports outreach and enrollment.",
       "Robinhood employee federal-seed match added alongside its provider role.",
       "Vanguard alternate VTI investment-option role added; planned rollover support remains conditional.",
       "No aggregate completed employer payments found. Micron’s $250 million is an announced commitment; its Idaho allocation is included, not additional."
@@ -425,17 +483,17 @@
           {
             "title": "BlackRock Foundation’s separate awareness and enrollment grant",
             "url": "https://www.blackrock.com/corporate/newsroom/announcement/blackrock-foundation-grant-to-invest-america",
-            "date": null
+            "date": "2026-03-25"
           },
           {
             "title": "BlackRock’s support for early wealth building",
             "url": "https://www.blackrock.com/corporate/newsroom/announcement/blackrocks-continued-support-for-early-wealth-building-initatives",
-            "date": null
+            "date": "2025-12-17"
           },
           {
             "title": "BlackRock funds selected for Trump Accounts",
             "url": "https://www.blackrock.com/corporate/newsroom/media/press-releases/us-treasury-selects-blackrock-funds-for-trump-accounts",
-            "date": null
+            "date": "2026-07-01"
           }
         ]
       },
@@ -671,10 +729,15 @@
           }
         ]
       }
-    ]
+    ],
+    "reviewedOn": "2026-12-14",
+    "sourceAccess": {
+      "direct": 14,
+      "viaWebReader": 4
+    }
   },
   "stateTable": {
-    "checkedAt": "2026-12-11T16:07:43.437Z",
+    "checkedAt": "2026-12-14T06:00:05.811Z",
     "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20026.htm",
     "status": 200,
     "publicationDate": "2026-09-30",
@@ -1039,8 +1102,7 @@
         "savedForms": 20000,
         "match": true
       }
-    ],
-    "interpretation": "Historical approximate electronic Forms 4547 processed before July 30, 2026. Reverification does not make the reporting cutoff current."
+    ]
   },
   "withdrawalRules": {
     "result": "Existing summary supported; no rule changes identified.",
@@ -1048,7 +1110,8 @@
       "https://www.irs.gov/instructions/i4547",
       "https://www.irs.gov/publications/p590b",
       "https://www.irs.gov/irb/2025-52_IRB"
-    ]
+    ],
+    "reviewedOn": "2026-12-11"
   },
   "simulatorEvidence": {
     "recordsReviewed": 6,
@@ -1078,7 +1141,8 @@
         "name": "SEED for Oklahoma Kids",
         "url": "https://csd.wustl.edu/items/seed-for-oklahoma-kids-seed-ok-2/"
       }
-    ]
+    ],
+    "reviewedOn": "2026-12-11"
   },
   "statisticalReleases": {
     "loadedSaipeYear": 2024,
@@ -1088,7 +1152,8 @@
     "action": "Release-status note corrected. Saved 2024 values and scores are preserved pending validation of newer district boundaries and identifiers.",
     "acsOneYear2025ReleasedOn": "2026-10-29",
     "acsFiveYear2021to2025Target": "January 2027; no firm release day",
-    "acsSource": "https://www.census.gov/newsroom/press-releases/2026/statement-on-2021-2025-acs-5-year.html"
+    "acsSource": "https://www.census.gov/newsroom/press-releases/2026/statement-on-2021-2025-acs-5-year.html",
+    "reviewedOn": "2026-12-11"
   },
   "workforce": {
     "checkedAt": "2026-12-11T16:09:10.624Z",
@@ -1210,11 +1275,12 @@
         "checkedAt": "2026-12-11T16:11:53.765Z",
         "error": "TypeError: fetch failed"
       }
-    ]
+    ],
+    "reviewedOn": "2026-12-11"
   },
   "remainingLimitations": [
     "SpaceX dynamic updates index remains unavailable to the automated collector; its specific announcement and original donor posts were reviewed separately.",
-    "CareerOneStop download and WDB/AJC source requests failed DNS resolution. Existing dated directory snapshots and contact-review dates are retained.",
+    "During the December 11 review, CareerOneStop directory endpoints could not be reached. Dated directory snapshots and contact reviews are unchanged.",
     "Bounded searches cannot establish the absence of every additional donor announcement. Financial records use primary evidence only."
   ]
 }

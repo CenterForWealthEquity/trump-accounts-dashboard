@@ -1,23 +1,23 @@
 {
-  "version": "2026.12.11.2",
-  "releasedOn": "2026-12-11",
-  "sourceReviewAtRelease": "2026-12-11T16:07:25.972Z",
+  "version": "2026.12.14.1",
+  "releasedOn": "2026-12-14",
+  "sourceReviewAtRelease": "2026-12-14T05:59:57.210Z",
   "latestNationalReportAtRelease": "2026-12-01",
   "financialDataChanged": true,
   "changes": [
     {
       "id": "figures",
       "title": {
-        "en": "Figures & donor gifts",
-        "es": "Cifras y donaciones"
+        "en": "Donor updates",
+        "es": "Novedades de los donantes"
       },
       "detail": {
-        "en": "The expanded December 11 review corrects Slootman’s funded status and adds Gerstner, Dalio and the new Brown stock announcement. National totals retain their December 1 report dates.",
-        "es": "La revisión ampliada del 11 de diciembre corrige el estado financiado de Slootman y añade a Gerstner, Dalio y el nuevo anuncio de acciones de Brown. Los totales nacionales conservan las fechas del informe del 1 de diciembre."
+        "en": "Daniel Loeb reported $1 million in Brooklyn deposits. The Shotwells began transferring shares. Tom Brown and Michelle Valentine clarified who qualifies for their gift.",
+        "es": "Daniel Loeb informó de depósitos por $1 millón en Brooklyn. Los Shotwell empezaron a transferir acciones. Tom Brown y Michelle Valentine aclararon quiénes pueden recibir su donación."
       },
       "link": {
-        "en": "Explore contributions",
-        "es": "Ver los aportes"
+        "en": "Open the donor timeline",
+        "es": "Ver la cronología de donaciones"
       }
     },
     {
@@ -27,8 +27,8 @@
         "es": "Evidencia que puedes consultar"
       },
       "detail": {
-        "en": "Review ten donor records, thirteen participating companies and all 51 historical state rows. Company roles and Census release status are corrected; source access failures remain visible.",
-        "es": "Consulta diez registros de donantes, trece empresas participantes y las 51 filas estatales históricas. Se corrigen funciones de empresas y publicaciones del Censo; los fallos de acceso siguen indicados."
+        "en": "We checked 13 company profiles, eight national figures and all 51 historical entries for the states and D.C. The national figures are unchanged.",
+        "es": "Revisamos 13 perfiles de empresas, ocho cifras nacionales y los 51 registros históricos de los estados y D. C. Las cifras nacionales siguen iguales."
       },
       "link": {
         "en": "Open source review",

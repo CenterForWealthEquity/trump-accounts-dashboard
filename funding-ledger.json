@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedOn": "2026-12-11",
+  "reviewedOn": "2026-12-14",
   "familyMilestone": {
     "value": 1000000000,
     "qualifier": "over",
@@ -102,18 +102,18 @@
       "name": "Gwynne & Robert Shotwell",
       "kind": "personal-stock",
       "asset": "shares",
-      "status": "committed",
+      "status": "distribution-started",
       "benefit": {
         "en": "One SpaceX share per selected child",
         "es": "Una acción de SpaceX por niño seleccionado"
       },
       "eligibility": {
-        "en": "Selected children born in 2009–2015; the administrator publishes ZIP-code eligibility.",
-        "es": "Niños seleccionados nacidos en 2009–2015; el administrador publica la elegibilidad por código postal."
+        "en": "The first group includes children born in 2009–2015 in ZIP codes with median family income of $57,000 or less, or too few families to report a median. The limit applies to the whole ZIP code. The administrator also lists separate reservations for some children near ZIP code 76538 in Texas and on overseas military bases.",
+        "es": "El primer grupo incluye a niños nacidos entre 2009 y 2015 en códigos postales donde la mediana del ingreso familiar es de $57,000 o menos, o hay muy pocas familias para calcularla. El límite se aplica a toda la zona postal. El administrador también indica que se reservaron aportes para algunos niños cerca del código postal 76538 en Texas y en bases militares en el extranjero."
       },
       "detail": {
-        "en": "SpaceX’s November 25 release describes Gwynne Shotwell’s separate personal gift of over 2 million shares. The administrator says eligibility notifications do not mean shares have arrived. No dollar valuation or completed aggregate payment is disclosed.",
-        "es": "El comunicado de SpaceX del 25 de noviembre describe el aporte personal separado de Gwynne Shotwell de más de 2 millones de acciones. El administrador aclara que una notificación de elegibilidad no confirma la entrega. No se publica una valoración en dólares ni un pago agregado completado."
+        "en": "On December 10, Gwynne Shotwell reported that transfers of the couple’s personal SpaceX shares were underway. She did not say how many shares had reached children’s accounts or whether all transfers were complete. This gift is separate from the pledges by SpaceX and Elon Musk.",
+        "es": "El 10 de diciembre, Gwynne Shotwell informó que la entrega de las acciones de SpaceX de la pareja ya estaba en curso. No indicó cuántas acciones habían llegado a las cuentas de los niños ni si se habían completado todas las transferencias. Esta donación es independiente de los compromisos de SpaceX y Elon Musk."
       },
       "aggregateCommitment": {
         "amount": 2000000,
@@ -149,6 +149,19 @@
           "sourceUrl": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx"
         },
         {
+          "date": "2026-12-10",
+          "type": "deposit-report",
+          "title": {
+            "en": "Share transfers underway",
+            "es": "Entrega de acciones en curso"
+          },
+          "detail": {
+            "en": "Gwynne Shotwell said the couple had begun distributing their shares. The total delivered remains unknown.",
+            "es": "Gwynne Shotwell informó que la pareja había empezado a distribuir sus acciones. Se desconoce el total entregado."
+          },
+          "sourceUrl": "https://x.com/Gwynne_Shotwell/status/2131174571458146524"
+        },
+        {
           "date": "2026-12-31",
           "type": "deadline",
           "title": {
@@ -178,9 +191,17 @@
           },
           "url": "https://investamerica.org/check-shotwell-spacex-share-eligibility/",
           "publishedDate": null
+        },
+        {
+          "label": {
+            "en": "Gwynne Shotwell’s update on share transfers",
+            "es": "Informe de Gwynne Shotwell sobre la entrega de acciones"
+          },
+          "url": "https://x.com/Gwynne_Shotwell/status/2131174571458146524",
+          "publishedDate": "2026-12-10"
         }
       ],
-      "reviewedOn": "2026-12-11"
+      "reviewedOn": "2026-12-14"
     },
     {
       "id": "bisignano",
@@ -610,21 +631,21 @@
     },
     {
       "id": "brown",
-      "name": "Tom & Michelle Brown",
+      "name": "Tom Brown & Michelle Valentine",
       "kind": "personal-stock",
       "asset": "shares",
       "status": "announced",
       "benefit": {
-        "en": "Gift share of personal Anthropic stock",
-        "es": "Aporte de acciones personales de Anthropic"
+        "en": "One Anthropic share per eligible child",
+        "es": "Una acción de Anthropic por niño elegible"
       },
       "eligibility": {
-        "en": "Children born in 2022–2026, as described in the announcement, with an announced reach of nearly 20 million children.",
-        "es": "Niños nacidos entre 2022 y 2026, según el anuncio, con un alcance anunciado de casi 20 millones de niños."
+        "en": "All American children born in 2022–2026, regardless of ZIP code.",
+        "es": "Todos los niños estadounidenses nacidos entre 2022 y 2026, sin importar el código postal."
       },
       "detail": {
-        "en": "Tom Brown announced on December 11 that he and his wife Michelle would give personal Anthropic shares through Trump Accounts. The statement describes a gift share for each child in the announced birth-year group. It does not establish an exact aggregate share count, the size of each gift share, a dollar valuation or completed transfers. The announced child count is not an aggregate share total.",
-        "es": "Tom Brown anunció el 11 de diciembre que él y su esposa Michelle aportarían acciones personales de Anthropic a través de las cuentas Trump. La declaración describe un aporte de acciones para cada niño del grupo de años de nacimiento anunciado. No establece un total exacto de acciones, el tamaño de cada aporte, una valoración en dólares ni transferencias completadas. La cantidad de niños anunciada no es un total de acciones."
+        "en": "Tom Brown and Michelle Valentine plan to give shares from their personal holdings to nearly 20 million children. Brown did not give an exact share count, a dollar value or a delivery date. Transfers remain unconfirmed.",
+        "es": "Tom Brown y Michelle Valentine planean donar acciones de su patrimonio personal a casi 20 millones de niños. Brown no indicó el número exacto de acciones, su valor en dólares ni una fecha de entrega. Aún no se han confirmado las transferencias."
       },
       "aggregateCommitment": null,
       "actualPaid": null,
@@ -641,6 +662,19 @@
             "es": "La declaración del donante del 11 de diciembre anuncia el aporte para niños nacidos entre 2022 y 2026. La entrega, el total exacto de acciones y el valor en dólares siguen sin confirmarse."
           },
           "sourceUrl": "https://x.com/NotTomBrown/status/2131402783832056235"
+        },
+        {
+          "date": "2026-12-11",
+          "type": "announcement",
+          "title": {
+            "en": "Eligibility clarified",
+            "es": "Aclaración de los requisitos"
+          },
+          "detail": {
+            "en": "Brown clarified that each American child born in 2022–2026 would receive one share, regardless of ZIP code.",
+            "es": "Brown aclaró que cada niño estadounidense nacido entre 2022 y 2026 recibiría una acción, sin importar el código postal."
+          },
+          "sourceUrl": "https://x.com/NotTomBrown/status/2131451785198141859"
         }
       ],
       "sources": [
@@ -651,9 +685,68 @@
           },
           "url": "https://x.com/NotTomBrown/status/2131402783832056235",
           "publishedDate": "2026-12-11"
+        },
+        {
+          "label": {
+            "en": "Tom Brown’s clarification on ZIP codes and shares per child",
+            "es": "Aclaración de Tom Brown sobre el código postal y las acciones por niño"
+          },
+          "url": "https://x.com/NotTomBrown/status/2131451785198141859",
+          "publishedDate": "2026-12-11"
         }
       ],
-      "reviewedOn": "2026-12-11"
+      "reviewedOn": "2026-12-14"
+    },
+    {
+      "id": "loeb",
+      "name": "Margaret and Daniel Loeb Foundation",
+      "kind": "philanthropy",
+      "asset": "cash",
+      "status": "deposits-reported",
+      "benefit": {
+        "en": "$1 million across Brooklyn ZIP code 11213",
+        "es": "$1 millón en total para el código postal 11213 de Brooklyn"
+      },
+      "eligibility": {
+        "en": "Children in ZIP code 11213 in Brooklyn, New York.",
+        "es": "Niños del código postal 11213 de Brooklyn, Nueva York."
+      },
+      "detail": {
+        "en": "Daniel Loeb reported that his family foundation deposited $1 million in total into children’s Trump Accounts. He did not specify a per-child amount, a separate pledge or the transfer date.",
+        "es": "Daniel Loeb informó que su fundación familiar depositó un total de $1 millón en las cuentas Trump de los niños. No especificó el monto por niño, un compromiso por separado ni la fecha de la transferencia."
+      },
+      "aggregateCommitment": null,
+      "actualPaid": {
+        "amount": 1000000,
+        "unit": "USD",
+        "qualifier": "exact"
+      },
+      "events": [
+        {
+          "date": "2026-12-04",
+          "type": "deposit-report",
+          "title": {
+            "en": "Donor reports $1 million in deposits",
+            "es": "El donante informa depósitos por $1 millón"
+          },
+          "detail": {
+            "en": "Loeb reported the deposits on December 4. The date the funds reached the accounts is unknown.",
+            "es": "Loeb informó de los depósitos el 4 de diciembre. Se desconoce la fecha en que los fondos llegaron a las cuentas."
+          },
+          "sourceUrl": "https://x.com/DanielSLoeb1/status/2128932971625226620"
+        }
+      ],
+      "sources": [
+        {
+          "label": {
+            "en": "Daniel Loeb’s report on the Brooklyn deposits",
+            "es": "Informe de Daniel Loeb sobre los depósitos en Brooklyn"
+          },
+          "url": "https://x.com/DanielSLoeb1/status/2128932971625226620",
+          "publishedDate": "2026-12-04"
+        }
+      ],
+      "reviewedOn": "2026-12-14"
     }
   ]
 }
