@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-14T05:59:57.210Z",
+  "checkedAt": "2026-12-21T22:08:17.657Z",
   "status": "attention",
   "mode": "review-required",
   "summary": {
-    "pagesReached": 21,
+    "pagesReached": 22,
     "claimsVerified": 8,
     "claimsExpected": 8,
     "unverifiedClaims": 0,
-    "newReports": 0,
+    "newReports": 1,
     "fetchFailures": 1,
     "ambiguousReports": 0,
-    "proposedChanges": 0
+    "proposedChanges": 1
   },
   "unverifiedMetricIds": [],
   "checks": [
@@ -38,7 +38,7 @@
       "url": "https://www.whitehouse.gov/releases/",
       "status": "page-reachable",
       "publishedDate": null,
-      "detail": "Source index reached; 1 candidate reports found. Reachability does not verify a claim.",
+      "detail": "Source index reached; 2 candidate reports found. Reachability does not verify a claim.",
       "verifiedMetricIds": [],
       "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
     },
@@ -114,6 +114,24 @@
         "philanthropy"
       ],
       "detailEs": "2 afirmaciones aprobadas coinciden con esta fuente y su fecha."
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/treasury-irs-issue-final-rules-to-protect-refundable-tax-credits-from-abuse-by-illegal-aliens",
+      "status": "page-reachable",
+      "publishedDate": "2026-12-21",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "verifiedMetricIds": [],
+      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/irs-extends-penalty-relief-for-dyed-diesel-fuel-reporting",
+      "status": "page-reachable",
+      "publishedDate": "2026-12-17",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "verifiedMetricIds": [],
+      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
     },
     {
       "name": "IRS news releases",
@@ -206,26 +224,60 @@
       "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
     },
     {
-      "name": "IRS news releases",
-      "url": "https://www.irs.gov/newsroom/treasury-irs-issue-final-rules-to-help-hardworking-americans-build-a-financially-secure-retirement",
-      "status": "page-reachable",
-      "publishedDate": "2026-11-17",
-      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "name": "White House releases",
+      "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+      "status": "new-report-found",
+      "publishedDate": "2026-12-21",
+      "detail": "Dated candidate figures found; proposed changes require review.",
       "verifiedMetricIds": [],
-      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
-    },
-    {
-      "name": "IRS news releases",
-      "url": "https://www.irs.gov/newsroom/irs-reminder-take-steps-now-to-make-tax-filing-in-2027-easier",
-      "status": "page-reachable",
-      "publishedDate": "2026-11-16",
-      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
-      "verifiedMetricIds": [],
-      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+      "detailEs": "Se encontró un informe nuevo. Revisa la fecha, las unidades y el estado del pago antes de publicar cambios."
     }
   ],
-  "proposals": [],
-  "announcements": [],
+  "proposals": [
+    {
+      "id": "deposits|2026-12-21",
+      "metricId": "deposits",
+      "prior": {
+        "id": "deposits",
+        "label": "Total contributions received",
+        "value": 9000000000,
+        "unit": "USD",
+        "qualifier": "over",
+        "asOf": "2026-12-01",
+        "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+        "sourceLabel": "White House"
+      },
+      "next": {
+        "id": "deposits",
+        "label": "Total contributions received",
+        "value": 13000000000,
+        "unit": "USD",
+        "qualifier": "over",
+        "asOf": "2026-12-21",
+        "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+        "sourceLabel": "White House releases"
+      },
+      "evidence": {
+        "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+        "publishedDate": "2026-12-21",
+        "excerpt": "In a major announcement today, Elon Musk and SpaceX have generously deposited SpaceX shares into more than 9 million claimed Trump Accounts. With this gift, more than $13 billion has been deposited into Trump Accounts since July 4, 2026."
+      },
+      "requiresReview": true,
+      "flags": []
+    }
+  ],
+  "announcements": [
+    {
+      "id": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+      "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+      "publishedDate": "2026-12-21",
+      "title": "Trump Accounts Top $13 Billion as President Trump Urges Parents to Claim Their Children&#039;s Accounts TODAY!",
+      "kind": "stock",
+      "status": "review-needed",
+      "note": "New report discovered. No donation amount, stock valuation or payment completion is inferred.",
+      "noteEs": "Informe nuevo pendiente de revisión. No se infieren montos de donaciones, valoraciones de acciones ni pagos completados."
+    }
+  ],
   "allowedHosts": [
     "www.irs.gov",
     "home.treasury.gov",
@@ -233,6 +285,6 @@
     "trumpaccounts.gov",
     "ir.spacex.com"
   ],
-  "reviewId": "6b1e6034941e347739aa",
+  "reviewId": "444b77308b0ea1a176b0",
   "instructions": "Changes are proposals. Review publication dates, qualifiers, source excerpts and donor payment status before merging. No live approved figure is rewritten by a check."
 }

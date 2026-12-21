@@ -3,12 +3,12 @@
     {
       "id": "deposits",
       "label": "Total contributions received",
-      "value": 9000000000,
+      "value": 13000000000,
       "unit": "USD",
       "qualifier": "over",
-      "asOf": "2026-12-01",
-      "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
-      "sourceLabel": "White House"
+      "asOf": "2026-12-21",
+      "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+      "sourceLabel": "White House releases"
     },
     {
       "id": "federal",
@@ -341,9 +341,9 @@
   "stateAsOf": "2026-07-30",
   "stateSource": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20026.htm",
   "statePublished": "2026-09-30",
-  "checkedAt": "2026-12-14T05:59:57.210Z",
+  "checkedAt": "2026-12-21T22:08:17.657Z",
   "status": "partial",
-  "changes": 0,
+  "changes": 1,
   "checks": [
     {
       "name": "IRS news releases",
@@ -366,7 +366,7 @@
       "url": "https://www.whitehouse.gov/releases/",
       "status": "ok",
       "outcome": "unverified",
-      "detail": "Source index reached; 1 candidate reports found. Reachability does not verify a claim.",
+      "detail": "Source index reached; 2 candidate reports found. Reachability does not verify a claim.",
       "metrics": []
     },
     {
@@ -434,6 +434,22 @@
         "federal",
         "philanthropy"
       ]
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/treasury-irs-issue-final-rules-to-protect-refundable-tax-credits-from-abuse-by-illegal-aliens",
+      "status": "ok",
+      "outcome": "unverified",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "metrics": []
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/irs-extends-penalty-relief-for-dyed-diesel-fuel-reporting",
+      "status": "ok",
+      "outcome": "unverified",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "metrics": []
     },
     {
       "name": "IRS news releases",
@@ -516,34 +532,16 @@
       "metrics": []
     },
     {
-      "name": "IRS news releases",
-      "url": "https://www.irs.gov/newsroom/treasury-irs-issue-final-rules-to-help-hardworking-americans-build-a-financially-secure-retirement",
+      "name": "White House releases",
+      "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
       "status": "ok",
-      "outcome": "unverified",
-      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
-      "metrics": []
-    },
-    {
-      "name": "IRS news releases",
-      "url": "https://www.irs.gov/newsroom/irs-reminder-take-steps-now-to-make-tax-filing-in-2027-easier",
-      "status": "ok",
-      "outcome": "unverified",
-      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "outcome": "discovered",
+      "detail": "Dated candidate figures found; proposed changes require review.",
       "metrics": []
     }
   ],
   "schedule": "Daily at 9:00 a.m. Eastern",
   "verification": {
-    "verifiedMetricIds": [
-      "deposits",
-      "federal",
-      "family",
-      "philanthropy",
-      "accounts",
-      "automatic",
-      "companies",
-      "funded"
-    ],
     "expectedMetricIds": [
       "deposits",
       "federal",
@@ -554,8 +552,16 @@
       "companies",
       "funded"
     ],
-    "stateVerified": true,
-    "stateVerifiedAt": "2026-12-14T06:00:05.811Z",
-    "stateEvidence": "/source-audit.json"
+    "verifiedMetricIds": [
+      "deposits",
+      "federal",
+      "family",
+      "philanthropy",
+      "accounts",
+      "automatic",
+      "companies",
+      "funded"
+    ],
+    "stateVerified": false
   }
 }
