@@ -1,25 +1,18 @@
 # Living Cities Dashboard — GitHub Pages edition
 
-This is **release 2026.12.14.4**, published December 14, 2026. Every page displays this release number and a bilingual overview linking to the contribution section, source review and simulator. Internal page links carry the release version to avoid reusing an older cached HTML page. The dashboard opens at `index.html`; the equity simulator and opportunity planner are included in the same folder. The finished website needs no npm install, Python service or build command on GitHub Pages.
+[Open the dashboard](https://centerforwealthequity.github.io/trump-accounts-dashboard/?release=2026.12.25.1) · Release **2026.12.25.1** · December 25, 2026
 
-Publication target: **https://centerforwealthequity.github.io/trump-accounts-dashboard/**. The repository's Actions tab records the deployment status. Copying this folder alone does not publish a website.
+The folder includes the English and Spanish dashboard, equity simulator and opportunity planner. GitHub Pages serves the compiled files directly.
 
-## What changed on December 14
+## December 25 update
 
-Play, pause and replay the [overview](https://centerforwealthequity.github.io/trump-accounts-dashboard/?release=2026.12.14.4#overview-how-it-works), the [money chart](https://centerforwealthequity.github.io/trump-accounts-dashboard/equity-simulator/?release=2026.12.14.4#watch-money-change) and the [account journey](https://centerforwealthequity.github.io/trump-accounts-dashboard/equity-simulator/?release=2026.12.14.4#how-it-works). Moving the slider pauses at that age. Reduced motion in Themes keeps the controls usable without transitions.
+[Trump Accounts reported on December 22](https://trumpaccounts.gov/news/10-million-trump-accounts-claimed/) that contributions exceeded $13 billion. More than 70 million children had accounts and families had claimed over 10 million accounts. The [December 21 White House report](https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/) identified over 30 million accounts with funds. Families can claim an account after it receives money. The two counts can overlap.
 
-[Funding by source](https://centerforwealthequity.github.io/trump-accounts-dashboard/?release=2026.12.14.4#funding-sources) now shows three amounts in English and Spanish. [Treasury](https://home.treasury.gov/system/files/266/Treasury-FY-2026-AFR.pdf#page=23) issued about $2 billion through September 30. The December 1 White House report records more than $1 billion from family and friends and $6.25 billion from Michael and Susan Dell alone. The figures cover different groups and dates, so do not add them together.
+[Funding by source](https://centerforwealthequity.github.io/trump-accounts-dashboard/?release=2026.12.25.1#funding-sources) shows the latest amounts Treasury Secretary Scott Bessent described on December 21. He cited about $2.4 billion in federal seed contributions, more than $1.5 billion from family and friends and over $6.5 billion from philanthropists. The rounded figures and lower bounds cannot establish an exact remainder or an employer total. See the [White House recording](https://www.whitehouse.gov/videos/president-trump-makes-an-announcement-on-trump-accounts/) and the [transcript of the remarks](https://www.rev.com/transcripts/trump-speaks-on-trump-accounts-at-mar-a-lago). The October 7 chart remains available under historical figures.
 
-[Open the contribution timeline](https://centerforwealthequity.github.io/trump-accounts-dashboard/?release=2026.12.14.4#funding-payment-timeline) to see all **11 gifts** in English or Spanish. The timeline opens automatically from this link. It stays collapsed on a regular visit.
+[The donor timeline](https://centerforwealthequity.github.io/trump-accounts-dashboard/?release=2026.12.25.1#funding-payment-timeline) distinguishes nine gifts with reported deposits from two pledges. Deposits can cover only part of a gift. [SpaceX reported](https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/default.aspx) that SpaceX and Elon Musk each gave one share to the same 9.2 million accounts in the first distribution. The Shotwells donated shares separately.
 
-- [Daniel Loeb](https://x.com/DanielSLoeb1/status/2128932971625226620) reported that his family foundation deposited **$1 million** across children’s accounts in Brooklyn ZIP code 11213. He reported the total on December 4. The per-child amount and transfer date remain unknown.
-- [Gwynne Shotwell](https://x.com/Gwynne_Shotwell/status/2131174571458146524) reported on December 10 that she and Robert had begun transferring their SpaceX shares. The timeline shows **Share transfers underway**. The final delivery count remains unknown. SpaceX and Elon Musk made separate pledges.
-- [Tom Brown and Michelle Valentine](https://x.com/NotTomBrown/status/2131402783832056235) announced one Anthropic share per eligible child. [Brown clarified](https://x.com/NotTomBrown/status/2131451785198141859) that the gift covers American children born from 2022 through 2026 regardless of ZIP code. The announcement does not confirm delivery.
-- The company directory now includes publication dates for BlackRock’s employee match, enrollment grant and fund selection. The review covered 13 profiles and 18 distinct sources. No company-wide payment total was identified in those sources.
-
-The state links now carry the selected state into the opportunity planner and back to the dashboard. The release number and state code travel as separate parameters.
-
-The dashboard keeps individual gifts separate from national figures to avoid double counting. The [December 1 national report](https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/) still supports more than $9 billion in deposits, including more than $1 billion from friends and family. The October 7 funding breakdown remains available as a historical reference.
+The directory now covers 19 organizations. The new entries are Businessolver, Gift of College, Everfi, Fannie Mae, Freddie Mac and Uber. Some organizations help administer benefits. A match offered to workers does not establish what a company has paid.
 
 ## Publish the folder when you are ready
 
@@ -33,13 +26,11 @@ The website uses relative asset paths, so your repository name does not need to 
 
 GitHub Pages setup: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 
-## Scope of the December 14 review
+## Scope of the December 25 review
 
-The automated review reached **21 of 22 requested pages** and confirmed all **eight tracked national figures**. Six come from the December 1 report and two describe the October 7 breakdown. No numeric changes were proposed. The SpaceX investor news index returned HTTP 403. Its specific corporate announcement and the separate donor statements were readable. The source review panel records that limitation.
+The automated check reached 25 of 27 pages and confirmed six national figures. Two SpaceX pages returned HTTP 403. The issuer's announcements were checked separately. The three funding amounts from Treasury's remarks were checked against two transcripts because the White House video page does not contain the spoken amounts in its text.
 
-All **51 historical entries** matched the [Federal Register table](https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20026.htm). These are approximate electronic Forms 4547 processed before July 30, 2026. Watch the cutoff date when using the table.
-
-The detailed review in [source-audit.json](source-audit.json) identifies the sources and dates. The simulator, tax guidance, financial reports, Census and directory reviews retain their earlier dates. The planner still uses its labeled 2024 Census data. No individual school or employer contact information was recertified.
+The 51 state and D.C. rows matched [Table 2 in the Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20026.htm). It measures electronic forms processed before July 30, 2026. The fiscal, tax, simulator, Census and local contact records retain their original review dates. [Download the review record](https://centerforwealthequity.github.io/trump-accounts-dashboard/source-audit.json).
 
 ## Optional daily source-review workflow
 

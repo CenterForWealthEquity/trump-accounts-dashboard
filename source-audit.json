@@ -1,61 +1,107 @@
 {
   "version": 1,
-  "reviewedOn": "2026-12-14",
-  "completedAt": "2026-12-14T06:03:19.622Z",
-  "scope": "December 14 review of tracked national figures, the historical state and D.C. table, individual gifts and participating companies. The fiscal, statistical, simulator, withdrawal and directory reviews retain their earlier dates.",
+  "reviewedOn": "2026-12-25",
+  "completedAt": "2026-12-25T15:32:14.501Z",
+  "scope": "December 25 review of national figures, state and D.C. filings, donations and company benefits. Other sections retain their own review dates.",
   "automatedNationalScan": {
-    "checkedAt": "2026-12-14T05:59:57.210Z",
-    "pagesReached": 21,
-    "claimsVerified": 8,
-    "claimsExpected": 8,
-    "unverifiedClaims": 0,
+    "checkedAt": "2026-12-25T15:30:45.388Z",
+    "pagesReached": 25,
+    "claimsVerified": 6,
+    "claimsExpected": 9,
+    "unverifiedClaims": 3,
     "newReports": 0,
-    "fetchFailures": 1,
+    "fetchFailures": 2,
     "ambiguousReports": 0,
     "proposedChanges": 0,
-    "requests": 22,
+    "requests": 27,
     "limitations": [
       {
         "name": "SpaceX investor updates",
         "url": "https://ir.spacex.com/updates/default.aspx",
         "status": "fetch-failed",
         "detail": "Source returned HTTP 403"
+      },
+      {
+        "name": "SpaceX stock commitment",
+        "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx",
+        "status": "fetch-failed",
+        "detail": "Source returned HTTP 403"
       }
     ]
   },
   "national": {
-    "latestSupportedReport": "2026-12-01",
-    "newerSupportedNationalTotalsFound": false,
+    "latestSupportedReport": "2026-12-22",
+    "newerSupportedNationalTotalsFound": true,
     "currentFigures": [
       {
         "id": "deposits",
         "label": "Total contributions received",
-        "value": 9000000000,
+        "value": 13000000000,
         "unit": "USD",
         "qualifier": "over",
-        "asOf": "2026-12-01",
-        "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
-        "sourceLabel": "White House"
+        "asOf": "2026-12-22",
+        "source": "https://trumpaccounts.gov/news/10-million-trump-accounts-claimed/",
+        "sourceLabel": "Trump Accounts"
+      },
+      {
+        "id": "federal",
+        "label": "Federal seed contributions",
+        "value": 2400000000,
+        "unit": "USD",
+        "qualifier": "rounded",
+        "asOf": "2026-12-21",
+        "source": "https://www.whitehouse.gov/videos/president-trump-makes-an-announcement-on-trump-accounts/",
+        "sourceLabel": "U.S. Treasury"
       },
       {
         "id": "family",
         "label": "Family & friend contributions",
-        "value": 1000000000,
+        "value": 1500000000,
         "unit": "USD",
         "qualifier": "over",
-        "asOf": "2026-12-01",
-        "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
-        "sourceLabel": "White House"
+        "asOf": "2026-12-21",
+        "source": "https://www.whitehouse.gov/videos/president-trump-makes-an-announcement-on-trump-accounts/",
+        "sourceLabel": "U.S. Treasury"
+      },
+      {
+        "id": "philanthropy",
+        "label": "Philanthropic gifts deposited",
+        "value": 6500000000,
+        "unit": "USD",
+        "qualifier": "over",
+        "asOf": "2026-12-21",
+        "source": "https://www.whitehouse.gov/videos/president-trump-makes-an-announcement-on-trump-accounts/",
+        "sourceLabel": "U.S. Treasury"
       },
       {
         "id": "accounts",
         "label": "Accounts created",
         "value": 70000000,
         "unit": "accounts",
-        "qualifier": "nearly",
-        "asOf": "2026-12-01",
-        "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+        "qualifier": "over",
+        "asOf": "2026-12-22",
+        "source": "https://trumpaccounts.gov/news/10-million-trump-accounts-claimed/",
+        "sourceLabel": "Trump Accounts"
+      },
+      {
+        "id": "funded",
+        "label": "Accounts with contributions",
+        "value": 30000000,
+        "unit": "accounts",
+        "qualifier": "over",
+        "asOf": "2026-12-21",
+        "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
         "sourceLabel": "White House"
+      },
+      {
+        "id": "claimed",
+        "label": "Accounts claimed",
+        "value": 10000000,
+        "unit": "accounts",
+        "qualifier": "over",
+        "asOf": "2026-12-22",
+        "source": "https://trumpaccounts.gov/news/10-million-trump-accounts-claimed/",
+        "sourceLabel": "Trump Accounts"
       },
       {
         "id": "automatic",
@@ -76,20 +122,10 @@
         "asOf": "2026-12-01",
         "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
         "sourceLabel": "White House"
-      },
-      {
-        "id": "funded",
-        "label": "Accounts with contributions",
-        "value": 27000000,
-        "unit": "accounts",
-        "qualifier": "over",
-        "asOf": "2026-12-01",
-        "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
-        "sourceLabel": "White House"
       }
     ],
-    "currentFederalDepositAggregate": null,
-    "currentPhilanthropicDepositAggregate": null,
+    "currentFederalDepositAggregate": 2400000000,
+    "currentPhilanthropicDepositAggregate": 6500000000,
     "currentEmployerPaidAggregate": null,
     "historicalBreakdown": {
       "asOf": "2026-10-07",
@@ -117,28 +153,42 @@
         "url": "https://home.treasury.gov/system/files/266/Treasury-FY-2026-AFR.pdf#page=23"
       }
     ],
-    "interpretation": "Fiscal-period issuance/outlays, individual gifts and commitments do not establish a current nationwide funding-source split. No mixed-date remainder or exact increase is calculated.",
-    "reviewedOn": "2026-12-14",
-    "fiscalReportsReviewedOn": "2026-12-11"
+    "interpretation": "Amounts by source are rounded or lower bounds. They cannot establish exact percentages or an employer remainder. Individual gifts may already count toward national deposits. A family can claim an account after it receives funds, so funded and claimed counts can overlap.",
+    "reviewedOn": "2026-12-25",
+    "fiscalReportsReviewedOn": "2026-12-11",
+    "currentFederalDepositAggregateQualifier": "rounded",
+    "currentPhilanthropicDepositAggregateQualifier": "over",
+    "manualReview": {
+      "reviewedOn": "2026-12-25",
+      "reportedOn": "2026-12-21",
+      "metricIds": [
+        "federal",
+        "family",
+        "philanthropy"
+      ],
+      "source": "https://www.whitehouse.gov/videos/president-trump-makes-an-announcement-on-trump-accounts/",
+      "transcripts": [
+        "https://www.rev.com/transcripts/trump-speaks-on-trump-accounts-at-mar-a-lago",
+        "https://trump-archive.com/item/a4f0f145-184b-41b5-895c-2ab3cc3130a8"
+      ],
+      "where": "Treasury Secretary Scott Bessent, about 29 minutes into the December 21 roundtable. The video page has no text breakdown for the automated scan."
+    }
   },
   "donors": {
-    "reviewedOn": "2026-12-14",
+    "reviewedOn": "2026-12-25",
     "recordsReviewed": 11,
-    "uniquePrimarySources": 15,
+    "uniquePrimarySources": 23,
     "findings": [
-      "Daniel Loeb reported $1 million deposited across Brooklyn ZIP code 11213 on December 4. The report does not give a per-child amount or a transfer date.",
-      "Gwynne Shotwell reported on December 10 that distribution of the couple’s own SpaceX shares had begun. The total delivered remains unknown. The company and Elon Musk pledges are separate.",
-      "Tom Brown and Michelle Valentine announced one Anthropic share per American child born in 2022–2026. Brown confirmed on December 11 that eligibility has no ZIP code restriction. No total valuation or completed distribution was reported.",
-      "Slootman: administrator reports funded November 19, 2026; aggregate amounts remain unknown.",
-      "Added Gerstner: $250 per eligible Indiana child; deposits reported by October 13 with no year stated, so no full event date is inferred.",
-      "Added Dalio: $250 per eligible Connecticut child announced December 17, 2025; completed delivery not confirmed.",
-      "Musk/SpaceX: December 6 distribution expectations added; personal matching share conditional on lockup expiry in June 2027. No payment completion inferred."
+      "SpaceX and Elon Musk each contributed a share to the same 9.2 million accounts in the initial distribution. No share value was inferred. The separate Shotwell gift covered about two million accounts.",
+      "The December 21 White House list contains both gifts and commitments. The four lower-bound cash figures do not establish exact paid totals.",
+      "The Loeb gift provided $184.94 per eligible child. The administrator reports deposits complete by December 4.",
+      "The Brown and Valentine share pledge and the Dalio cash pledge have no confirmed payment total in the sources reviewed."
     ],
     "records": [
       {
         "id": "dell",
         "name": "Michael & Susan Dell",
-        "reviewedOn": "2026-12-11",
+        "reviewedOn": "2026-12-25",
         "benefit": {
           "en": "$250 per eligible child",
           "es": "$250 por niño elegible"
@@ -176,18 +226,22 @@
       {
         "id": "shotwell",
         "name": "Gwynne & Robert Shotwell",
-        "reviewedOn": "2026-12-14",
+        "reviewedOn": "2026-12-25",
         "benefit": {
           "en": "One SpaceX share per selected child",
           "es": "Una acción de SpaceX por niño seleccionado"
         },
-        "status": "distribution-started",
+        "status": "deposits-reported",
         "aggregateCommitment": {
           "amount": 2000000,
           "unit": "shares",
           "qualifier": "over"
         },
-        "actualPaid": null,
+        "actualPaid": {
+          "amount": 2000000,
+          "unit": "shares",
+          "qualifier": "about"
+        },
         "sources": [
           {
             "label": {
@@ -212,19 +266,39 @@
             },
             "url": "https://x.com/Gwynne_Shotwell/status/2131174571458146524",
             "publishedDate": "2026-12-10"
+          },
+          {
+            "label": {
+              "en": "Trump Accounts first deposit report",
+              "es": "Primer informe de depósitos de las Cuentas Trump"
+            },
+            "url": "https://trumpaccounts.gov/news/trump-accounts-receive-first-spacex-shares/",
+            "publishedDate": "2026-12-14"
+          },
+          {
+            "label": {
+              "en": "Trump Accounts deposit and eligibility notice",
+              "es": "Aviso de depósitos y requisitos de las Cuentas Trump"
+            },
+            "url": "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/",
+            "publishedDate": "2026-12-21"
           }
         ]
       },
       {
         "id": "bisignano",
         "name": "Bisignano Family Fund",
-        "reviewedOn": "2026-12-11",
+        "reviewedOn": "2026-12-25",
         "benefit": {
           "en": "$250 per eligible child",
           "es": "$250 por niño elegible"
         },
         "status": "deposits-reported",
-        "aggregateCommitment": null,
+        "aggregateCommitment": {
+          "amount": 1500000,
+          "unit": "USD",
+          "qualifier": "over"
+        },
         "actualPaid": null,
         "sources": [
           {
@@ -234,19 +308,39 @@
             },
             "url": "https://www.irs.gov/newsroom/frank-bisignano-donates-to-trump-accounts-for-children-in-brooklyn-ny",
             "publishedDate": "2026-10-29"
+          },
+          {
+            "label": {
+              "en": "Invest America eligibility guide",
+              "es": "Guía de requisitos de Invest America"
+            },
+            "url": "https://investamerica.org/bisignano-brooklyn-gift-eligibility/",
+            "publishedDate": null
+          },
+          {
+            "label": {
+              "en": "White House donor summary",
+              "es": "Resumen de donaciones de la Casa Blanca"
+            },
+            "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+            "publishedDate": "2026-12-21"
           }
         ]
       },
       {
         "id": "slootman",
         "name": "Brenda & Frank Slootman",
-        "reviewedOn": "2026-12-11",
+        "reviewedOn": "2026-12-25",
         "benefit": {
           "en": "$1,000 per eligible Montana child",
           "es": "$1,000 por niño elegible de Montana"
         },
         "status": "deposits-reported",
-        "aggregateCommitment": null,
+        "aggregateCommitment": {
+          "amount": 22000000,
+          "unit": "USD",
+          "qualifier": "over"
+        },
         "actualPaid": null,
         "sources": [
           {
@@ -264,20 +358,32 @@
             },
             "url": "https://investamerica.org/slootman-montana-gift-eligibility/",
             "publishedDate": null
+          },
+          {
+            "label": {
+              "en": "White House donor summary",
+              "es": "Resumen de donaciones de la Casa Blanca"
+            },
+            "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+            "publishedDate": "2026-12-21"
           }
         ]
       },
       {
         "id": "spacex",
         "name": "SpaceX",
-        "reviewedOn": "2026-12-11",
+        "reviewedOn": "2026-12-25",
         "benefit": {
-          "en": "One Class A share per currently active account",
-          "es": "Una acción Clase A por cuenta actualmente activa"
+          "en": "One Class A share per eligible claimed account",
+          "es": "Una acción de clase A por cuenta elegible reclamada"
         },
-        "status": "committed",
+        "status": "deposits-reported",
         "aggregateCommitment": null,
-        "actualPaid": null,
+        "actualPaid": {
+          "amount": 9200000,
+          "unit": "shares",
+          "qualifier": "about"
+        },
         "sources": [
           {
             "label": {
@@ -294,20 +400,40 @@
             },
             "url": "https://x.com/elonmusk/status/2129706654359036267",
             "publishedDate": "2026-12-06"
+          },
+          {
+            "label": {
+              "en": "SpaceX first distribution report",
+              "es": "Informe de SpaceX sobre la primera entrega"
+            },
+            "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/default.aspx",
+            "publishedDate": "2026-12-21"
+          },
+          {
+            "label": {
+              "en": "Trump Accounts deposit and eligibility notice",
+              "es": "Aviso de depósitos y requisitos de las Cuentas Trump"
+            },
+            "url": "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/",
+            "publishedDate": "2026-12-21"
           }
         ]
       },
       {
         "id": "musk",
         "name": "Elon Musk",
-        "reviewedOn": "2026-12-11",
+        "reviewedOn": "2026-12-25",
         "benefit": {
-          "en": "Initial matching share + annual share pledge",
-          "es": "Acción inicial de igualación + promesa anual de acciones"
+          "en": "One matching SpaceX share per eligible claimed account",
+          "es": "Una acción adicional de SpaceX por cuenta elegible reclamada"
         },
-        "status": "committed",
+        "status": "deposits-reported",
         "aggregateCommitment": null,
-        "actualPaid": null,
+        "actualPaid": {
+          "amount": 9200000,
+          "unit": "shares",
+          "qualifier": "about"
+        },
         "sources": [
           {
             "label": {
@@ -332,19 +458,47 @@
             },
             "url": "https://x.com/elonmusk/status/2129706654359036267",
             "publishedDate": "2026-12-06"
+          },
+          {
+            "label": {
+              "en": "Musk’s SEC Form 4, note 1",
+              "es": "Formulario 4 de Musk ante la SEC, nota 1"
+            },
+            "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926139807/xslF345X06/tm2632362-1_4seq1.xml",
+            "publishedDate": "2026-12-21"
+          },
+          {
+            "label": {
+              "en": "SpaceX first distribution report",
+              "es": "Informe de SpaceX sobre la primera entrega"
+            },
+            "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/default.aspx",
+            "publishedDate": "2026-12-21"
+          },
+          {
+            "label": {
+              "en": "Trump Accounts deposit and eligibility notice",
+              "es": "Aviso de depósitos y requisitos de las Cuentas Trump"
+            },
+            "url": "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/",
+            "publishedDate": "2026-12-21"
           }
         ]
       },
       {
         "id": "mehta",
         "name": "Neil & Jash Mehta",
-        "reviewedOn": "2026-12-11",
+        "reviewedOn": "2026-12-25",
         "benefit": {
           "en": "$100 per eligible child",
           "es": "$100 por niño elegible"
         },
         "status": "deposits-reported",
-        "aggregateCommitment": null,
+        "aggregateCommitment": {
+          "amount": 5000000,
+          "unit": "USD",
+          "qualifier": "over"
+        },
         "actualPaid": null,
         "sources": [
           {
@@ -354,19 +508,31 @@
             },
             "url": "https://investamerica.org/mehta-san-francisco-gift-eligibility/",
             "publishedDate": null
+          },
+          {
+            "label": {
+              "en": "White House donor summary",
+              "es": "Resumen de donaciones de la Casa Blanca"
+            },
+            "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+            "publishedDate": "2026-12-21"
           }
         ]
       },
       {
         "id": "gerstner",
         "name": "Brad Gerstner Family Foundation",
-        "reviewedOn": "2026-12-11",
+        "reviewedOn": "2026-12-25",
         "benefit": {
           "en": "$250 per eligible child",
           "es": "$250 por niño elegible"
         },
         "status": "deposits-reported",
-        "aggregateCommitment": null,
+        "aggregateCommitment": {
+          "amount": 37000000,
+          "unit": "USD",
+          "qualifier": "over"
+        },
         "actualPaid": null,
         "sources": [
           {
@@ -376,19 +542,31 @@
             },
             "url": "https://investamerica.org/brad-gerstner-indiana-gift-eligibility/",
             "publishedDate": null
+          },
+          {
+            "label": {
+              "en": "White House donor summary",
+              "es": "Resumen de donaciones de la Casa Blanca"
+            },
+            "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+            "publishedDate": "2026-12-21"
           }
         ]
       },
       {
         "id": "dalio",
         "name": "Ray & Barbara Dalio",
-        "reviewedOn": "2026-12-11",
+        "reviewedOn": "2026-12-25",
         "benefit": {
           "en": "$250 additional per eligible child",
           "es": "$250 adicionales por niño elegible"
         },
-        "status": "announced",
-        "aggregateCommitment": null,
+        "status": "committed",
+        "aggregateCommitment": {
+          "amount": 75000000,
+          "unit": "USD",
+          "qualifier": "exact"
+        },
         "actualPaid": null,
         "sources": [
           {
@@ -398,19 +576,31 @@
             },
             "url": "https://www.daliophilanthropies.org/2025/12/17/dalios-connecticut-trump-account/",
             "publishedDate": "2025-12-17"
+          },
+          {
+            "label": {
+              "en": "Treasury remarks at the Trump Accounts Summit",
+              "es": "Discurso del Tesoro en la cumbre de las Cuentas Trump"
+            },
+            "url": "https://home.treasury.gov/news/press-releases/sb0372",
+            "publishedDate": "2026-01-28"
           }
         ]
       },
       {
         "id": "brown",
         "name": "Tom Brown & Michelle Valentine",
-        "reviewedOn": "2026-12-14",
+        "reviewedOn": "2026-12-25",
         "benefit": {
           "en": "One Anthropic share per eligible child",
           "es": "Una acción de Anthropic por niño elegible"
         },
-        "status": "announced",
-        "aggregateCommitment": null,
+        "status": "committed",
+        "aggregateCommitment": {
+          "amount": 20000000,
+          "unit": "shares",
+          "qualifier": "exact"
+        },
         "actualPaid": null,
         "sources": [
           {
@@ -428,16 +618,24 @@
             },
             "url": "https://x.com/NotTomBrown/status/2131451785198141859",
             "publishedDate": "2026-12-11"
+          },
+          {
+            "label": {
+              "en": "White House donor summary",
+              "es": "Resumen de donaciones de la Casa Blanca"
+            },
+            "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+            "publishedDate": "2026-12-21"
           }
         ]
       },
       {
         "id": "loeb",
         "name": "Margaret and Daniel Loeb Foundation",
-        "reviewedOn": "2026-12-14",
+        "reviewedOn": "2026-12-25",
         "benefit": {
-          "en": "$1 million across Brooklyn ZIP code 11213",
-          "es": "$1 millón en total para el código postal 11213 de Brooklyn"
+          "en": "$184.94 per child · $1 million across Brooklyn ZIP code 11213",
+          "es": "$184.94 por niño · $1 millón en total para el código postal 11213 de Brooklyn"
         },
         "status": "deposits-reported",
         "aggregateCommitment": null,
@@ -454,19 +652,38 @@
             },
             "url": "https://x.com/DanielSLoeb1/status/2128932971625226620",
             "publishedDate": "2026-12-04"
+          },
+          {
+            "label": {
+              "en": "Invest America payment and eligibility report",
+              "es": "Informe de pagos y requisitos de Invest America"
+            },
+            "url": "https://investamerica.org/loeb-brooklyn-gift-eligibility/",
+            "publishedDate": null
+          },
+          {
+            "label": {
+              "en": "White House donor summary",
+              "es": "Resumen de donaciones de la Casa Blanca"
+            },
+            "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+            "publishedDate": "2026-12-21"
           }
         ]
       }
     ]
   },
   "companies": {
-    "recordsReviewed": 13,
-    "uniquePrimarySources": 18,
+    "reviewedOn": "2026-12-25",
+    "recordsReviewed": 19,
+    "uniquePrimarySources": 22,
+    "sourceAccess": {
+      "direct": 19,
+      "viaWebReader": 3
+    },
     "findings": [
-      "Added publication dates from BlackRock’s employee match, foundation grant and investment fund announcements. The grant supports outreach and enrollment.",
-      "Robinhood employee federal-seed match added alongside its provider role.",
-      "Vanguard alternate VTI investment-option role added; planned rollover support remains conditional.",
-      "No aggregate completed employer payments found. Micron’s $250 million is an announced commitment; its Idaho allocation is included, not additional."
+      "Added Businessolver, Gift of College, Everfi, Uber, Fannie Mae and Freddie Mac. Some organizations have both employer and service roles.",
+      "Individual benefits, service providers, stock gifts and employer payments are tracked separately. The reviewed reports do not provide an aggregate amount paid through employers."
     ],
     "records": [
       {
@@ -516,6 +733,23 @@
         ]
       },
       {
+        "id": "businessolver",
+        "name": "Businessolver",
+        "roles": [
+          "provider"
+        ],
+        "offer": "Businessolver helps employers manage enrollment, eligibility and contributions through its Benefitsolver platform.",
+        "totalCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "title": "Businessolver announces support for employer contributions",
+            "url": "https://businessolver.com/news/employer-contributions-to-trump-accounts/",
+            "date": "2026-12-15"
+          }
+        ]
+      },
+      {
         "id": "crowdstrike",
         "name": "CrowdStrike",
         "roles": [
@@ -550,6 +784,40 @@
         ]
       },
       {
+        "id": "everfi",
+        "name": "Everfi",
+        "roles": [
+          "employer"
+        ],
+        "offer": "Everfi chose Gift of College At-Work to manage contributions for employees’ children. The announcement gave no amount per child.",
+        "totalCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "title": "Gift of College announces its service and Everfi’s participation",
+            "url": "https://www.prnewswire.com/news-releases/gift-of-college-at-work-expands-financial-wellness-platform-to-include-trump-account-530a-benefits-for-employers-and-employees-nationwide-302960812.html",
+            "date": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "id": "fannie-mae",
+        "name": "Fannie Mae",
+        "roles": [
+          "employer"
+        ],
+        "offer": "Bill Pulte announced that the company would match employee contributions up to $2,500 a year.",
+        "totalCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "title": "Bill Pulte describes the match at the White House roundtable",
+            "url": "https://www.whitehouse.gov/videos/president-trump-makes-an-announcement-on-trump-accounts/",
+            "date": "2026-12-21"
+          }
+        ]
+      },
+      {
         "id": "fox-corporation",
         "name": "Fox Corporation",
         "roles": [
@@ -563,6 +831,40 @@
             "title": "Fox announces its $1,000 contribution match",
             "url": "https://www.prnewswire.com/news-releases/fox-corporation-announces-it-will-match-us-governments-1-000-contribution-to-trump-accounts-childrens-retirement-program-302692134.html",
             "date": "2026-02-19"
+          }
+        ]
+      },
+      {
+        "id": "freddie-mac",
+        "name": "Freddie Mac",
+        "roles": [
+          "employer"
+        ],
+        "offer": "Bill Pulte announced that the company would match employee contributions up to $2,500 a year.",
+        "totalCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "title": "Bill Pulte describes the match at the White House roundtable",
+            "url": "https://www.whitehouse.gov/videos/president-trump-makes-an-announcement-on-trump-accounts/",
+            "date": "2026-12-21"
+          }
+        ]
+      },
+      {
+        "id": "gift-of-college",
+        "name": "Gift of College",
+        "roles": [
+          "provider"
+        ],
+        "offer": "Gift of College At-Work helps employers send direct or matching contributions to children’s accounts.",
+        "totalCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "title": "Gift of College announces its service and Everfi’s participation",
+            "url": "https://www.prnewswire.com/news-releases/gift-of-college-at-work-expands-financial-wellness-platform-to-include-trump-account-530a-benefits-for-employers-and-employees-nationwide-302960812.html",
+            "date": "2026-12-08"
           }
         ]
       },
@@ -685,6 +987,28 @@
         ]
       },
       {
+        "id": "uber",
+        "name": "Uber",
+        "roles": [
+          "employer"
+        ],
+        "offer": "Uber plans to match the $1,000 federal deposit for eligible children of its most active drivers and couriers.",
+        "totalCommitment": null,
+        "actualPaid": null,
+        "sources": [
+          {
+            "title": "Uber’s CEO describes the plan at the White House roundtable",
+            "url": "https://www.whitehouse.gov/videos/president-trump-makes-an-announcement-on-trump-accounts/",
+            "date": "2026-12-21"
+          },
+          {
+            "title": "Treasury lists Uber’s employee match",
+            "url": "https://home.treasury.gov/news/press-releases/sb0372",
+            "date": "2026-01-28"
+          }
+        ]
+      },
+      {
         "id": "vanguard",
         "name": "Vanguard",
         "roles": [
@@ -729,15 +1053,10 @@
           }
         ]
       }
-    ],
-    "reviewedOn": "2026-12-14",
-    "sourceAccess": {
-      "direct": 14,
-      "viaWebReader": 4
-    }
+    ]
   },
   "stateTable": {
-    "checkedAt": "2026-12-14T06:00:05.811Z",
+    "checkedAt": "2026-12-25T15:25:12.519Z",
     "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20026.htm",
     "status": 200,
     "publicationDate": "2026-09-30",
@@ -1279,7 +1598,7 @@
     "reviewedOn": "2026-12-11"
   },
   "remainingLimitations": [
-    "SpaceX dynamic updates index remains unavailable to the automated collector; its specific announcement and original donor posts were reviewed separately.",
+    "The collector received HTTP 403 from two SpaceX pages. The issuer’s initial pledge and December 21 distribution release were checked separately, alongside TrumpAccounts.gov.",
     "During the December 11 review, CareerOneStop directory endpoints could not be reached. Dated directory snapshots and contact reviews are unchanged.",
     "Bounded searches cannot establish the absence of every additional donor announcement. Financial records use primary evidence only."
   ]

@@ -1,6 +1,296 @@
 {
   "entries": [
     {
+      "id": "source-review-2026-12-25T15:30:45.388Z",
+      "checkedAt": "2026-12-25T15:30:45.388Z",
+      "status": "partial",
+      "sourceOk": 25,
+      "sourceTotal": 27,
+      "changesReported": 7,
+      "metrics": [
+        {
+          "id": "deposits",
+          "label": "Total contributions received",
+          "value": 13000000000,
+          "unit": "USD",
+          "qualifier": "over",
+          "asOf": "2026-12-22",
+          "source": "https://trumpaccounts.gov/news/10-million-trump-accounts-claimed/",
+          "sourceLabel": "Trump Accounts"
+        },
+        {
+          "id": "federal",
+          "label": "Federal seed contributions",
+          "value": 2400000000,
+          "unit": "USD",
+          "qualifier": "rounded",
+          "asOf": "2026-12-21",
+          "source": "https://www.whitehouse.gov/videos/president-trump-makes-an-announcement-on-trump-accounts/",
+          "sourceLabel": "U.S. Treasury"
+        },
+        {
+          "id": "family",
+          "label": "Family & friend contributions",
+          "value": 1500000000,
+          "unit": "USD",
+          "qualifier": "over",
+          "asOf": "2026-12-21",
+          "source": "https://www.whitehouse.gov/videos/president-trump-makes-an-announcement-on-trump-accounts/",
+          "sourceLabel": "U.S. Treasury"
+        },
+        {
+          "id": "philanthropy",
+          "label": "Philanthropic gifts deposited",
+          "value": 6500000000,
+          "unit": "USD",
+          "qualifier": "over",
+          "asOf": "2026-12-21",
+          "source": "https://www.whitehouse.gov/videos/president-trump-makes-an-announcement-on-trump-accounts/",
+          "sourceLabel": "U.S. Treasury"
+        },
+        {
+          "id": "accounts",
+          "label": "Accounts created",
+          "value": 70000000,
+          "unit": "accounts",
+          "qualifier": "over",
+          "asOf": "2026-12-22",
+          "source": "https://trumpaccounts.gov/news/10-million-trump-accounts-claimed/",
+          "sourceLabel": "Trump Accounts"
+        },
+        {
+          "id": "funded",
+          "label": "Accounts with contributions",
+          "value": 30000000,
+          "unit": "accounts",
+          "qualifier": "over",
+          "asOf": "2026-12-21",
+          "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+          "sourceLabel": "White House"
+        },
+        {
+          "id": "claimed",
+          "label": "Accounts claimed",
+          "value": 10000000,
+          "unit": "accounts",
+          "qualifier": "over",
+          "asOf": "2026-12-22",
+          "source": "https://trumpaccounts.gov/news/10-million-trump-accounts-claimed/",
+          "sourceLabel": "Trump Accounts"
+        },
+        {
+          "id": "automatic",
+          "label": "Created automatically",
+          "value": 60000000,
+          "unit": "accounts",
+          "qualifier": "over",
+          "asOf": "2026-12-01",
+          "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+          "sourceLabel": "White House"
+        },
+        {
+          "id": "companies",
+          "label": "Companies committed",
+          "value": 100,
+          "unit": "companies",
+          "qualifier": "over",
+          "asOf": "2026-12-01",
+          "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+          "sourceLabel": "White House"
+        }
+      ],
+      "reportChanges": [
+        {
+          "id": "deposits",
+          "label": "Total contributions received",
+          "before": {
+            "id": "deposits",
+            "label": "Total contributions received",
+            "value": 9000000000,
+            "unit": "USD",
+            "qualifier": "over",
+            "asOf": "2026-12-01",
+            "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+            "sourceLabel": "White House"
+          },
+          "after": {
+            "id": "deposits",
+            "label": "Total contributions received",
+            "value": 13000000000,
+            "unit": "USD",
+            "qualifier": "over",
+            "asOf": "2026-12-22",
+            "source": "https://trumpaccounts.gov/news/10-million-trump-accounts-claimed/",
+            "sourceLabel": "Trump Accounts"
+          },
+          "valueChanged": true,
+          "qualifierChanged": false,
+          "dateChanged": true,
+          "sourceChanged": true
+        },
+        {
+          "id": "federal",
+          "label": "Federal seed contributions",
+          "before": {
+            "id": "federal",
+            "label": "Federal seed contributions",
+            "value": 1300000000,
+            "unit": "USD",
+            "qualifier": "rounded",
+            "asOf": "2026-10-07",
+            "source": "https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/",
+            "sourceLabel": "White House"
+          },
+          "after": {
+            "id": "federal",
+            "label": "Federal seed contributions",
+            "value": 2400000000,
+            "unit": "USD",
+            "qualifier": "rounded",
+            "asOf": "2026-12-21",
+            "source": "https://www.whitehouse.gov/videos/president-trump-makes-an-announcement-on-trump-accounts/",
+            "sourceLabel": "U.S. Treasury"
+          },
+          "valueChanged": true,
+          "qualifierChanged": false,
+          "dateChanged": true,
+          "sourceChanged": true
+        },
+        {
+          "id": "family",
+          "label": "Family & friend contributions",
+          "before": {
+            "id": "family",
+            "label": "Family & friend contributions",
+            "value": 1000000000,
+            "unit": "USD",
+            "qualifier": "over",
+            "asOf": "2026-12-01",
+            "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+            "sourceLabel": "White House"
+          },
+          "after": {
+            "id": "family",
+            "label": "Family & friend contributions",
+            "value": 1500000000,
+            "unit": "USD",
+            "qualifier": "over",
+            "asOf": "2026-12-21",
+            "source": "https://www.whitehouse.gov/videos/president-trump-makes-an-announcement-on-trump-accounts/",
+            "sourceLabel": "U.S. Treasury"
+          },
+          "valueChanged": true,
+          "qualifierChanged": false,
+          "dateChanged": true,
+          "sourceChanged": true
+        },
+        {
+          "id": "philanthropy",
+          "label": "Philanthropic gifts deposited",
+          "before": {
+            "id": "philanthropy",
+            "label": "Philanthropic gifts deposited",
+            "value": 2600000000,
+            "unit": "USD",
+            "qualifier": "rounded",
+            "asOf": "2026-10-07",
+            "source": "https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/",
+            "sourceLabel": "White House"
+          },
+          "after": {
+            "id": "philanthropy",
+            "label": "Philanthropic gifts deposited",
+            "value": 6500000000,
+            "unit": "USD",
+            "qualifier": "over",
+            "asOf": "2026-12-21",
+            "source": "https://www.whitehouse.gov/videos/president-trump-makes-an-announcement-on-trump-accounts/",
+            "sourceLabel": "U.S. Treasury"
+          },
+          "valueChanged": true,
+          "qualifierChanged": true,
+          "dateChanged": true,
+          "sourceChanged": true
+        },
+        {
+          "id": "accounts",
+          "label": "Accounts created",
+          "before": {
+            "id": "accounts",
+            "label": "Accounts created",
+            "value": 70000000,
+            "unit": "accounts",
+            "qualifier": "nearly",
+            "asOf": "2026-12-01",
+            "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+            "sourceLabel": "White House"
+          },
+          "after": {
+            "id": "accounts",
+            "label": "Accounts created",
+            "value": 70000000,
+            "unit": "accounts",
+            "qualifier": "over",
+            "asOf": "2026-12-22",
+            "source": "https://trumpaccounts.gov/news/10-million-trump-accounts-claimed/",
+            "sourceLabel": "Trump Accounts"
+          },
+          "valueChanged": false,
+          "qualifierChanged": true,
+          "dateChanged": true,
+          "sourceChanged": true
+        },
+        {
+          "id": "funded",
+          "label": "Accounts with contributions",
+          "before": {
+            "id": "funded",
+            "label": "Accounts with contributions",
+            "value": 27000000,
+            "unit": "accounts",
+            "qualifier": "over",
+            "asOf": "2026-12-01",
+            "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+            "sourceLabel": "White House"
+          },
+          "after": {
+            "id": "funded",
+            "label": "Accounts with contributions",
+            "value": 30000000,
+            "unit": "accounts",
+            "qualifier": "over",
+            "asOf": "2026-12-21",
+            "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+            "sourceLabel": "White House"
+          },
+          "valueChanged": true,
+          "qualifierChanged": false,
+          "dateChanged": true,
+          "sourceChanged": true
+        },
+        {
+          "id": "claimed",
+          "label": "Accounts claimed",
+          "before": null,
+          "after": {
+            "id": "claimed",
+            "label": "Accounts claimed",
+            "value": 10000000,
+            "unit": "accounts",
+            "qualifier": "over",
+            "asOf": "2026-12-22",
+            "source": "https://trumpaccounts.gov/news/10-million-trump-accounts-claimed/",
+            "sourceLabel": "Trump Accounts"
+          },
+          "valueChanged": false,
+          "qualifierChanged": false,
+          "dateChanged": false,
+          "sourceChanged": false
+        }
+      ],
+      "hasPrevious": true
+    },
+    {
       "id": "source-review-2026-12-14T05:59:57.210Z",
       "checkedAt": "2026-12-14T05:59:57.210Z",
       "status": "partial",
@@ -2715,88 +3005,6 @@
     {
       "id": "7377c698-5581-4503-977b-d353eb0a9a4b",
       "checkedAt": "2026-10-21T00:20:55.367Z",
-      "status": "success",
-      "sourceOk": 8,
-      "sourceTotal": 8,
-      "changesReported": 0,
-      "metrics": [
-        {
-          "id": "deposits",
-          "label": "Total deposited",
-          "value": 4500000000,
-          "unit": "USD",
-          "qualifier": "over",
-          "asOf": "2026-10-07",
-          "source": "https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/",
-          "sourceLabel": "White House"
-        },
-        {
-          "id": "federal",
-          "label": "Federal seed contributions",
-          "value": 1300000000,
-          "unit": "USD",
-          "qualifier": "rounded",
-          "asOf": "2026-10-07",
-          "source": "https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/",
-          "sourceLabel": "White House"
-        },
-        {
-          "id": "family",
-          "label": "Family & friend contributions",
-          "value": 600000000,
-          "unit": "USD",
-          "qualifier": "over",
-          "asOf": "2026-10-07",
-          "source": "https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/",
-          "sourceLabel": "White House"
-        },
-        {
-          "id": "philanthropy",
-          "label": "Philanthropic gifts deposited",
-          "value": 2600000000,
-          "unit": "USD",
-          "qualifier": "rounded",
-          "asOf": "2026-10-07",
-          "source": "https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/",
-          "sourceLabel": "White House"
-        },
-        {
-          "id": "accounts",
-          "label": "Accounts created",
-          "value": 70000000,
-          "unit": "accounts",
-          "qualifier": "nearly",
-          "asOf": "2026-10-07",
-          "source": "https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/",
-          "sourceLabel": "White House"
-        },
-        {
-          "id": "automatic",
-          "label": "Created automatically",
-          "value": 60000000,
-          "unit": "accounts",
-          "qualifier": "over",
-          "asOf": "2026-10-07",
-          "source": "https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/",
-          "sourceLabel": "White House"
-        },
-        {
-          "id": "companies",
-          "label": "Companies committed",
-          "value": 70,
-          "unit": "companies",
-          "qualifier": "over",
-          "asOf": "2026-10-07",
-          "source": "https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/",
-          "sourceLabel": "White House"
-        }
-      ],
-      "reportChanges": [],
-      "hasPrevious": true
-    },
-    {
-      "id": "a57e6194-5713-4527-afea-d1181945d8ed",
-      "checkedAt": "2026-10-20T23:59:01.971Z",
       "status": "success",
       "sourceOk": 8,
       "sourceTotal": 8,

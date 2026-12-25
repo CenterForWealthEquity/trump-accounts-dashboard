@@ -27,7 +27,17 @@ async function download(value){
 const sources=new Map(DEFAULT_SOURCES.map(source=>[source.url,source]));
 for(const metric of snapshot.metrics)if(allowedURL(metric.source))sources.set(metric.source,{name:metric.sourceLabel||'Approved claim source',url:metric.source});
 const results=[];
-async function check(source){try{const html=await download(source.url);return {...source,html};}catch(error){return {...source,error:error instanceof Error?error.message:'Source fetch failed'};}}
+async function check(source){
+ for(let attempt=0;attempt<3;attempt++){
+  try{return {...source,html:await download(source.url)};}
+  catch(error){
+   const message=error instanceof Error?error.message:'Source fetch failed';
+   // Retry transient connection failures. Respect access denials and content validation.
+   if(attempt===2||!(message==='fetch failed'||error?.name==='TimeoutError'||/^Source returned HTTP 50[0234]$/.test(message)))return {...source,error:message};
+   await new Promise(resolve=>setTimeout(resolve,500*(attempt+1)));
+  }
+ }
+}
 for(const source of [...sources.values()].filter(source=>source.feed)){
  const result=await check(source);if(result.html){const links=discoverLinks(result.html,source.url);result.discovered=links.length;for(const url of links)if(!sources.has(url))sources.set(url,{name:new URL(url).hostname==='trumpaccounts.gov'?'Trump Accounts':source.name,url});}results.push(result);
 }

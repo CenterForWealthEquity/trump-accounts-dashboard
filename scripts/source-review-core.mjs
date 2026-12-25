@@ -5,6 +5,8 @@ export const DEFAULT_SOURCES=[
  {name:'White House releases',url:'https://www.whitehouse.gov/releases/',feed:true},
  {name:'Trump Accounts news',url:'https://trumpaccounts.gov/',feed:true},
  {name:'SpaceX investor updates',url:'https://ir.spacex.com/updates/default.aspx',feed:true,requiresDiscoverableLinks:true},
+ {name:'White House October funding breakdown',url:'https://www.whitehouse.gov/releases/2026/10/a-financial-stake-in-the-future-for-nearly-70-million-american-children-trump-accounts-made-it-possible/'},
+ {name:'White House December 1 report',url:'https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/'},
  {name:'Program family milestone',url:'https://trumpaccounts.gov/news/friends-and-family-contributions-cross-one-billion/'},
  {name:'Slootman announcement',url:'https://trumpaccounts.gov/news/trump-accounts-announces-slootman-family-donation-to-montana-children/'},
  {name:'SpaceX stock commitment',url:'https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx'},
@@ -25,9 +27,13 @@ export function extractClaims(html,url,label,date){
  const claims=[];
  const documentText=textOf(html),accountContext=/Trump Accounts/i.test(documentText);
  for(const paragraph of documentText.split('\n').filter(value=>value.length>30)){
-  if(!/Trump Accounts?|seed contributions|philanthropic gifts|contributions from family/i.test(paragraph)&&!(accountContext&&/total\s+assets\s+deposited|friends and family members have contributed|companies.*have committed to contributing/i.test(paragraph)))continue;
+  if(!/Trump Accounts?|seed contributions|philanthropic gifts|contributions from family/i.test(paragraph)&&!(accountContext&&/total\s+assets\s+deposited|friends and family members have contributed|companies.*have committed to contributing|accounts\s+(?:now\s+have|have\s+been\s+created\s+for\s+eligible\s+American\s+children)/i.test(paragraph)))continue;
   function take(id,expression,unit){const match=paragraph.match(expression);if(!match)return;const value=Number(match[2].replace(/,/g,''))*({million:1e6,billion:1e9,trillion:1e12}[match[3]?.toLowerCase()]||1);if(value>0&&Number.isFinite(value))claims.push({id,value,unit,qualifier:qualifier(match[1]),asOf:date,source:url,sourceLabel:label,excerpt:paragraph.trim().slice(0,650)});}
   take('deposits',new RegExp(q+'\\$([\\d,.]+)\\s+(million|billion|trillion)\\s+(?:has|have)\\s+been\\s+deposited\\s+(?:into|in)\\s+Trump Accounts','i'),'USD');
+  // The program's cumulative total can include stock. Counts of recipients
+  // of a particular gift and short-term claiming activity are separate.
+  take('deposits',new RegExp(q+'\\$([\\d,.]+)\\s+(million|billion|trillion)\\s+(?:has|have)\\s+been\\s+contributed\\s+to\\s+Trump Accounts\\s+to\\s+date\\b','i'),'USD');
+  take('deposits',new RegExp('accounts now have '+q+'\\$([\\d,.]+)\\s+(million|billion)\\s+in contributions\\b','i'),'USD');
   take('deposits',new RegExp('accounts\\s+currently\\s+have\\s+contributions\\s+totaling\\s+'+q+'\\$([\\d,.]+)\\s+(million|billion|trillion)','i'),'USD');
   if(!/\b(?:will|would|expected to|intends? to|plans? to)\b/i.test(paragraph)){
    take('deposits',new RegExp('total\\s+assets\\s+deposited\\s+in\\s+Trump Accounts\\s+(?:to|of|are)\\s+'+q+'\\$([\\d,.]+)\\s+(million|billion|trillion)','i'),'USD');
@@ -42,6 +48,10 @@ export function extractClaims(html,url,label,date){
    take('philanthropy',new RegExp(q+'\\$([\\d,.]+)\\s+(million|billion)\\s+in\\s+philanthropic (?:gifts|contributions)','i'),'USD');
   }
   take('accounts',new RegExp(q+'([\\d,.]+)\\s+(million|billion)\\s+Trump Accounts\\s+(?:have(?:\\s+now)?\\s+been\\s+(?:created|opened)|are(?:\\s+now)?\\s+open\\b)','i'),'accounts');
+  take('accounts',new RegExp(q+'([\\d,.]+)\\s+(million|billion)\\s+children (?:already )?have a Trump Account\\b','i'),'accounts');
+  take('accounts',new RegExp(q+'([\\d,.]+)\\s+(million|billion)\\s+accounts have been created for eligible American children\\b','i'),'accounts');
+  take('claimed',new RegExp(q+'([\\d,.]+)\\s+(million|billion)\\s+accounts have been claimed for American children across the country\\b','i'),'accounts');
+  take('funded',new RegExp(q+'([\\d,.]+)\\s+(million|billion)\\s+accounts (?:already have funds waiting|now have (?:more than |over |nearly |about )?\\$[\\d,.]+ (?:million|billion) in contributions)\\b','i'),'accounts');
   take('accounts',new RegExp('There\\s+are\\s+'+q+'([\\d,.]+)\\s+(million|billion)\\s+total\\s+Trump Accounts','i'),'accounts');
   take('funded',new RegExp(q+'([\\d,.]+)\\s+(million|billion)\\s+(?:accounts\\s+currently\\s+have\\s+contributions|have\\s+already\\s+received\\s+funds)','i'),'accounts');
   take('funded',new RegExp(q+'([\\d,.]+)\\s+(million|billion)\\s+Trump Accounts\\s+(?:already\\s+)?hold\\b','i'),'accounts');
@@ -55,10 +65,14 @@ export function discoverLinks(html,baseURL){
  const base=new URL(baseURL),links=new Set();
  const program=base.hostname==='trumpaccounts.gov';
  const irs=base.hostname==='www.irs.gov'&&base.pathname==='/newsroom/news-releases-for-current-month';
- for(const anchor of html.matchAll(/<a\b([^>]*href=["']([^"']+)["'][^>]*)>([\s\S]*?)<\/a>/gi)){
-  const headline=textOf(anchor[3]),recentIRS=irs&&/\brel=["'][^"']*\bbookmark\b/i.test(anchor[1]);
+ // TrumpAccounts.gov serves unquoted hrefs on its news index.
+ for(const anchor of html.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/gi)){
+  const link=anchor[1].match(/\shref\s*=\s*(?:"([^"]+)"|'([^']+)'|([^\s"'<>]+))/i);
+  if(!link)continue;
+  const href=(link[1]||link[2]||link[3]).replace(/&amp;/g,'&');
+  const headline=textOf(anchor[2]),recentIRS=irs&&/\brel=["'][^"']*\bbookmark\b/i.test(anchor[1]);
   if(!program&&!recentIRS&&!/Trump Accounts/i.test(headline))continue;
-  let value;try{value=allowedURL(new URL(anchor[2].replace(/&amp;/g,'&'),base).href);}catch{continue;}
+  let value;try{value=allowedURL(new URL(href,base).href);}catch{continue;}
   if(!value||/\.pdf(?:\?|$)/i.test(value))continue;
   const url=new URL(value);
   if(program&&!(url.hostname==='trumpaccounts.gov'&&/^\/news\/[^/]+\/?$/.test(url.pathname)))continue;
@@ -111,6 +125,10 @@ export function buildReview({snapshot,ledger,results,checkedAt,knownReviewDate})
  const conflictingKeys=new Set();
  for(const [key,claims] of grouped){
   if(new Set(claims.map(claim=>[claim.value,claim.unit,claim.qualifier].join('|'))).size<2)continue;
+  // A dated lower bound and a rounded figure can coexist. Once superseded,
+  // their different qualifiers must not invalidate other current metrics.
+  if(snapshot.metrics.some(metric=>metric.id===claims[0].id&&metric.asOf>claims[0].asOf)&&
+     claims.every(claim=>claim.value===claims[0].value&&claim.unit===claims[0].unit))continue;
   // Repeating publishers can round differently. If the approved exact source
   // still confirms its own claim, retain it. New conflicting claims have no
   // such approved tie-breaker and must be reviewed rather than last-one-wins.

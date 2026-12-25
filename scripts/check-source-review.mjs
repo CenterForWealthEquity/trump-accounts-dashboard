@@ -44,5 +44,26 @@ const approvedConflict=buildReview({snapshot:approved,checkedAt:now,results:[{ur
 const crossConflict=buildReview({snapshot:old,checkedAt:now,results:[{url,name:'A',html:article},{url:'https://home.treasury.gov/news/newer',name:'B',html:article.replace('over $9 billion','over $10 billion')}]});assert.equal(crossConflict.proposals.some(proposal=>proposal.metricId==='deposits'),false);assert.ok(crossConflict.summary.ambiguousReports>0);
 const december='<h1>Trump Accounts Top $9 Billion</h1><time datetime="2026-12-01">December 1, 2026</time><p>Since launch, total assets deposited have soared past $9 billion.</p><p>Nearly 70 million Trump Accounts have been created, including more than 60 million through automatic enrollment.</p><p>Parents have claimed nearly 1 million accounts in just the past five days.</p><p>More than 27 million Trump Accounts already hold more than $9 billion in assets.</p><p>More than 3 million friends and family members have contributed more than $1 billion.</p><p>More than 100 companies — including Delta Air Lines and others — have committed to contributing to their employees’ accounts.</p>';
 const decemberClaims=extractClaims(december,'https://www.whitehouse.gov/releases/2026/12/report/','White House','2026-12-01');
+const claimsURL='https://trumpaccounts.gov/news/10-million-trump-accounts-claimed/';
+const newsIndex='<a href=/news/10-million-trump-accounts-claimed/ class="story">Claiming milestone</a><a data-href=/news/invalid/>Other</a><a href=https://example.org/news/untrusted/>Other</a>';
+assert.deepEqual(discoverLinks(newsIndex,'https://trumpaccounts.gov/'),[claimsURL]);
+const dec14='<h1>Trump Accounts receive shares</h1><p>More than 28 million accounts now have over $10 billion in contributions</p><p>70 million accounts have been created for eligible American children.</p>';
+const dec21='<time datetime="2026-12-21">December 21, 2026</time><p>Two shares went to more than 9 million claimed Trump Accounts.</p><p>More than $13 billion has been deposited into Trump Accounts.</p><p>More than 70 million children already have a Trump Account in their name, and over 30 million accounts already have funds waiting.</p>';
+const dec22='<div>December 22, 2026</div><p>Trump Accounts announced that more than 10 million accounts have been claimed for American children across the country.</p><p>More than 70 million children have a Trump Account, and over $13 billion has been contributed to Trump Accounts to date.</p><p>One million accounts were claimed in one day.</p>';
+const lateClaims=(html,date)=>extractClaims(html,claimsURL,'Trump Accounts',date).map(({id,value,qualifier})=>[id,value,qualifier]).sort();
+assert.deepEqual(lateClaims(dec14,'2026-12-14'),[['accounts',70e6,'rounded'],['deposits',10e9,'over'],['funded',28e6,'over']]);
+assert.deepEqual(lateClaims(dec21,'2026-12-21'),[['accounts',70e6,'over'],['deposits',13e9,'over'],['funded',30e6,'over']]);
+assert.deepEqual(lateClaims(dec22,'2026-12-22'),[['accounts',70e6,'over'],['claimed',10e6,'over'],['deposits',13e9,'over']]);
+assert.deepEqual(lateClaims('<p>Trump Accounts will receive $13 billion. Two shares went to more than 9 million claimed Trump Accounts. Over 1 million accounts have been claimed in one day.</p>','2026-12-22'),[]);
+const whURL='https://www.whitehouse.gov/releases/2026/12/dec21/';
+const refreshed={metrics:[...extractClaims(dec22,claimsURL,'Trump Accounts','2026-12-22'),...extractClaims(dec21,whURL,'White House','2026-12-21').filter(metric=>metric.id==='funded')]};
+const superseded=buildReview({snapshot:refreshed,checkedAt:'2026-12-25T12:00:00Z',results:[
+ {url:claimsURL,name:'Trump Accounts',html:dec22},
+ {url:whURL,name:'White House',html:dec21},
+ {url:'https://trumpaccounts.gov/news/dec21/',name:'Trump Accounts',html:dec21.replace('More than $13','$13')},
+]});
+assert.equal(superseded.summary.ambiguousReports,0,'Differently rounded older deposits must not invalidate an independent funded-account count');
+assert.equal(superseded.summary.claimsVerified,4);
+assert.equal(superseded.summary.proposedChanges,0);
 assert.deepEqual(decemberClaims.map(({id,value,qualifier})=>({id,value,qualifier})),[{id:'deposits',value:9e9,qualifier:'over'},{id:'accounts',value:7e7,qualifier:'nearly'},{id:'automatic',value:6e7,qualifier:'over'},{id:'funded',value:27e6,qualifier:'over'},{id:'family',value:1e9,qualifier:'over'},{id:'companies',value:100,qualifier:'over'}]);
 console.log('Passed source review: official discovery, dated qualifier changes, no older-report regression, review-only mutation, exact claim coverage, bilingual check notes, failure/ambiguous/future dates, dynamic feed limitations and stock commitments excluded from deposits.');

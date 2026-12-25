@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "reviewedOn": "2026-12-14",
+  "reviewedOn": "2026-12-25",
   "familyMilestone": {
-    "value": 1000000000,
+    "value": 1500000000,
     "qualifier": "over",
-    "asOf": "2026-12-01",
-    "source": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/"
+    "asOf": "2026-12-21",
+    "source": "https://www.whitehouse.gov/videos/president-trump-makes-an-announcement-on-trump-accounts/"
   },
   "records": [
     {
@@ -95,14 +95,14 @@
           "publishedDate": "2026-12-01"
         }
       ],
-      "reviewedOn": "2026-12-11"
+      "reviewedOn": "2026-12-25"
     },
     {
       "id": "shotwell",
       "name": "Gwynne & Robert Shotwell",
       "kind": "personal-stock",
       "asset": "shares",
-      "status": "distribution-started",
+      "status": "deposits-reported",
       "benefit": {
         "en": "One SpaceX share per selected child",
         "es": "Una acción de SpaceX por niño seleccionado"
@@ -112,15 +112,19 @@
         "es": "El primer grupo incluye a niños nacidos entre 2009 y 2015 en códigos postales donde la mediana del ingreso familiar es de $57,000 o menos, o hay muy pocas familias para calcularla. El límite se aplica a toda la zona postal. El administrador también indica que se reservaron aportes para algunos niños cerca del código postal 76538 en Texas y en bases militares en el extranjero."
       },
       "detail": {
-        "en": "On December 10, Gwynne Shotwell reported that transfers of the couple’s personal SpaceX shares were underway. She did not say how many shares had reached children’s accounts or whether all transfers were complete. This gift is separate from the pledges by SpaceX and Elon Musk.",
-        "es": "El 10 de diciembre, Gwynne Shotwell informó que la entrega de las acciones de SpaceX de la pareja ya estaba en curso. No indicó cuántas acciones habían llegado a las cuentas de los niños ni si se habían completado todas las transferencias. Esta donación es independiente de los compromisos de SpaceX y Elon Musk."
+        "en": "The Shotwells’ own shares reached about 2 million accounts for children ages 11–17. Their gift is separate from the two shares from SpaceX and Elon Musk. The program has not published an exact final count.",
+        "es": "Las acciones de los Shotwell llegaron a unos 2 millones de cuentas de niños de 11 a 17 años. Esta donación es independiente de las dos acciones de SpaceX y Elon Musk. El programa aún no ha publicado el total final exacto."
       },
       "aggregateCommitment": {
         "amount": 2000000,
         "unit": "shares",
         "qualifier": "over"
       },
-      "actualPaid": null,
+      "actualPaid": {
+        "amount": 2000000,
+        "unit": "shares",
+        "qualifier": "about"
+      },
       "events": [
         {
           "date": "2026-10-30",
@@ -156,21 +160,47 @@
             "es": "Entrega de acciones en curso"
           },
           "detail": {
-            "en": "Gwynne Shotwell said the couple had begun distributing their shares. The total delivered remains unknown.",
-            "es": "Gwynne Shotwell informó que la pareja había empezado a distribuir sus acciones. Se desconoce el total entregado."
+            "en": "Gwynne Shotwell announced that the couple had begun distributing their personal shares.",
+            "es": "Gwynne Shotwell anunció que la pareja había empezado a distribuir sus propias acciones."
           },
           "sourceUrl": "https://x.com/Gwynne_Shotwell/status/2131174571458146524"
+        },
+        {
+          "date": "2026-12-14",
+          "type": "deposit-report",
+          "title": {
+            "en": "First deposits confirmed",
+            "es": "Primeros depósitos confirmados"
+          },
+          "detail": {
+            "en": "Trump Accounts reported that about 2 million accounts received the Shotwells’ shares.",
+            "es": "El programa informó que unos 2 millones de cuentas recibieron las acciones de los Shotwell."
+          },
+          "sourceUrl": "https://trumpaccounts.gov/news/trump-accounts-receive-first-spacex-shares/"
+        },
+        {
+          "date": "2026-12-21",
+          "type": "deposit-report",
+          "title": {
+            "en": "About 2 million shares reported",
+            "es": "Alrededor de 2 millones de acciones"
+          },
+          "detail": {
+            "en": "The program described the earlier gift as roughly 2 million shares. This is an update on the same deposits.",
+            "es": "El programa indicó que la donación anterior fue de unos 2 millones de acciones. Esta cifra corresponde a los mismos depósitos."
+          },
+          "sourceUrl": "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/"
         },
         {
           "date": "2026-12-31",
           "type": "deadline",
           "title": {
-            "en": "Administrator’s delivery deadline",
-            "es": "Plazo de entrega del administrador"
+            "en": "Original delivery target",
+            "es": "Fecha prevista inicialmente"
           },
           "detail": {
-            "en": "The administrator expects delivery by year end; completion remains unconfirmed in the reviewed sources.",
-            "es": "El administrador prevé la entrega antes de finalizar el año; las fuentes revisadas no confirman su finalización."
+            "en": "Invest America originally expected delivery by year end. The program reported the first deposits on December 14.",
+            "es": "Invest America preveía la entrega para fin de año. El programa informó de los primeros depósitos el 14 de diciembre."
           },
           "sourceUrl": "https://investamerica.org/check-shotwell-spacex-share-eligibility/"
         }
@@ -199,9 +229,25 @@
           },
           "url": "https://x.com/Gwynne_Shotwell/status/2131174571458146524",
           "publishedDate": "2026-12-10"
+        },
+        {
+          "label": {
+            "en": "Trump Accounts first deposit report",
+            "es": "Primer informe de depósitos de las Cuentas Trump"
+          },
+          "url": "https://trumpaccounts.gov/news/trump-accounts-receive-first-spacex-shares/",
+          "publishedDate": "2026-12-14"
+        },
+        {
+          "label": {
+            "en": "Trump Accounts deposit and eligibility notice",
+            "es": "Aviso de depósitos y requisitos de las Cuentas Trump"
+          },
+          "url": "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/",
+          "publishedDate": "2026-12-21"
         }
       ],
-      "reviewedOn": "2026-12-14"
+      "reviewedOn": "2026-12-25"
     },
     {
       "id": "bisignano",
@@ -214,14 +260,18 @@
         "es": "$250 por niño elegible"
       },
       "eligibility": {
-        "en": "Children aged 2–8 in Brooklyn ZIP code 11234.",
-        "es": "Niños de 2 a 8 años del código postal 11234 de Brooklyn."
+        "en": "Children born in 2018–2024 in Brooklyn ZIP code 11234.",
+        "es": "Niños nacidos entre 2018 y 2024 en el código postal 11234 de Brooklyn."
       },
       "detail": {
-        "en": "The IRS explicitly reports the donations in children’s accounts on October 29. It does not publish the number of recipients or an aggregate gift amount.",
-        "es": "El IRS informa expresamente que los aportes estaban en las cuentas el 29 de octubre. No publica el número de beneficiarios ni el monto agregado del aporte."
+        "en": "On October 29 the IRS confirmed that the $250 gifts were already invested in children’s accounts.",
+        "es": "El 29 de octubre, el IRS confirmó que los aportes de $250 ya estaban invertidos en las cuentas de los niños."
       },
-      "aggregateCommitment": null,
+      "aggregateCommitment": {
+        "amount": 1500000,
+        "unit": "USD",
+        "qualifier": "over"
+      },
       "actualPaid": null,
       "events": [
         {
@@ -249,6 +299,32 @@
             "es": "El IRS indica que las donaciones ya estaban invertidas en las cuentas de los niños."
           },
           "sourceUrl": "https://www.irs.gov/newsroom/frank-bisignano-donates-to-trump-accounts-for-children-in-brooklyn-ny"
+        },
+        {
+          "date": "2026-10-29",
+          "type": "deposit-report",
+          "title": {
+            "en": "Deposits complete by October 29",
+            "es": "Depósitos completados a más tardar el 29 de octubre"
+          },
+          "detail": {
+            "en": "Invest America reports that all deposits had reached eligible children by October 29. The IRS confirms the year.",
+            "es": "Invest America indica que todos los depósitos llegaron a los niños elegibles a más tardar el 29 de octubre. El IRS confirma el año."
+          },
+          "sourceUrl": "https://investamerica.org/bisignano-brooklyn-gift-eligibility/"
+        },
+        {
+          "date": "2026-12-21",
+          "type": "commitment",
+          "title": {
+            "en": "Published gift exceeds $1.5 million",
+            "es": "La donación publicada supera los $1.5 millones"
+          },
+          "detail": {
+            "en": "The White House lists this amount among gifts made or pledged. It gives no separate total for deposits received by children.",
+            "es": "La Casa Blanca incluye este monto entre las donaciones realizadas o prometidas. No detalla cuánto recibieron en total las cuentas de los niños."
+          },
+          "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/"
         }
       ],
       "sources": [
@@ -259,9 +335,25 @@
           },
           "url": "https://www.irs.gov/newsroom/frank-bisignano-donates-to-trump-accounts-for-children-in-brooklyn-ny",
           "publishedDate": "2026-10-29"
+        },
+        {
+          "label": {
+            "en": "Invest America eligibility guide",
+            "es": "Guía de requisitos de Invest America"
+          },
+          "url": "https://investamerica.org/bisignano-brooklyn-gift-eligibility/",
+          "publishedDate": null
+        },
+        {
+          "label": {
+            "en": "White House donor summary",
+            "es": "Resumen de donaciones de la Casa Blanca"
+          },
+          "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+          "publishedDate": "2026-12-21"
         }
       ],
-      "reviewedOn": "2026-12-11"
+      "reviewedOn": "2026-12-25"
     },
     {
       "id": "slootman",
@@ -278,10 +370,14 @@
         "es": "Niños nacidos en 2023 o 2024 en códigos postales de Montana, según la dirección de inscripción automática obtenida de las declaraciones del IRS de 2024 y 2025 y los registros del Seguro Social. No se usaron cambios de dirección en la aplicación posteriores al 17 de noviembre de 2026."
       },
       "detail": {
-        "en": "The gift administrator reports funding on November 19, 2026. The official announcement describes over 22,000 eligible children, but neither source publishes an aggregate amount actually paid. The $1,000 per-child benefit is not an exact total payment.",
-        "es": "El administrador del aporte informa que se financió el 19 de noviembre de 2026. El anuncio oficial describe a más de 22,000 niños elegibles, pero ninguna fuente publica el monto total efectivamente pagado. El beneficio de $1,000 por niño no es un pago total exacto."
+        "en": "The program reported more than 22,000 eligible Montana children. Invest America dates the $1,000 deposits to November 19, 2026.",
+        "es": "El programa informó que más de 22,000 niños de Montana cumplían los requisitos. Según Invest America, los depósitos de $1,000 se hicieron el 19 de noviembre de 2026."
       },
-      "aggregateCommitment": null,
+      "aggregateCommitment": {
+        "amount": 22000000,
+        "unit": "USD",
+        "qualifier": "over"
+      },
       "actualPaid": null,
       "events": [
         {
@@ -309,6 +405,19 @@
             "es": "El administrador informa expresamente que se financió el 19 de noviembre de 2026. La página sin fecha de publicación no publica un monto total pagado."
           },
           "sourceUrl": "https://investamerica.org/slootman-montana-gift-eligibility/"
+        },
+        {
+          "date": "2026-12-21",
+          "type": "commitment",
+          "title": {
+            "en": "Published gift exceeds $22 million",
+            "es": "La donación publicada supera los $22 millones"
+          },
+          "detail": {
+            "en": "The White House lists this amount among gifts made or pledged. It gives no separate total for deposits received by children.",
+            "es": "La Casa Blanca incluye este monto entre las donaciones realizadas o prometidas. No detalla cuánto recibieron en total las cuentas de los niños."
+          },
+          "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/"
         }
       ],
       "sources": [
@@ -327,30 +436,42 @@
           },
           "url": "https://investamerica.org/slootman-montana-gift-eligibility/",
           "publishedDate": null
+        },
+        {
+          "label": {
+            "en": "White House donor summary",
+            "es": "Resumen de donaciones de la Casa Blanca"
+          },
+          "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+          "publishedDate": "2026-12-21"
         }
       ],
-      "reviewedOn": "2026-12-11"
+      "reviewedOn": "2026-12-25"
     },
     {
       "id": "spacex",
       "name": "SpaceX",
       "kind": "corporate-stock",
       "asset": "shares",
-      "status": "committed",
+      "status": "deposits-reported",
       "benefit": {
-        "en": "One Class A share per currently active account",
-        "es": "Una acción Clase A por cuenta actualmente activa"
+        "en": "One Class A share per eligible claimed account",
+        "es": "Una acción de clase A por cuenta elegible reclamada"
       },
       "eligibility": {
-        "en": "Currently active Trump Accounts, as described in the company’s November 25 release.",
-        "es": "Cuentas Trump actualmente activas, según el comunicado de la empresa del 25 de noviembre."
+        "en": "The first round covered accounts claimed by December 17, 2026. Children born by December 31, 2026 may still qualify if their accounts are claimed by December 2028. Shares must arrive before the calendar year the child turns 18.",
+        "es": "La primera entrega incluyó las cuentas reclamadas hasta el 17 de diciembre de 2026. Los niños nacidos hasta el 31 de diciembre de 2026 aún pueden recibir el aporte si se reclama su cuenta a más tardar en diciembre de 2028. Las acciones deben llegar antes del año en que el niño cumpla 18 años."
       },
       "detail": {
-        "en": "This is a corporate stock commitment, not an employee benefit or cash deposit. Final account count, total shares, dollar value and completed transfers are not disclosed. The company describes approval and other contingencies. On December 6, Musk said he hoped the first corporate shares could be distributed within about a week. This was an expectation, not confirmation of delivery or a firm deadline.",
-        "es": "Es un compromiso corporativo de acciones, no un beneficio laboral ni un depósito en efectivo. No se publican el número final de cuentas, el total de acciones, el valor en dólares ni transferencias completadas. La empresa señala aprobaciones y otras condiciones. El 6 de diciembre, Musk dijo que esperaba que las primeras acciones corporativas pudieran distribuirse en aproximadamente una semana. Era una expectativa, no una confirmación de entrega ni un plazo firme."
+        "en": "SpaceX gave one share to each of the 9.2 million accounts claimed by December 17. Musk gave each of those same accounts a second share. SpaceX plans more gifts as families claim accounts.",
+        "es": "SpaceX donó una acción a cada una de las 9.2 millones de cuentas reclamadas hasta el 17 de diciembre. Musk aportó una segunda acción a esas mismas cuentas. SpaceX prevé más donaciones a medida que otras familias reclamen sus cuentas."
       },
       "aggregateCommitment": null,
-      "actualPaid": null,
+      "actualPaid": {
+        "amount": 9200000,
+        "unit": "shares",
+        "qualifier": "about"
+      },
       "events": [
         {
           "date": "2026-11-25",
@@ -373,10 +494,36 @@
             "es": "Previsión de entrega de las acciones corporativas"
           },
           "detail": {
-            "en": "Musk hoped the first SpaceX shares could be distributed within about a week of this post. This is not a firm deadline or evidence that the shares were delivered.",
-            "es": "Musk esperaba que las primeras acciones de SpaceX pudieran distribuirse en aproximadamente una semana desde esta publicación. No es un plazo firme ni prueba de que las acciones se hayan entregado."
+            "en": "Musk initially hoped the first corporate shares would arrive within a week. SpaceX confirmed the first distribution on December 21.",
+            "es": "Musk esperaba que las primeras acciones de la empresa llegaran en una semana. SpaceX confirmó la primera entrega el 21 de diciembre."
           },
           "sourceUrl": "https://x.com/elonmusk/status/2129706654359036267"
+        },
+        {
+          "date": "2026-12-21",
+          "type": "deposit-report",
+          "title": {
+            "en": "First distribution to 9.2 million accounts",
+            "es": "Primera entrega a 9.2 millones de cuentas"
+          },
+          "detail": {
+            "en": "SpaceX reported one company share per account in this first round. The delivered amount uses the rounded number of accounts.",
+            "es": "SpaceX informó que entregó una acción de la empresa por cuenta en esta primera ronda. El total se basa en la cantidad redondeada de cuentas."
+          },
+          "sourceUrl": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/default.aspx"
+        },
+        {
+          "date": "2026-12-21",
+          "type": "deposit-report",
+          "title": {
+            "en": "Two shares per account from both donors",
+            "es": "Dos acciones por cuenta entre ambos donantes"
+          },
+          "detail": {
+            "en": "Trump Accounts confirmed two shares in each account included in the first round. Each donor’s entry counts only their own share.",
+            "es": "El programa confirmó dos acciones por cuenta en la primera entrega. La ficha de cada donante solo cuenta la acción que aportó."
+          },
+          "sourceUrl": "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/"
         }
       ],
       "sources": [
@@ -395,30 +542,50 @@
           },
           "url": "https://x.com/elonmusk/status/2129706654359036267",
           "publishedDate": "2026-12-06"
+        },
+        {
+          "label": {
+            "en": "SpaceX first distribution report",
+            "es": "Informe de SpaceX sobre la primera entrega"
+          },
+          "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/default.aspx",
+          "publishedDate": "2026-12-21"
+        },
+        {
+          "label": {
+            "en": "Trump Accounts deposit and eligibility notice",
+            "es": "Aviso de depósitos y requisitos de las Cuentas Trump"
+          },
+          "url": "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/",
+          "publishedDate": "2026-12-21"
         }
       ],
-      "reviewedOn": "2026-12-11"
+      "reviewedOn": "2026-12-25"
     },
     {
       "id": "musk",
       "name": "Elon Musk",
       "kind": "personal-stock",
       "asset": "shares",
-      "status": "committed",
+      "status": "deposits-reported",
       "benefit": {
-        "en": "Initial matching share + annual share pledge",
-        "es": "Acción inicial de igualación + promesa anual de acciones"
+        "en": "One matching SpaceX share per eligible claimed account",
+        "es": "Una acción adicional de SpaceX por cuenta elegible reclamada"
       },
       "eligibility": {
-        "en": "Personal matching commitment linked to the company’s share donation.",
-        "es": "Compromiso personal vinculado a la donación de acciones de la empresa."
+        "en": "The first round covered accounts claimed by December 17, 2026. Children born by December 31, 2026 may still qualify if their accounts are claimed by December 2028. Shares must arrive before the calendar year the child turns 18.",
+        "es": "La primera entrega incluyó las cuentas reclamadas hasta el 17 de diciembre de 2026. Los niños nacidos hasta el 31 de diciembre de 2026 aún pueden recibir el aporte si se reclama su cuenta a más tardar en diciembre de 2028. Las acciones deben llegar antes del año en que el niño cumpla 18 años."
       },
       "detail": {
-        "en": "The November 25 release describes the initial personal match of SpaceX’s share count. The December 1 White House report adds a pledge of one further share every year. On December 6, Musk said he expected his personal matching share when his lockup expires in June 2027. This is conditional expected timing, not a completed transfer or a firm delivery day. The aggregate share total, dollar value and duration of the annual pledge remain undisclosed.",
-        "es": "El comunicado del 25 de noviembre describe la igualación personal inicial del número de acciones de SpaceX. El informe de la Casa Blanca del 1 de diciembre añade la promesa de una acción adicional cada año. El 6 de diciembre, Musk dijo que esperaba aportar su acción personal de igualación cuando venza su período de bloqueo en junio de 2027. Es una previsión condicionada, no una transferencia completada ni un día firme de entrega. El total de acciones, su valor en dólares y la duración de la promesa anual siguen sin divulgarse."
+        "en": "Musk gave one share to each of the same 9.2 million accounts that received a share from SpaceX. This first match is separate from his pledge of additional annual gifts.",
+        "es": "Musk aportó una acción a cada una de las mismas 9.2 millones de cuentas que recibieron una acción de SpaceX. Esta primera entrega es independiente de su promesa de aportes anuales adicionales."
       },
       "aggregateCommitment": null,
-      "actualPaid": null,
+      "actualPaid": {
+        "amount": 9200000,
+        "unit": "shares",
+        "qualifier": "about"
+      },
       "events": [
         {
           "date": "2026-11-25",
@@ -428,8 +595,8 @@
             "es": "Compromiso personal de igualación anunciado"
           },
           "detail": {
-            "en": "The release states that Musk will match the number of shares SpaceX donates; delivery is not confirmed.",
-            "es": "El comunicado indica que Musk igualará el número de acciones que done SpaceX; no confirma su entrega."
+            "en": "Musk promised to personally match each share that SpaceX contributed.",
+            "es": "Musk prometió aportar personalmente una acción por cada acción que donara SpaceX."
           },
           "sourceUrl": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx"
         },
@@ -454,10 +621,49 @@
             "es": "Previsión condicionada para la acción personal"
           },
           "detail": {
-            "en": "Musk expected his personal matching share when his lockup expires in June 2027. No delivery day or completed transfer is confirmed.",
-            "es": "Musk esperaba aportar su acción personal de igualación cuando venza su período de bloqueo en junio de 2027. No se confirma un día de entrega ni una transferencia completada."
+            "en": "Musk initially expected to contribute in June 2027. He made the first gift earlier, in December 2026.",
+            "es": "Musk inicialmente esperaba hacer su aporte en junio de 2027. La primera entrega se adelantó a diciembre de 2026."
           },
           "sourceUrl": "https://x.com/elonmusk/status/2129706654359036267"
+        },
+        {
+          "date": "2026-12-18",
+          "type": "announcement",
+          "title": {
+            "en": "10 million shares donated toward the pledge",
+            "es": "Donación de 10 millones de acciones para cumplir el compromiso"
+          },
+          "detail": {
+            "en": "Musk’s SEC filing records a charitable transfer of 10 million shares. Only the shares confirmed in children’s accounts count toward the delivery total here.",
+            "es": "El informe de Musk ante la SEC registra una transferencia benéfica de 10 millones de acciones. Aquí solo se cuentan como entregadas las acciones confirmadas en las cuentas de los niños."
+          },
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926139807/xslF345X06/tm2632362-1_4seq1.xml"
+        },
+        {
+          "date": "2026-12-21",
+          "type": "deposit-report",
+          "title": {
+            "en": "First distribution to 9.2 million accounts",
+            "es": "Primera entrega a 9.2 millones de cuentas"
+          },
+          "detail": {
+            "en": "SpaceX confirmed one personal share from Musk per account in this first round. The delivered amount uses the rounded number of accounts.",
+            "es": "SpaceX confirmó que Musk aportó una acción propia por cuenta en esta primera ronda. El total se basa en la cantidad redondeada de cuentas."
+          },
+          "sourceUrl": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/default.aspx"
+        },
+        {
+          "date": "2026-12-21",
+          "type": "deposit-report",
+          "title": {
+            "en": "Two shares per account from both donors",
+            "es": "Dos acciones por cuenta entre ambos donantes"
+          },
+          "detail": {
+            "en": "Trump Accounts confirmed two shares in each account included in the first round. Each donor’s entry counts only their own share.",
+            "es": "El programa confirmó dos acciones por cuenta en la primera entrega. La ficha de cada donante solo cuenta la acción que aportó."
+          },
+          "sourceUrl": "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/"
         }
       ],
       "sources": [
@@ -484,9 +690,33 @@
           },
           "url": "https://x.com/elonmusk/status/2129706654359036267",
           "publishedDate": "2026-12-06"
+        },
+        {
+          "label": {
+            "en": "Musk’s SEC Form 4, note 1",
+            "es": "Formulario 4 de Musk ante la SEC, nota 1"
+          },
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926139807/xslF345X06/tm2632362-1_4seq1.xml",
+          "publishedDate": "2026-12-21"
+        },
+        {
+          "label": {
+            "en": "SpaceX first distribution report",
+            "es": "Informe de SpaceX sobre la primera entrega"
+          },
+          "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/default.aspx",
+          "publishedDate": "2026-12-21"
+        },
+        {
+          "label": {
+            "en": "Trump Accounts deposit and eligibility notice",
+            "es": "Aviso de depósitos y requisitos de las Cuentas Trump"
+          },
+          "url": "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/",
+          "publishedDate": "2026-12-21"
         }
       ],
-      "reviewedOn": "2026-12-11"
+      "reviewedOn": "2026-12-25"
     },
     {
       "id": "mehta",
@@ -503,10 +733,14 @@
         "es": "Niños nacidos en 2016–2024 en códigos postales de San Francisco, según la dirección de inscripción automática obtenida de las declaraciones de impuestos del IRS de 2024 y 2025 y los registros del Seguro Social. No se usaron cambios de dirección en la aplicación posteriores al 11 de noviembre de 2026."
       },
       "detail": {
-        "en": "The gift administrator explicitly states the $100-per-child gift was funded on November 11, 2026. This is the reported funding date, not the publication date of the undated eligibility page. The page does not publish a recipient count, aggregate commitment or aggregate amount paid.",
-        "es": "El administrador del aporte afirma expresamente que se financió el aporte de $100 por niño el 11 de noviembre de 2026. Es la fecha de financiación informada, no la fecha de publicación de la página de elegibilidad sin fecha. La página no publica el número de beneficiarios, el compromiso total ni el monto total pagado."
+        "en": "Invest America reports that the family funded the $100 gifts on November 11, 2026.",
+        "es": "Invest America informa que la familia aportó los $100 por niño el 11 de noviembre de 2026."
       },
-      "aggregateCommitment": null,
+      "aggregateCommitment": {
+        "amount": 5000000,
+        "unit": "USD",
+        "qualifier": "over"
+      },
       "actualPaid": null,
       "events": [
         {
@@ -521,6 +755,19 @@
             "es": "El administrador informa que se financió el aporte en esta fecha. El beneficio es de $100 por niño; el total pagado no se ha divulgado públicamente."
           },
           "sourceUrl": "https://investamerica.org/mehta-san-francisco-gift-eligibility/"
+        },
+        {
+          "date": "2026-12-21",
+          "type": "commitment",
+          "title": {
+            "en": "Published gift exceeds $5 million",
+            "es": "La donación publicada supera los $5 millones"
+          },
+          "detail": {
+            "en": "The White House lists this amount among gifts made or pledged. It gives no separate total for deposits received by children.",
+            "es": "La Casa Blanca incluye este monto entre las donaciones realizadas o prometidas. No detalla cuánto recibieron en total las cuentas de los niños."
+          },
+          "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/"
         }
       ],
       "sources": [
@@ -531,9 +778,17 @@
           },
           "url": "https://investamerica.org/mehta-san-francisco-gift-eligibility/",
           "publishedDate": null
+        },
+        {
+          "label": {
+            "en": "White House donor summary",
+            "es": "Resumen de donaciones de la Casa Blanca"
+          },
+          "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+          "publishedDate": "2026-12-21"
         }
       ],
-      "reviewedOn": "2026-12-11"
+      "reviewedOn": "2026-12-25"
     },
     {
       "id": "gerstner",
@@ -550,10 +805,14 @@
         "es": "Niños nacidos en 2023 o 2024 en códigos postales de Indiana con ingresos familiares medianos de $150,000 o menos, o sin ingresos familiares medianos publicados."
       },
       "detail": {
-        "en": "The gift administrator reports all deposits made by October 13. The page does not state a publication date or a year for that funding date, so the timeline does not assign one. No recipient count, aggregate commitment or aggregate paid amount is published.",
-        "es": "El administrador del aporte informa que todos los depósitos se realizaron a más tardar el 13 de octubre. La página no indica una fecha de publicación ni el año de esa fecha de financiación, por lo que la cronología no le asigna uno. No se publican el número de beneficiarios, el compromiso total ni el monto total pagado."
+        "en": "Invest America reports that all $250 deposits were made by October 13. It gives no year for that date.",
+        "es": "Invest America indica que todos los depósitos de $250 se hicieron a más tardar el 13 de octubre, sin especificar el año."
       },
-      "aggregateCommitment": null,
+      "aggregateCommitment": {
+        "amount": 37000000,
+        "unit": "USD",
+        "qualifier": "over"
+      },
       "actualPaid": null,
       "events": [
         {
@@ -568,6 +827,19 @@
             "es": "El administrador indica que todos los depósitos se realizaron a más tardar el 13 de octubre, sin indicar expresamente el año. El beneficio es de $250 por niño; el total pagado no se ha divulgado públicamente."
           },
           "sourceUrl": "https://investamerica.org/brad-gerstner-indiana-gift-eligibility/"
+        },
+        {
+          "date": "2026-12-21",
+          "type": "commitment",
+          "title": {
+            "en": "Published gift exceeds $37 million",
+            "es": "La donación publicada supera los $37 millones"
+          },
+          "detail": {
+            "en": "The White House lists this amount among gifts made or pledged. It gives no separate total for deposits received by children.",
+            "es": "La Casa Blanca incluye este monto entre las donaciones realizadas o prometidas. No detalla cuánto recibieron en total las cuentas de los niños."
+          },
+          "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/"
         }
       ],
       "sources": [
@@ -578,16 +850,24 @@
           },
           "url": "https://investamerica.org/brad-gerstner-indiana-gift-eligibility/",
           "publishedDate": null
+        },
+        {
+          "label": {
+            "en": "White House donor summary",
+            "es": "Resumen de donaciones de la Casa Blanca"
+          },
+          "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+          "publishedDate": "2026-12-21"
         }
       ],
-      "reviewedOn": "2026-12-11"
+      "reviewedOn": "2026-12-25"
     },
     {
       "id": "dalio",
       "name": "Ray & Barbara Dalio",
       "kind": "philanthropy",
       "asset": "cash",
-      "status": "announced",
+      "status": "committed",
       "benefit": {
         "en": "$250 additional per eligible child",
         "es": "$250 adicionales por niño elegible"
@@ -597,10 +877,14 @@
         "es": "El anuncio original se dirige inicialmente a aproximadamente 300,000 niños de Connecticut menores de 10 años en códigos postales con ingresos medianos inferiores a $150,000, siguiendo el modelo de Dell. Son los términos de elegibilidad del anuncio, no una confirmación actual de depósitos."
       },
       "detail": {
-        "en": "Dalio Philanthropies announced the additional $250-per-child gift on December 17, 2025. The source gives approximate reach, but does not separately publish an aggregate commitment or a completed paid amount. Multiplying an approximate child count does not establish an exact total.",
-        "es": "Dalio Philanthropies anunció el aporte adicional de $250 por niño el 17 de diciembre de 2025. La fuente indica un alcance aproximado, pero no publica por separado un compromiso total ni un monto pagado completado. Multiplicar una cantidad aproximada de niños no establece un total exacto."
+        "en": "Treasury reported a $75 million pledge from Ray and Barbara Dalio. The reviewed sources do not confirm deposits into children’s accounts.",
+        "es": "El Tesoro informó que Ray y Barbara Dalio prometieron $75 millones. Las fuentes revisadas no confirman depósitos en las cuentas de los niños."
       },
-      "aggregateCommitment": null,
+      "aggregateCommitment": {
+        "amount": 75000000,
+        "unit": "USD",
+        "qualifier": "exact"
+      },
       "actualPaid": null,
       "events": [
         {
@@ -611,10 +895,23 @@
             "es": "Aporte para Connecticut anunciado"
           },
           "detail": {
-            "en": "An additional $250 per eligible child was announced. Approximate reach is not an exact aggregate commitment or evidence that all deposits are complete.",
-            "es": "Se anunciaron $250 adicionales por niño elegible. El alcance aproximado no es un compromiso total exacto ni prueba de que todos los depósitos se hayan completado."
+            "en": "Dalio Philanthropies announced an additional $250 per eligible child in Connecticut.",
+            "es": "Dalio Philanthropies anunció $250 adicionales por niño elegible de Connecticut."
           },
           "sourceUrl": "https://www.daliophilanthropies.org/2025/12/17/dalios-connecticut-trump-account/"
+        },
+        {
+          "date": "2026-01-28",
+          "type": "commitment",
+          "title": {
+            "en": "Treasury reports a $75 million pledge",
+            "es": "El Tesoro informa de un compromiso de $75 millones"
+          },
+          "detail": {
+            "en": "Treasury states the total pledge for Connecticut. The announcement gives no payment date.",
+            "es": "El Tesoro indica el compromiso total para Connecticut. El anuncio no incluye una fecha de pago."
+          },
+          "sourceUrl": "https://home.treasury.gov/news/press-releases/sb0372"
         }
       ],
       "sources": [
@@ -625,16 +922,24 @@
           },
           "url": "https://www.daliophilanthropies.org/2025/12/17/dalios-connecticut-trump-account/",
           "publishedDate": "2025-12-17"
+        },
+        {
+          "label": {
+            "en": "Treasury remarks at the Trump Accounts Summit",
+            "es": "Discurso del Tesoro en la cumbre de las Cuentas Trump"
+          },
+          "url": "https://home.treasury.gov/news/press-releases/sb0372",
+          "publishedDate": "2026-01-28"
         }
       ],
-      "reviewedOn": "2026-12-11"
+      "reviewedOn": "2026-12-25"
     },
     {
       "id": "brown",
       "name": "Tom Brown & Michelle Valentine",
       "kind": "personal-stock",
       "asset": "shares",
-      "status": "announced",
+      "status": "committed",
       "benefit": {
         "en": "One Anthropic share per eligible child",
         "es": "Una acción de Anthropic por niño elegible"
@@ -644,10 +949,14 @@
         "es": "Todos los niños estadounidenses nacidos entre 2022 y 2026, sin importar el código postal."
       },
       "detail": {
-        "en": "Tom Brown and Michelle Valentine plan to give shares from their personal holdings to nearly 20 million children. Brown did not give an exact share count, a dollar value or a delivery date. Transfers remain unconfirmed.",
-        "es": "Tom Brown y Michelle Valentine planean donar acciones de su patrimonio personal a casi 20 millones de niños. Brown no indicó el número exacto de acciones, su valor en dólares ni una fecha de entrega. Aún no se han confirmado las transferencias."
+        "en": "The White House reports a pledge of 20 million shares from Tom Brown’s personal holdings. The announcement gives no transfer date or dollar value.",
+        "es": "La Casa Blanca informa que Tom Brown prometió 20 millones de acciones de su patrimonio personal. El anuncio no indica una fecha de entrega ni un valor en dólares."
       },
-      "aggregateCommitment": null,
+      "aggregateCommitment": {
+        "amount": 20000000,
+        "unit": "shares",
+        "qualifier": "exact"
+      },
       "actualPaid": null,
       "events": [
         {
@@ -658,8 +967,8 @@
             "es": "Aporte personal de acciones de Anthropic anunciado"
           },
           "detail": {
-            "en": "The donor’s December 11 statement announces the gift for children born in 2022–2026. Delivery, an exact aggregate share count and a dollar value remain unconfirmed.",
-            "es": "La declaración del donante del 11 de diciembre anuncia el aporte para niños nacidos entre 2022 y 2026. La entrega, el total exacto de acciones y el valor en dólares siguen sin confirmarse."
+            "en": "Tom Brown and Michelle Valentine announced a gift for nearly 20 million children.",
+            "es": "Tom Brown y Michelle Valentine anunciaron una donación para casi 20 millones de niños."
           },
           "sourceUrl": "https://x.com/NotTomBrown/status/2131402783832056235"
         },
@@ -675,6 +984,19 @@
             "es": "Brown aclaró que cada niño estadounidense nacido entre 2022 y 2026 recibiría una acción, sin importar el código postal."
           },
           "sourceUrl": "https://x.com/NotTomBrown/status/2131451785198141859"
+        },
+        {
+          "date": "2026-12-21",
+          "type": "commitment",
+          "title": {
+            "en": "20 million Anthropic shares pledged",
+            "es": "Compromiso de 20 millones de acciones de Anthropic"
+          },
+          "detail": {
+            "en": "The White House reported this pledge. Transfers to children’s accounts remain unconfirmed.",
+            "es": "La Casa Blanca informó de este compromiso. Aún no se han confirmado depósitos en las cuentas de los niños."
+          },
+          "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/"
         }
       ],
       "sources": [
@@ -693,9 +1015,17 @@
           },
           "url": "https://x.com/NotTomBrown/status/2131451785198141859",
           "publishedDate": "2026-12-11"
+        },
+        {
+          "label": {
+            "en": "White House donor summary",
+            "es": "Resumen de donaciones de la Casa Blanca"
+          },
+          "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+          "publishedDate": "2026-12-21"
         }
       ],
-      "reviewedOn": "2026-12-14"
+      "reviewedOn": "2026-12-25"
     },
     {
       "id": "loeb",
@@ -704,16 +1034,16 @@
       "asset": "cash",
       "status": "deposits-reported",
       "benefit": {
-        "en": "$1 million across Brooklyn ZIP code 11213",
-        "es": "$1 millón en total para el código postal 11213 de Brooklyn"
+        "en": "$184.94 per child · $1 million across Brooklyn ZIP code 11213",
+        "es": "$184.94 por niño · $1 millón en total para el código postal 11213 de Brooklyn"
       },
       "eligibility": {
-        "en": "Children in ZIP code 11213 in Brooklyn, New York.",
-        "es": "Niños del código postal 11213 de Brooklyn, Nueva York."
+        "en": "Children born in 2019–2026 in Brooklyn ZIP code 11213, including federal pilot participants. Invest America used the address on file for automatic enrollment. App changes after December 2, 2026 did not apply.",
+        "es": "Niños nacidos entre 2019 y 2026 en el código postal 11213 de Brooklyn, incluidos los participantes del programa piloto federal. Invest America usó la dirección de inscripción automática. Los cambios en la aplicación después del 2 de diciembre de 2026 no se tomaron en cuenta."
       },
       "detail": {
-        "en": "Daniel Loeb reported that his family foundation deposited $1 million in total into children’s Trump Accounts. He did not specify a per-child amount, a separate pledge or the transfer date.",
-        "es": "Daniel Loeb informó que su fundación familiar depositó un total de $1 millón en las cuentas Trump de los niños. No especificó el monto por niño, un compromiso por separado ni la fecha de la transferencia."
+        "en": "Invest America reports all deposits complete by December 4, 2026. The foundation reported $1 million in total.",
+        "es": "Invest America indica que todos los depósitos se completaron a más tardar el 4 de diciembre de 2026. La fundación informó un total de $1 millón."
       },
       "aggregateCommitment": null,
       "actualPaid": {
@@ -730,10 +1060,36 @@
             "es": "El donante informa depósitos por $1 millón"
           },
           "detail": {
-            "en": "Loeb reported the deposits on December 4. The date the funds reached the accounts is unknown.",
-            "es": "Loeb informó de los depósitos el 4 de diciembre. Se desconoce la fecha en que los fondos llegaron a las cuentas."
+            "en": "Daniel Loeb reported $1 million in deposits for children in Brooklyn ZIP code 11213.",
+            "es": "Daniel Loeb informó depósitos por $1 millón para niños del código postal 11213 de Brooklyn."
           },
           "sourceUrl": "https://x.com/DanielSLoeb1/status/2128932971625226620"
+        },
+        {
+          "date": "2026-12-04",
+          "type": "deposit-report",
+          "title": {
+            "en": "$184.94 deposited per eligible child",
+            "es": "Depósitos de $184.94 por niño elegible"
+          },
+          "detail": {
+            "en": "Invest America confirms the one-time amount and says all deposits had been made by this date.",
+            "es": "Invest America confirma el monto único y señala que todos los depósitos se habían realizado para esta fecha."
+          },
+          "sourceUrl": "https://investamerica.org/loeb-brooklyn-gift-eligibility/"
+        },
+        {
+          "date": "2026-12-21",
+          "type": "announcement",
+          "title": {
+            "en": "Gift listed in national report",
+            "es": "Donación incluida en el informe nacional"
+          },
+          "detail": {
+            "en": "The White House lists the same $1 million gift. Count it only once.",
+            "es": "La Casa Blanca menciona la misma donación de $1 millón. Se cuenta una sola vez."
+          },
+          "sourceUrl": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/"
         }
       ],
       "sources": [
@@ -744,9 +1100,25 @@
           },
           "url": "https://x.com/DanielSLoeb1/status/2128932971625226620",
           "publishedDate": "2026-12-04"
+        },
+        {
+          "label": {
+            "en": "Invest America payment and eligibility report",
+            "es": "Informe de pagos y requisitos de Invest America"
+          },
+          "url": "https://investamerica.org/loeb-brooklyn-gift-eligibility/",
+          "publishedDate": null
+        },
+        {
+          "label": {
+            "en": "White House donor summary",
+            "es": "Resumen de donaciones de la Casa Blanca"
+          },
+          "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+          "publishedDate": "2026-12-21"
         }
       ],
-      "reviewedOn": "2026-12-14"
+      "reviewedOn": "2026-12-25"
     }
   ]
 }
