@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-25T15:30:45.388Z",
+  "checkedAt": "2026-12-31T20:57:19.573Z",
   "status": "attention",
   "mode": "review-required",
   "summary": {
-    "pagesReached": 25,
+    "pagesReached": 27,
     "claimsVerified": 6,
     "claimsExpected": 9,
     "unverifiedClaims": 3,
-    "newReports": 0,
+    "newReports": 2,
     "fetchFailures": 2,
     "ambiguousReports": 0,
-    "proposedChanges": 0
+    "proposedChanges": 1
   },
   "unverifiedMetricIds": [
     "federal",
@@ -51,7 +51,7 @@
       "url": "https://trumpaccounts.gov/",
       "status": "page-reachable",
       "publishedDate": null,
-      "detail": "Source index reached; 5 candidate reports found. Reachability does not verify a claim.",
+      "detail": "Source index reached; 7 candidate reports found. Reachability does not verify a claim.",
       "verifiedMetricIds": [],
       "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
     },
@@ -147,6 +147,33 @@
     },
     {
       "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/a-historic-year-of-the-irs-delivering-for-american-taxpayers",
+      "status": "page-reachable",
+      "publishedDate": "2026-12-30",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "verifiedMetricIds": [],
+      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-new-reporting-for-fiscal-sponsorship-arrangements",
+      "status": "page-reachable",
+      "publishedDate": "2026-12-29",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "verifiedMetricIds": [],
+      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+    },
+    {
+      "name": "IRS news releases",
+      "url": "https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027",
+      "status": "page-reachable",
+      "publishedDate": "2026-12-28",
+      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "verifiedMetricIds": [],
+      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+    },
+    {
+      "name": "IRS news releases",
       "url": "https://www.irs.gov/newsroom/treasury-irs-provide-guidance-for-the-education-freedom-tax-credit",
       "status": "page-reachable",
       "publishedDate": "2026-12-23",
@@ -227,31 +254,22 @@
       "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
     },
     {
-      "name": "IRS news releases",
-      "url": "https://www.irs.gov/newsroom/irs-security-summit-urge-taxpayers-tax-pros-to-pause-verify-report",
-      "status": "page-reachable",
-      "publishedDate": "2026-11-30",
+      "name": "Trump Accounts",
+      "url": "https://trumpaccounts.gov/news/trump-accounts-2026-year-end-release/",
+      "status": "new-report-found",
+      "publishedDate": "2026-12-31",
       "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
       "verifiedMetricIds": [],
-      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+      "detailEs": "Se encontró un informe nuevo. Revisa la fecha, las unidades y el estado del pago antes de publicar cambios."
     },
     {
-      "name": "IRS news releases",
-      "url": "https://www.irs.gov/newsroom/interest-rates-increase-for-the-first-quarter-of-2027",
-      "status": "page-reachable",
-      "publishedDate": "2026-11-24",
-      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
+      "name": "Trump Accounts",
+      "url": "https://trumpaccounts.gov/news/trump-accounts-announces-dalio-family-donation-to-connecticut-children/",
+      "status": "new-report-found",
+      "publishedDate": "2026-12-29",
+      "detail": "Dated candidate figures found; proposed changes require review.",
       "verifiedMetricIds": [],
-      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
-    },
-    {
-      "name": "IRS news releases",
-      "url": "https://www.irs.gov/newsroom/irs-announces-2027-tax-counseling-for-the-elderly-and-volunteer-income-tax-assistance-program-grants",
-      "status": "page-reachable",
-      "publishedDate": "2026-11-18",
-      "detail": "Page reached without a supported national figure. Donation commitments are not converted into deposits.",
-      "verifiedMetricIds": [],
-      "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
+      "detailEs": "Se encontró un informe nuevo. Revisa la fecha, las unidades y el estado del pago antes de publicar cambios."
     },
     {
       "name": "Trump Accounts",
@@ -272,8 +290,63 @@
       "detailEs": "La página está disponible. Su disponibilidad no confirma por sí sola una cifra nacional."
     }
   ],
-  "proposals": [],
-  "announcements": [],
+  "proposals": [
+    {
+      "id": "philanthropy|2026-12-29",
+      "metricId": "philanthropy",
+      "prior": {
+        "id": "philanthropy",
+        "label": "Philanthropic gifts deposited",
+        "value": 6500000000,
+        "unit": "USD",
+        "qualifier": "over",
+        "asOf": "2026-12-21",
+        "source": "https://www.whitehouse.gov/videos/president-trump-makes-an-announcement-on-trump-accounts/",
+        "sourceLabel": "U.S. Treasury"
+      },
+      "next": {
+        "id": "philanthropy",
+        "label": "Philanthropic gifts deposited",
+        "value": 60000000,
+        "unit": "USD",
+        "qualifier": "nearly",
+        "asOf": "2026-12-29",
+        "source": "https://trumpaccounts.gov/news/trump-accounts-announces-dalio-family-donation-to-connecticut-children/",
+        "sourceLabel": "Trump Accounts"
+      },
+      "evidence": {
+        "url": "https://trumpaccounts.gov/news/trump-accounts-announces-dalio-family-donation-to-connecticut-children/",
+        "publishedDate": "2026-12-29",
+        "excerpt": "Washington, D.C. — Trump Accounts today announced that nearly $60 million in philanthropic contributions from Ray and Barbara Dalio through Dalio Philanthropies has been deposited into Trump Accounts of eligible children across Connecticut. This gift provides a $250 contribution to nearly 230,000 children born in 2016-2024 living in Connecticut ZIP codes with a median family income of $150,000 or less to their Trump Accounts."
+      },
+      "requiresReview": true,
+      "flags": [
+        "lower-reported-value"
+      ]
+    }
+  ],
+  "announcements": [
+    {
+      "id": "https://trumpaccounts.gov/news/trump-accounts-2026-year-end-release/",
+      "url": "https://trumpaccounts.gov/news/trump-accounts-2026-year-end-release/",
+      "publishedDate": "2026-12-31",
+      "title": "Trump Accounts Delivered Historic Impact for American Children in 2026 - Trump Accounts",
+      "kind": "stock",
+      "status": "review-needed",
+      "note": "New report discovered. No donation amount, stock valuation or payment completion is inferred.",
+      "noteEs": "Informe nuevo pendiente de revisión. No se infieren montos de donaciones, valoraciones de acciones ni pagos completados."
+    },
+    {
+      "id": "https://trumpaccounts.gov/news/trump-accounts-announces-dalio-family-donation-to-connecticut-children/",
+      "url": "https://trumpaccounts.gov/news/trump-accounts-announces-dalio-family-donation-to-connecticut-children/",
+      "publishedDate": "2026-12-29",
+      "title": "Trump Accounts Announces Dalio Family Donation to Connecticut Children - Trump Accounts",
+      "kind": "stock",
+      "status": "review-needed",
+      "note": "New report discovered. No donation amount, stock valuation or payment completion is inferred.",
+      "noteEs": "Informe nuevo pendiente de revisión. No se infieren montos de donaciones, valoraciones de acciones ni pagos completados."
+    }
+  ],
   "allowedHosts": [
     "www.irs.gov",
     "home.treasury.gov",
@@ -281,6 +354,6 @@
     "trumpaccounts.gov",
     "ir.spacex.com"
   ],
-  "reviewId": "6b1e6034941e347739aa",
+  "reviewId": "fb55ffd282b9791d19e4",
   "instructions": "Changes are proposals. Review publication dates, qualifiers, source excerpts and donor payment status before merging. No live approved figure is rewritten by a check."
 }
